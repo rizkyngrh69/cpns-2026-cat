@@ -1,0 +1,482 @@
+[
+  {
+    "id": "P3-TWK-01",
+    "number": 1,
+    "type": "TWK",
+    "subtopic": "Nasionalisme",
+    "stem": "Deklarasi Djuanda tanggal 13 Desember 1957 memiliki arti strategis bagi keutuhan NKRI karena menegaskan bahwa...",
+    "options": {
+      "E": "Laut di antara pulau-pulau Indonesia adalah laut bebas internasional",
+      "A": "Indonesia merupakan negara kepulauan (archipelagic state) di mana laut antar-pulau menjadi bagian tak terpisahkan dari wilayah kedaulatan RI",
+      "B": "Setiap provinsi memiliki angkatan lautnya sendiri yang terpisah",
+      "C": "Selat Malaka ditutup total bagi pelayaran niaga dunia",
+      "D": "Batas laut teritorial Indonesia hanya selebar 3 mil dari pantai"
+    },
+    "answer": "A",
+    "explanation": "Deklarasi Djuanda menyatukan daratan dan perairan antar-pulau sebagai satu kesatuan wilayah kedaulatan NKRI (Wawasan Nusantara)."
+  },
+  {
+    "id": "P3-TWK-02",
+    "number": 2,
+    "type": "TWK",
+    "subtopic": "Nasionalisme",
+    "stem": "Seorang peneliti bioteknologi ASN berhasil menemukan varietas padi tahan kekeringan dan memilih mendaftarkan patennya atas nama lembaga riset negara untuk kesejahteraan petani nasional daripada menjual hak eksklusifnya ke perusahaan asing. Sikap ini mencerminkan...",
+    "options": {
+      "B": "Nasionalisme pengabdian dan keberpihakan pada kemandirian bangsa",
+      "C": "Ketidakmampuan menilai harga komersial hak kekayaan intelektual",
+      "D": "Sikap anti-kerja sama ilmiah internasional",
+      "E": "Pelanggaran terhadap kebebasan akademik peneliti",
+      "A": "Kepatuhan pasif karena takut ditegur atasan"
+    },
+    "answer": "B",
+    "explanation": "Mendahulukan kemandirian pangan dan kepentingan rakyat Indonesia di atas keuntungan finansial pribadi adalah wujud nasionalisme sejati."
+  },
+  {
+    "id": "P3-TWK-03",
+    "number": 3,
+    "type": "TWK",
+    "subtopic": "Nasionalisme",
+    "stem": "Kongres Perempuan Indonesia I pada 22 Desember 1928 di Yogyakarta menjadi tonggak penting nasionalisme karena...",
+    "options": {
+      "C": "Menyatukan organisasi-organisasi perempuan Nusantara untuk memperjuangkan pendidikan, hak perempuan, dan kemerdekaan bangsa",
+      "D": "Membentuk pasukan bersenjata khusus perempuan di Jawa Tengah",
+      "E": "Mengesahkan Undang-Undang Dasar Sementara",
+      "A": "Menolak partisipasi perempuan dalam organisasi pergerakan",
+      "B": "Membubarkan seluruh sekolah kejuruan kolonial"
+    },
+    "answer": "C",
+    "explanation": "Kongres Perempuan Indonesia I (22 Desember 1928, kini diperingati sebagai Hari Ibu) mempersatukan gerakan perempuan dalam arus perjuangan nasional."
+  },
+  {
+    "id": "P3-TWK-04",
+    "number": 4,
+    "type": "TWK",
+    "subtopic": "Nasionalisme",
+    "stem": "Mengapa penguasaan bahasa Indonesia yang baik di kalangan generasi muda tidak boleh mematikan bahasa daerah?",
+    "options": {
+      "D": "Karena bahasa Indonesia dan bahasa daerah saling melengkapi: bahasa Indonesia sebagai pemersatu nasional dan bahasa daerah sebagai kekayaan budaya bangsa",
+      "E": "Karena bahasa daerah wajib dipakai dalam sidang resmi DPR RI",
+      "A": "Karena bahasa Indonesia hanya digunakan dalam surat resmi pemerintah",
+      "B": "Karena UUD 1945 melarang penggunaan bahasa daerah di ruang publik",
+      "C": "Karena bahasa daerah lebih tinggi kedudukannya daripada bahasa negara"
+    },
+    "answer": "D",
+    "explanation": "Pasal 32 Ayat (2) UUD 1945 menegaskan negara menghormati dan memelihara bahasa daerah sebagai kekayaan budaya nasional, berdampingan dengan bahasa Indonesia sebagai bahasa persatuan."
+  },
+  {
+    "id": "P3-TWK-05",
+    "number": 5,
+    "type": "TWK",
+    "subtopic": "Nasionalisme",
+    "stem": "Serangan Umum 1 Maret 1949 di Yogyakarta memiliki dampak nasionalisme diplomatik yang besar karena membuktikan kepada dunia internasional bahwa...",
+    "options": {
+      "E": "Pemerintah dan TNI masih ada serta mampu melakukan perlawanan terorganisasi setelah Agresi Militer Belanda II",
+      "A": "Belanda secara sukarela menyerahkan Yogyakarta kepada PBB",
+      "B": "Indonesia telah memindahkan ibu kota ke Bukittinggi secara permanen",
+      "C": "Seluruh tentara Sekutu berpihak kepada Belanda",
+      "D": "Perundingan Roem-Royen tidak diperlukan lagi"
+    },
+    "answer": "E",
+    "explanation": "Serangan Umum 1 Maret 1949 mematahkan propaganda Belanda di PBB bahwa RI dan TNI sudah hancur."
+  },
+  {
+    "id": "P3-TWK-06",
+    "number": 6,
+    "type": "TWK",
+    "subtopic": "Nasionalisme",
+    "stem": "Sikap bangga berbangsa Indonesia yang sehat diwujudkan dalam bentuk...",
+    "options": {
+      "D": "Menganggap bangsa lain selalu lebih rendah peradabannya",
+      "E": "Menolak belajar ilmu pengetahuan dari negara maju",
+      "A": "Berkontribusi positif lewat prestasi dan pelayanan publik serta menghormati kedaulatan bangsa lain secara setara",
+      "B": "Menghapus seluruh pelajaran bahasa asing di perguruan tinggi",
+      "C": "Membenarkan pelanggaran aturan jika dilakukan warga sendiri"
+    },
+    "answer": "A",
+    "explanation": "Nasionalisme positif berfokus pada kontribusi nyata membangun bangsa tanpa jatuh pada chauvinisme."
+  },
+  {
+    "id": "P3-TWK-07",
+    "number": 7,
+    "type": "TWK",
+    "subtopic": "Integritas",
+    "stem": "Seorang pejabat wajib menyampaikan Laporan Harta Kekayaan Penyelenggara Negara (LHKPN) secara jujur dan berkala kepada KPK. Tujuan utama kewajiban LHKPN adalah...",
+    "options": {
+      "A": "Memamerkan kekayaan pribadi pejabat kepada masyarakat",
+      "B": "Instrumen transparansi dan pengawasan kewajaran pertumbuhan harta penyelenggara negara guna mencegah korupsi",
+      "C": "Menggantikan kewajiban membayar pajak penghasilan tahunan",
+      "D": "Menentukan besaran tunjangan hari raya pegawai",
+      "E": "Membatasi hak pejabat untuk memiliki tabungan bank"
+    },
+    "answer": "B",
+    "explanation": "LHKPN merupakan instrumen akuntabilitas dan pencegahan korupsi melalui pemantauan kewajaran harta kekayaan pejabat."
+  },
+  {
+    "id": "P3-TWK-08",
+    "number": 8,
+    "type": "TWK",
+    "subtopic": "Integritas",
+    "stem": "Seorang kepala sekolah negeri menolak permintaan komite sekolah untuk memungut biaya tambahan tidak resmi dari orang tua siswa dengan dalih 'uang syukuran kelulusan'. Sikap kepala sekolah ini mencerminkan...",
+    "options": {
+      "C": "Integritas moral dan kepatuhan terhadap prinsip pelayanan pendidikan bebas pungli",
+      "D": "Ketidakpedulian terhadap kesejahteraan guru honorer",
+      "E": "Penolakan terhadap partisipasi masyarakat",
+      "A": "Upaya mencari popularitas di media lokal",
+      "B": "Sikap kaku yang merusak tradisi sekolah"
+    },
+    "answer": "C",
+    "explanation": "Menolak pungutan liar meskipun dibungkus istilah sukarela menjaga integritas layanan publik."
+  },
+  {
+    "id": "P3-TWK-09",
+    "number": 9,
+    "type": "TWK",
+    "subtopic": "Integritas",
+    "stem": "Ketika seorang rekan kerja membocorkan soal ujian seleksi internal kepada kerabatnya tanpa menerima imbalan uang, tindakan tersebut tetap dikategorikan sebagai...",
+    "options": {
+      "C": "Bantuan kekeluargaan yang wajar",
+      "D": "Pelanggaran integritas dan penyalahgunaan kerahasiaan jabatan (nepotisme)",
+      "E": "Gratifikasi yang boleh disimpan selama kurang dari Rp1 juta",
+      "A": "Inovasi peningkatan kelulusan unit kerja",
+      "B": "Tindakan sah selama tidak ada bukti transfer bank"
+    },
+    "answer": "D",
+    "explanation": "Integritas mencakup kejujuran dan objektivitas; membocorkan rahasia seleksi merupakan pelanggaran berat kode etik dan keadilan meskipun tanpa uang."
+  },
+  {
+    "id": "P3-TWK-10",
+    "number": 10,
+    "type": "TWK",
+    "subtopic": "Integritas",
+    "stem": "Dalam sembilan nilai integritas KPK, nilai 'Peduli' di lingkungan birokrasi diwujudkan melalui...",
+    "options": {
+      "E": "Mengingatkan rekan kerja yang hendak melanggar prosedur dengan santun agar tidak terjerumus tindak korupsi",
+      "A": "Menutupi kesalahan rekan satu ruangan agar citra unit tetap aman",
+      "B": "Ikut menikmati fasilitas proyek agar dianggap setia kawan",
+      "C": "Membiarkan pelanggaran kecil karena dianggap biasa",
+      "D": "Membantu kerabat menerobos antrean layanan"
+    },
+    "answer": "E",
+    "explanation": "Peduli dalam konteks integritas berarti aktif menjaga lingkungan kerja tetap bersih dan saling mengingatkan dari perbuatan curang."
+  },
+  {
+    "id": "P3-TWK-11",
+    "number": 11,
+    "type": "TWK",
+    "subtopic": "Integritas",
+    "stem": "Seorang pegawai menerima honorarium narasumber di luar instansi pada jam kerja dengan tetap mengajukan surat tugas resmi dan tidak menerima bayaran ganda yang dilarang aturan. Prinsip yang ia jaga adalah...",
+    "options": {
+      "A": "Akuntabilitas dan kepatuhan administrasi keuangan negara",
+      "B": "Pemerasan terhadap instansi pengundang",
+      "C": "Pelanggaran jam dinas tanpa izin",
+      "D": "Konflik kepentingan tersembunyi",
+      "E": "Penolakan terhadap peningkatan kapasitas"
+    },
+    "answer": "A",
+    "explanation": "Menjalankan penugasan resmi dengan surat tugas sah dan mematuhi aturan larangan honor ganda mencerminkan akuntabilitas."
+  },
+  {
+    "id": "P3-TWK-12",
+    "number": 12,
+    "type": "TWK",
+    "subtopic": "Integritas",
+    "stem": "Mengapa gaya hidup sederhana (tidak pamer kemewahan atau flexing) penting ditekankan bagi ASN dan keluarganya?",
+    "options": {
+      "B": "Karena menjaga kepercayaan publik, mencegah kecemburuan sosial, dan menutup celah dorongan perilaku koruptif",
+      "C": "Karena ASN dilarang memiliki tabungan atau rumah pribadi",
+      "D": "Karena peraturan melarang pegawai membeli barang produksi dalam negeri",
+      "E": "Karena gaji ASN selalu lebih kecil dari standar hidup layak",
+      "A": "Karena seluruh aset ASN otomatis disita negara saat pensiun"
+    },
+    "answer": "B",
+    "explanation": "Kesederhanaan adalah salah satu dari 9 nilai integritas KPK untuk menjaga marwah abdi negara dan kepercayaan masyarakat."
+  },
+  {
+    "id": "P3-TWK-13",
+    "number": 13,
+    "type": "TWK",
+    "subtopic": "Bela Negara",
+    "stem": "Doktrin pertahanan Indonesia bersifat defensif aktif, yang berarti...",
+    "options": {
+      "B": "Indonesia aktif melakukan agresi militer ke negara tetangga",
+      "C": "Indonesia tidak bersifat agresif dan tidak berambisi menguasai wilayah lain, tetapi siap membela kedaulatan apabila diserang",
+      "D": "Indonesia membubarkan seluruh kekuatan militernya",
+      "E": "Indonesia menyerahkan pertahanan perbatasan kepada pakta militer asing",
+      "A": "Indonesia menolak seluruh kerja sama diplomatik"
+    },
+    "answer": "C",
+    "explanation": "Pertahanan defensif aktif berpegang pada politik luar negeri bebas aktif serta penolakan segala bentuk penjajahan, namun tegas menjaga kedaulatan NKRI."
+  },
+  {
+    "id": "P3-TWK-14",
+    "number": 14,
+    "type": "TWK",
+    "subtopic": "Bela Negara",
+    "stem": "Dalam menghadapi bencana pandemi atau wabah penyakit menular berskala nasional, instansi sipil seperti Kementerian Kesehatan dan BPBD berada di garda terdepan dengan dukungan TNI/Polri. Hal ini menunjukkan karakteristik ancaman...",
+    "options": {
+      "D": "Ancaman non-militer di bidang kesehatan dan keselamatan publik",
+      "E": "Ancaman agresi bersenjata lintas darat",
+      "A": "Sengketa batas landas kontinen",
+      "B": "Pelanggaran wilayah udara oleh pesawat tempur",
+      "C": "Pemberontakan bersenjata separatis"
+    },
+    "answer": "D",
+    "explanation": "Wabah penyakit menular merupakan ancaman non-militer yang penanganannya dipimpin kementerian/lembaga sipil terkait."
+  },
+  {
+    "id": "P3-TWK-15",
+    "number": 15,
+    "type": "TWK",
+    "subtopic": "Bela Negara",
+    "stem": "Seorang pegawai bea cukai menggagalkan penyelundupan narkotika dan barang ilegal di pelabuhan meskipun mendapat ancaman intimidasi dari sindikat. Sikap tersebut paling kuat mencerminkan nilai bela negara...",
+    "options": {
+      "E": "Rela berkorban dan keberanian menjaga ketahanan nasional dari kejahatan transnasional",
+      "A": "Kewenangan militer di wilayah sipil",
+      "B": "Kepentingan pribadi mengejar kenaikan pangkat",
+      "C": "Penolakan terhadap perdagangan internasional legal",
+      "D": "Sikap kaku tanpa koordinasi hukum"
+    },
+    "answer": "E",
+    "explanation": "Melindungi negara dari penyelundupan narkotika dengan risiko pribadi adalah wujud rela berkorban dalam bela negara."
+  },
+  {
+    "id": "P3-TWK-16",
+    "number": 16,
+    "type": "TWK",
+    "subtopic": "Bela Negara",
+    "stem": "Kesiapsiagaan ASN menjaga keamanan informasi pemerintahan dari serangan ransomware dan kebocoran data penduduk merupakan bagian dari ketahanan...",
+    "options": {
+      "A": "Siber nasional",
+      "B": "Maritim tradisional",
+      "C": "Pertanian lokal",
+      "D": "Pariwisata daerah",
+      "E": "Olahraga prestasi"
+    },
+    "answer": "A",
+    "explanation": "Ketahanan siber melindungi infrastruktur informasi vital dan data warga negara dari ancaman non-militer digital."
+  },
+  {
+    "id": "P3-TWK-17",
+    "number": 17,
+    "type": "TWK",
+    "subtopic": "Bela Negara",
+    "stem": "Pasal 30 Ayat (3) UUD 1945 menyatakan bahwa Tentara Nasional Indonesia terdiri atas Angkatan Darat, Angkatan Laut, dan Angkatan Udara sebagai alat negara yang bertugas...",
+    "options": {
+      "A": "Mengatur sistem perpajakan daerah otonom",
+      "B": "Mempertahankan, melindungi, dan memelihara keutuhan dan kedaulatan negara",
+      "C": "Mengadili perkara sengketa hasil pemilihan umum",
+      "D": "Memeriksa pengelolaan keuangan kementerian",
+      "E": "Menyusun rancangan anggaran pendapatan dan belanja negara"
+    },
+    "answer": "B",
+    "explanation": "Pasal 30 Ayat (3) UUD 1945 menetapkan tugas konstitusional TNI untuk mempertahankan, melindungi, dan memelihara keutuhan serta kedaulatan negara."
+  },
+  {
+    "id": "P3-TWK-18",
+    "number": 18,
+    "type": "TWK",
+    "subtopic": "Pilar Negara",
+    "stem": "Dalam sistem otonomi daerah NKRI, gubernur selain berkedudukan sebagai kepala daerah provinsi juga berperan sebagai...",
+    "options": {
+      "B": "Ketua Dewan Perwakilan Rakyat Daerah",
+      "C": "Wakil Pemerintah Pusat di daerah",
+      "D": "Ketua Pengadilan Tinggi Provinsi",
+      "E": "Komandan Kodam wilayah setempat",
+      "A": "Kepala Badan Pemeriksa Keuangan Daerah"
+    },
+    "answer": "C",
+    "explanation": "Dalam UU Pemerintahan Daerah dalam kerangka NKRI, gubernur berperan ganda sebagai kepala daerah otonom sekaligus wakil Pemerintah Pusat di wilayah provinsi."
+  },
+  {
+    "id": "P3-TWK-19",
+    "number": 19,
+    "type": "TWK",
+    "subtopic": "Pilar Negara",
+    "stem": "Setelah Amandemen UUD 1945, lembaga negara yang berwenang memeriksa pengelolaan dan tanggung jawab tentang keuangan negara lalu menyerahkan hasilnya kepada DPR, DPD, dan DPRD adalah...",
+    "options": {
+      "D": "Badan Pemeriksa Keuangan (BPK)",
+      "E": "Komisi Pemberantasan Korupsi (KPK)",
+      "A": "Mahkamah Agung (MA)",
+      "B": "Bank Indonesia (BI)",
+      "C": "Otoritas Jasa Keuangan (OJK)"
+    },
+    "answer": "D",
+    "explanation": "Pasal 23E UUD 1945 mengatur BPK sebagai lembaga bebas dan mandiri pemeriksa keuangan negara."
+  },
+  {
+    "id": "P3-TWK-20",
+    "number": 20,
+    "type": "TWK",
+    "subtopic": "Pilar Negara",
+    "stem": "Seorang pemimpin unit kerja memberikan penghargaan kenaikan prestasi secara objektif dan membagi jatah pelatihan kompetensi secara adil tanpa memihak pegawai yang dekat dengannya. Perilaku ini paling mencerminkan Pancasila sila ke...",
+    "options": {
+      "A": "Pertama",
+      "B": "Kedua",
+      "C": "Ketiga",
+      "D": "Keempat",
+      "E": "Kelima"
+    },
+    "answer": "E",
+    "explanation": "Bersikap adil, menjaga keseimbangan hak dan kewajiban, serta menghargai hasil karya/prestasi orang lain secara proporsional merupakan butir Sila ke-5."
+  },
+  {
+    "id": "P3-TWK-21",
+    "number": 21,
+    "type": "TWK",
+    "subtopic": "Pilar Negara",
+    "stem": "Pasal 29 Ayat (2) UUD 1945 menjamin kemerdekaan tiap-tiap penduduk untuk...",
+    "options": {
+      "E": "Memilih kepala daerah secara langsung",
+      "A": "Memeluk agamanya masing-masing dan untuk beribadat menurut agamanya dan kepercayaannya itu",
+      "B": "Mendapatkan pekerjaan dan penghidupan yang layak",
+      "C": "Menggunakan bahasa daerah dalam dokumen negara",
+      "D": "Mengikuti pendidikan tinggi di luar negeri"
+    },
+    "answer": "A",
+    "explanation": "Pasal 29 Ayat (2) UUD 1945 menjamin kebebasan beragama dan beribadah bagi setiap penduduk."
+  },
+  {
+    "id": "P3-TWK-22",
+    "number": 22,
+    "type": "TWK",
+    "subtopic": "Pilar Negara",
+    "stem": "Semboyan 'Bhinneka Tunggal Ika' pada hakikatnya mengajarkan bahwa dalam kehidupan bernegara di Indonesia...",
+    "options": {
+      "A": "Seluruh perbedaan budaya harus diseragamkan menjadi satu adat tunggal",
+      "B": "Keberagaman suku, agama, ras, dan budaya tetap dihormati sebagai kekayaan dalam satu kesatuan bangsa Indonesia",
+      "C": "Kelompok mayoritas berhak menentukan seluruh aturan daerah lain",
+      "D": "Setiap daerah boleh memisahkan diri jika bahasanya berbeda",
+      "E": "Persatuan hanya berlaku di ibu kota negara"
+    },
+    "answer": "B",
+    "explanation": "Bhinneka Tunggal Ika bermakna berbeda-beda tetapi tetap satu jua, menolak penyeragaman paksa maupun perpecahan."
+  },
+  {
+    "id": "P3-TWK-23",
+    "number": 23,
+    "type": "TWK",
+    "subtopic": "Pilar Negara",
+    "stem": "Berdasarkan Pasal 18 Ayat (1) UUD 1945, Negara Kesatuan Republik Indonesia dibagi atas daerah-daerah provinsi dan daerah provinsi itu dibagi atas...",
+    "options": {
+      "B": "Negara bagian dan distrik federal",
+      "C": "Kabupaten dan kota",
+      "D": "Kerajaan otonom dan kesultanan",
+      "E": "Karesidenan dan kawedanan",
+      "A": "Kecamatan tanpa pemerintah daerah"
+    },
+    "answer": "C",
+    "explanation": "Pasal 18 Ayat (1) UUD 1945 menyatakan NKRI dibagi atas daerah provinsi dan provinsi dibagi atas kabupaten dan kota yang tiap-tiapnya mempunyai pemerintahan daerah."
+  },
+  {
+    "id": "P3-TWK-24",
+    "number": 24,
+    "type": "TWK",
+    "subtopic": "Pilar Negara",
+    "stem": "Nilai-nilai Pancasila yang bersifat tetap, mendasar, dan tidak boleh berubah seperti Ketuhanan, Kemanusiaan, Persatuan, Kerakyatan, dan Keadilan disebut nilai...",
+    "options": {
+      "B": "Instrumental",
+      "C": "Praksis",
+      "D": "Dasar (Ideal)",
+      "E": "Prosedural",
+      "A": "Insidental"
+    },
+    "answer": "D",
+    "explanation": "Pancasila memiliki 3 tataran nilai: Nilai Dasar (universal & tetap), Nilai Instrumental (penjabaran dalam UU/kebijakan), dan Nilai Praksis (pengamalan nyata sehari-hari)."
+  },
+  {
+    "id": "P3-TWK-25",
+    "number": 25,
+    "type": "TWK",
+    "subtopic": "Pilar Negara",
+    "stem": "Presiden sebagai pemegang kekuasaan eksekutif membutuhkan persetujuan Dewan Perwakilan Rakyat (DPR) dalam hal...",
+    "options": {
+      "D": "Mengangkat sekretaris pribadi",
+      "E": "Menyatakan perang, membuat perdamaian dan perjanjian dengan negara lain (Pasal 11 UUD 1945)",
+      "A": "Memimpin rapat kabinet mingguan",
+      "B": "Mengunjungi daerah bencana alam",
+      "C": "Membaca pidato kenegaraan 16 Agustus"
+    },
+    "answer": "E",
+    "explanation": "Pasal 11 Ayat (1) UUD 1945 mensyaratkan persetujuan DPR bagi Presiden dalam menyatakan perang, membuat perdamaian, dan perjanjian internasional tertentu."
+  },
+  {
+    "id": "P3-TWK-26",
+    "number": 26,
+    "type": "TWK",
+    "subtopic": "Bahasa Indonesia",
+    "stem": "Penggunaan tanda hubung (-) yang tepat sesuai EYD Edisi V terdapat pada kalimat...",
+    "options": {
+      "D": "Peserta yang berKTP luar daerah tetap dapat mendaftar.",
+      "E": "Acara itu dilaksanakan pada tahun 2020 - 2026.",
+      "A": "Seluruh pegawai wajib mengikuti pelatihan se-Indonesia.",
+      "B": "Panitia mencatat lima puluh-lima berkas yang sudah lengkap.",
+      "C": "Ia mendapat juara ke 1 dalam lomba karya tulis."
+    },
+    "answer": "A",
+    "explanation": "Tanda hubung dipakai untuk merangkai awalan dengan kata berhuruf awal kapital ('se-Indonesia'). 'berKTP' seharusnya 'ber-KTP', rentang tahun memakai tanda pisah tanpa spasi, dan bilangan tingkat memakai tanda hubung ('ke-1')."
+  },
+  {
+    "id": "P3-TWK-27",
+    "number": 27,
+    "type": "TWK",
+    "subtopic": "Bahasa Indonesia",
+    "stem": "Kalimat manakah yang memenuhi syarat kelogisan dan kehematan kalimat efektif?",
+    "options": {
+      "E": "Untuk mempersingkat waktu, kami persilakan Bapak Camat membuka acara.",
+      "A": "Bagi yang tidak berkepentingan dilarang masuk ke ruang server.",
+      "B": "Untuk menghemat waktu, kami persilakan Bapak Camat membuka acara.",
+      "C": "Kepadanya diserahkan hadiah oleh karena prestasinya sangat baik.",
+      "D": "Jumlah peserta tahun ini meningkat tajam naik dua kali lipat."
+    },
+    "answer": "B",
+    "explanation": "Waktu tidak dapat 'dipersingkat' melainkan 'dihemat', dan subjek yang dipersilakan adalah orang ('Bapak Camat'). B kehilangan subjek karena 'Bagi'; D salah konjungsi 'oleh karena'; E pleonasme 'meningkat tajam naik'."
+  },
+  {
+    "id": "P3-TWK-28",
+    "number": 28,
+    "type": "TWK",
+    "subtopic": "Bahasa Indonesia",
+    "stem": "Penulisan kata ulang dan imbuhan yang baku sesuai EYD V terdapat pada kalimat...",
+    "options": {
+      "A": "Para peserta saling bantu-membantu saat mengisi formulir.",
+      "B": "Buku-buku referensi sejarah diletakkan di rak paling atas.",
+      "C": "Banyak sekali rumah-rumah warga yang direnovasi pemerintah.",
+      "D": "Mereka ber-ramah tamah dengan tokoh masyarakat setempat.",
+      "E": "Para hadirin-hadirin diminta duduk sesuai nomor kursi."
+    },
+    "answer": "B",
+    "explanation": "A ('saling bantu-membantu'), C ('banyak sekali rumah-rumah'), dan E ('para hadirin-hadirin') mengandung penjamakan ganda; D seharusnya serangkai 'beramah-tamah'."
+  },
+  {
+    "id": "P3-TWK-29",
+    "number": 29,
+    "type": "TWK",
+    "subtopic": "Bahasa Indonesia",
+    "stem": "Bacalah kalimat berikut: 'Pemerintah daerah membangun sistem pengaduan terpadu agar masyarakat dapat menyampaikan keluhan dengan cepat dan transparan.' Inti kalimat (subjek-predikat-objek) dari kalimat tersebut adalah...",
+    "options": {
+      "D": "Pemerintah daerah membangun sistem pengaduan terpadu",
+      "E": "Masyarakat menyampaikan keluhan",
+      "A": "Sistem pengaduan terpadu cepat dan transparan",
+      "B": "Pemerintah daerah menyampaikan keluhan",
+      "C": "Keluhan masyarakat menjadi transparan"
+    },
+    "answer": "D",
+    "explanation": "Klausa induknya adalah S ('Pemerintah daerah') + P ('membangun') + O ('sistem pengaduan terpadu'); bagian setelah 'agar' adalah anak kalimat keterangan tujuan."
+  },
+  {
+    "id": "P3-TWK-30",
+    "number": 30,
+    "type": "TWK",
+    "subtopic": "Bahasa Indonesia",
+    "stem": "Manakah penulisan gabungan kata yang seluruhnya benar menurut kaidah EYD V?",
+    "options": {
+      "D": "kerjasama, terimakasih, tanda tangan",
+      "E": "kerja sama, terima kasih, tanda tangan",
+      "A": "kerjasama, terima kasih, tandatangan",
+      "B": "kerja sama, terimakasih, tanda-tangan",
+      "C": "kerja-sama, terima-kasih, tandatangan"
+    },
+    "answer": "E",
+    "explanation": "Gabungan kata yang berdiri sendiri tanpa awalan dan akhiran sekaligus tetap ditulis terpisah: 'kerja sama', 'terima kasih', 'tanda tangan'."
+  }
+]

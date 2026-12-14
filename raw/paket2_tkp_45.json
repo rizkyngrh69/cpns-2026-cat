@@ -1,0 +1,1037 @@
+[
+  {
+    "id": "P2-TKP-01",
+    "number": 66,
+    "type": "TKP",
+    "subtopic": "Pelayanan Publik",
+    "stem": "Seorang ibu datang ke kantor dinas membawa bayinya yang menangis dan tampak kesulitan mengisi formulir kertas sambil menggendong anak. Sebagai petugas di meja depan, sikap Anda...",
+    "options": {
+      "E": "Memintanya menyelesaikan pengisian di kursi tunggu dulu baru kembali ke loket",
+      "A": "Menawarkan tempat duduk yang nyaman di loket prioritas dan membantu menuliskan data sesuai keterangan lisan serta dokumennya hingga selesai",
+      "B": "Menyuruh suaminya atau pendampingnya yang mengisi di luar",
+      "C": "Memintanya datang kembali lain hari saat tidak membawa bayi",
+      "D": "Memberinya pulpen tambahan agar lebih cepat menulis"
+    },
+    "answer": "A",
+    "scores": {
+      "E": 3,
+      "A": 5,
+      "B": 2,
+      "C": 1,
+      "D": 4
+    },
+    "explanation": "Skor 5 (A) memberikan layanan prioritas yang empatik dan bantuan langsung tanpa melanggar verifikasi dokumen."
+  },
+  {
+    "id": "P2-TKP-02",
+    "number": 67,
+    "type": "TKP",
+    "subtopic": "Pelayanan Publik",
+    "stem": "Sistem antrean elektronik mati mendadak akibat pemadaman listrik lokal selama 20 menit. Puluhan warga mulai gelisah di ruang tunggu. Tindakan Anda...",
+    "options": {
+      "A": "Menutup loket sementara sampai listrik menyala kembali",
+      "B": "Mengumumkan kondisi dengan tenang, mencatat nomor antrean manual secara berurutan, dan melanjutkan layanan darurat yang tidak bergantung komputer",
+      "C": "Menunggu instruksi tertulis dari kepala dinas yang sedang rapat di luar",
+      "D": "Meminta warga pulang dan mendaftar ulang besok",
+      "E": "Tetap duduk di balik meja sambil bermain ponsel"
+    },
+    "answer": "B",
+    "scores": {
+      "A": 2,
+      "B": 5,
+      "C": 4,
+      "D": 3,
+      "E": 1
+    },
+    "explanation": "Skor 5 (B) menjaga ketertiban dengan komunikasi transparan dan solusi kontingensi manual."
+  },
+  {
+    "id": "P2-TKP-03",
+    "number": 68,
+    "type": "TKP",
+    "subtopic": "Pelayanan Publik",
+    "stem": "Seorang pemohon menanyakan status pengajuan izinnya yang seharusnya selesai hari ini, namun berkasnya ternyata masih tertahan di meja verifikator lain yang sedang izin sakit. Sikap Anda...",
+    "options": {
+      "B": "Mengatakan itu bukan wewenang Anda dan menyuruhnya bertanya minggu depan",
+      "C": "Memeriksa posisi berkas di sistem, berkoordinasi dengan atasan/pengganti verifikator agar segera ditindaklanjuti, dan memberi kepastian waktu kepada pemohon",
+      "D": "Menyalahkan pegawai yang sedang sakit di depan pemohon",
+      "E": "Meminta pemohon menelepon sendiri pegawai yang sakit",
+      "A": "Menyerahkan berkas mentah ke pemohon tanpa proses"
+    },
+    "answer": "C",
+    "scores": {
+      "B": 2,
+      "C": 5,
+      "D": 1,
+      "E": 3,
+      "A": 4
+    },
+    "explanation": "Skor 5 (C) mengawal penyelesaian masalah hingga ada kepastian layanan tanpa melempar tanggung jawab."
+  },
+  {
+    "id": "P2-TKP-04",
+    "number": 69,
+    "type": "TKP",
+    "subtopic": "Pelayanan Publik",
+    "stem": "Warga menyampaikan kritik pedas melalui kotak saran daring bahwa ruang tunggu pelayanan terasa panas dan kurang petunjuk arah. Sebagai koordinator layanan, tindakan Anda...",
+    "options": {
+      "C": "Menghapus komentar tersebut agar citra instansi tetap baik",
+      "D": "Berterima kasih atas masukan, mengecek kondisi pendingin ruangan, dan segera memasang papan petunjuk arah yang jelas",
+      "E": "Menganggapnya keluhan wajar yang tidak perlu ditanggapi",
+      "A": "Membalas komentar dengan membandingkan fasilitas kantor lain yang lebih buruk",
+      "B": "Menunggu anggaran tahun depan untuk membeli papan petunjuk"
+    },
+    "answer": "D",
+    "scores": {
+      "C": 1,
+      "D": 5,
+      "E": 3,
+      "A": 2,
+      "B": 4
+    },
+    "explanation": "Skor 5 (D) merespons umpan balik publik secara terbuka dengan perbaikan fasilitas nyata."
+  },
+  {
+    "id": "P2-TKP-05",
+    "number": 70,
+    "type": "TKP",
+    "subtopic": "Pelayanan Publik",
+    "stem": "Seorang warga asing yang tinggal resmi di Indonesia kesulitan memahami prosedur pengurusan surat keterangan karena kendala bahasa Indonesia. Sikap Anda...",
+    "options": {
+      "D": "Menolaknya karena belum fasih berbahasa Indonesia",
+      "E": "Berusaha berkomunikasi menggunakan bahasa Inggris sederhana atau aplikasi penerjemah resmi dan memandunya dengan ramah sesuai prosedur",
+      "A": "Memintanya kembali dengan membawa penerjemah tersumpah",
+      "B": "Berbicara dengan suara keras agar ia mengerti",
+      "C": "Mengalihkan ke rekan lain karena takut salah bicara"
+    },
+    "answer": "E",
+    "scores": {
+      "D": 1,
+      "E": 5,
+      "A": 3,
+      "B": 2,
+      "C": 4
+    },
+    "explanation": "Skor 5 (E) solutif menggunakan alat bantu komunikasi agar layanan tetap tersampaikan akurat dan ramah."
+  },
+  {
+    "id": "P2-TKP-06",
+    "number": 71,
+    "type": "TKP",
+    "subtopic": "Pelayanan Publik",
+    "stem": "Di loket pembayaran resmi non-tunai, seorang warga hanya membawa uang tunai dan tidak memiliki aplikasi dompet digital. Anda akan...",
+    "options": {
+      "D": "Menolak layanannya secara langsung tanpa alternatif",
+      "E": "Menerima uang tunainya secara pribadi tanpa bukti setor resmi",
+      "A": "Menjelaskan aturan non-tunai dengan santun dan mengarahkannya ke loket bank mitra terdekat di area kantor atau membantu panduan transfer resmi",
+      "B": "Memintanya meminjam saldo aplikasi dari pemohon lain di antrean",
+      "C": "Menyuruhnya pulang meskipun rumahnya sangat jauh"
+    },
+    "answer": "A",
+    "scores": {
+      "D": 2,
+      "E": 1,
+      "A": 5,
+      "B": 4,
+      "C": 3
+    },
+    "explanation": "Skor 5 (A) tetap mematuhi mekanisme pembayaran resmi sekaligus memberi arahan fasilitas mitra terdekat."
+  },
+  {
+    "id": "P2-TKP-07",
+    "number": 72,
+    "type": "TKP",
+    "subtopic": "Pelayanan Publik",
+    "stem": "Banyak pemohon yang mengulang antrean dua kali hanya karena kurang satu lembar meterai atau fotokopi yang tidak tercantum jelas di brosur. Inisiatif Anda...",
+    "options": {
+      "A": "Membiarkannya karena pemohon seharusnya lebih teliti",
+      "B": "Mengusulkan pemasangan daftar periksa (checklist) kelengkapan berkas di pintu masuk dan situs web agar warga bisa mengecek sebelum mengantre",
+      "C": "Menjual sendiri meterai dan fotokopi di meja loket dengan harga tinggi",
+      "D": "Menegur pemohon setiap kali berkasnya kurang",
+      "E": "Meminta satpam menghafalkan seluruh syarat untuk diteriakkan tiap pagi"
+    },
+    "answer": "B",
+    "scores": {
+      "A": 2,
+      "B": 5,
+      "C": 1,
+      "D": 3,
+      "E": 4
+    },
+    "explanation": "Skor 5 (B) memperbaiki sistem informasi pencegahan kesalahan agar warga tidak membuang waktu."
+  },
+  {
+    "id": "P2-TKP-08",
+    "number": 73,
+    "type": "TKP",
+    "subtopic": "Pelayanan Publik",
+    "stem": "Saat Anda sedang melayani di loket, telepon pribadi Anda berdering berulang kali dari kurir paket belanja pribadi. Sikap Anda...",
+    "options": {
+      "B": "Mengangkat telepon dan mengobrol lama sambil membiarkan warga menunggu",
+      "C": "Menyelesaikan layanan pemohon di hadapan Anda dengan fokus penuh, dan baru mengecek pesan singkat saat jeda pergantian atau waktu istirahat",
+      "D": "Meminta warga menunggu sebentar lalu keluar ruangan menemui kurir",
+      "E": "Mematikan loket selama 15 menit untuk urusan paket",
+      "A": "Menjawab telepon sambil tetap mengetik data warga dengan satu tangan"
+    },
+    "answer": "C",
+    "scores": {
+      "B": 1,
+      "C": 5,
+      "D": 3,
+      "E": 2,
+      "A": 4
+    },
+    "explanation": "Skor 5 (C) mengutamakan fokus penuh terhadap pelayanan masyarakat dan memisahkan urusan pribadi."
+  },
+  {
+    "id": "P2-TKP-09",
+    "number": 74,
+    "type": "TKP",
+    "subtopic": "Jejaring Kerja",
+    "stem": "Anda mendapat undangan rapat koordinasi dari dinas lain yang jadwalnya bersamaan dengan rapat internal rutin tim Anda. Tindakan Anda...",
+    "options": {
+      "C": "Tidak menghadiri keduanya agar tidak bingung",
+      "D": "Berkoordinasi dengan pimpinan dan rekan tim untuk membagi perwakilan atau menyesuaikan jadwal agar kedua forum tetap terwakili dengan baik",
+      "E": "Menghadiri rapat internal saja tanpa memberi kabar dinas pengundang",
+      "A": "Meminta staf baru menggantikan Anda tanpa pembekalan materi",
+      "B": "Datang terlambat 45 menit ke kedua rapat"
+    },
+    "answer": "D",
+    "scores": {
+      "C": 1,
+      "D": 5,
+      "E": 3,
+      "A": 4,
+      "B": 2
+    },
+    "explanation": "Skor 5 (D) menjaga hubungan baik lintas instansi melalui koordinasi dan delegasi yang terencana."
+  },
+  {
+    "id": "P2-TKP-10",
+    "number": 75,
+    "type": "TKP",
+    "subtopic": "Jejaring Kerja",
+    "stem": "Dalam proyek kolaborasi dengan perguruan tinggi daerah, terjadi perbedaan standar penulisan laporan riset antara tim ASN dan tim akademisi. Sikap Anda...",
+    "options": {
+      "D": "Memaksakan format birokrasi instansi tanpa kompromi",
+      "E": "Mengajak diskusi untuk menyusun struktur laporan hibrida yang memenuhi standar akademik sekaligus kebutuhan regulasi instansi",
+      "A": "Membiarkan tim akademisi bekerja sendiri tanpa umpan balik",
+      "B": "Membatalkan kerja sama karena dianggap merepotkan",
+      "C": "Meminta mereka mengetik ulang dua versi laporan berbeda"
+    },
+    "answer": "E",
+    "scores": {
+      "D": 3,
+      "E": 5,
+      "A": 2,
+      "B": 1,
+      "C": 4
+    },
+    "explanation": "Skor 5 (E) menjembatani dua budaya kerja melalui kompromi konstruktif yang memenuhi standar kedua pihak."
+  },
+  {
+    "id": "P2-TKP-11",
+    "number": 76,
+    "type": "TKP",
+    "subtopic": "Jejaring Kerja",
+    "stem": "Seorang rekan dari divisi berbeda kesulitan menghubungi narasumber eksternal yang kebetulan sudah sering bekerja sama dengan Anda. Sikap Anda...",
+    "options": {
+      "E": "Menolak membantu karena bukan tugas divisi Anda",
+      "A": "Dengan senang hati membantu memperkenalkan dan menjembatani komunikasi awal secara profesional agar proyek instansi lancar",
+      "B": "Memberi nomor kontak tanpa izin narasumber",
+      "C": "Meminta imbalan proyek jika ia berhasil bekerja sama",
+      "D": "Menyuruhnya mencari sendiri melalui situs web resmi"
+    },
+    "answer": "A",
+    "scores": {
+      "E": 2,
+      "A": 5,
+      "B": 4,
+      "C": 1,
+      "D": 3
+    },
+    "explanation": "Skor 5 (A) memanfaatkan jejaring profesional secara etis dan kolaboratif demi kepentingan instansi."
+  },
+  {
+    "id": "P2-TKP-12",
+    "number": 77,
+    "type": "TKP",
+    "subtopic": "Jejaring Kerja",
+    "stem": "Anggota tim Anda mengusulkan ide baru yang cukup berbeda dari kebiasaan lama, namun anggota senior langsung meragukannya. Sebagai fasilitator rapat, Anda...",
+    "options": {
+      "A": "Langsung menolak ide baru demi menghormati pegawai senior",
+      "B": "Memberikan kesempatan yang setara untuk memaparkan argumen dan data pendukung sehingga tim dapat menilai secara objektif",
+      "C": "Menghentikan diskusi dan membiarkan pimpinan memutuskan sendiri",
+      "D": "Menyuruh pegawai baru diam saja sampai berpengalaman",
+      "E": "Membentuk dua kubu kerja terpisah"
+    },
+    "answer": "B",
+    "scores": {
+      "A": 2,
+      "B": 5,
+      "C": 4,
+      "D": 1,
+      "E": 3
+    },
+    "explanation": "Skor 5 (B) menjaga iklim kolaborasi yang sehat, menghargai masukan semua generasi, dan berbasis data."
+  },
+  {
+    "id": "P2-TKP-13",
+    "number": 78,
+    "type": "TKP",
+    "subtopic": "Jejaring Kerja",
+    "stem": "Pekerjaan tim berjalan lambat karena setiap anggota tidak tahu progres bagian anggota lainnya. Langkah perbaikan Anda...",
+    "options": {
+      "B": "Mengerjakan bagian sendiri saja dan menunggu yang lain selesai",
+      "C": "Mengusulkan papan pantau progres bersama (shared tracker) dan rapat sinkronisasi singkat 10 menit setiap pagi",
+      "D": "Memarahi anggota yang paling lambat di grup obrolan",
+      "E": "Melaporkan seluruh tim tidak kompak kepada kepala bagian",
+      "A": "Mengambil alih seluruh tugas agar selesai sendiri"
+    },
+    "answer": "C",
+    "scores": {
+      "B": 2,
+      "C": 5,
+      "D": 1,
+      "E": 3,
+      "A": 4
+    },
+    "explanation": "Skor 5 (C) membangun sistem transparansi koordinasi tim untuk mempercepat kolaborasi."
+  },
+  {
+    "id": "P2-TKP-14",
+    "number": 79,
+    "type": "TKP",
+    "subtopic": "Jejaring Kerja",
+    "stem": "Setelah proyek lintas bidang berhasil meraih penghargaan, pimpinan memuji kontribusi Anda di depan umum. Sikap Anda...",
+    "options": {
+      "C": "Mengakui bahwa keberhasilan itu memang berkat kerja keras Anda sendiri",
+      "D": "Mengucapkan terima kasih dan secara terbuka mengapresiasi peran krusial seluruh anggota tim serta unit pendukung",
+      "E": "Diam saja dan langsung pergi meninggalkan ruangan",
+      "A": "Menyindir unit lain yang kurang berkontribusi",
+      "B": "Meminta bonus pribadi lebih besar dari anggota lain"
+    },
+    "answer": "D",
+    "scores": {
+      "C": 2,
+      "D": 5,
+      "E": 4,
+      "A": 1,
+      "B": 3
+    },
+    "explanation": "Skor 5 (D) merawat kepercayaan tim dengan berbagi apresiasi atas keberhasilan kolektif."
+  },
+  {
+    "id": "P2-TKP-15",
+    "number": 80,
+    "type": "TKP",
+    "subtopic": "Jejaring Kerja",
+    "stem": "Anda melihat adanya duplikasi pengumpulan data survei lapangan antara unit Anda dan unit perencanaan sehingga responden mengeluh diwawancarai dua kali. Tindakan Anda...",
+    "options": {
+      "D": "Tetap menjalankan survei unit Anda tanpa peduli unit lain",
+      "E": "Menghubungi koordinator unit perencanaan untuk menyatukan kuesioner dan berbagi dataset hasil survei bersama",
+      "A": "Menyalahkan unit perencanaan di depan responden",
+      "B": "Menghentikan survei unit Anda tanpa memberi tahu atasan",
+      "C": "Menunggu laporan selesai dulu baru membandingkan data"
+    },
+    "answer": "E",
+    "scores": {
+      "D": 2,
+      "E": 5,
+      "A": 1,
+      "B": 3,
+      "C": 4
+    },
+    "explanation": "Skor 5 (E) membangun sinergi lintas unit untuk menghilangkan pemborosan kerja dan meningkatkan kenyamanan publik."
+  },
+  {
+    "id": "P2-TKP-16",
+    "number": 81,
+    "type": "TKP",
+    "subtopic": "Sosial Budaya",
+    "stem": "Kantor Anda mengadakan acara pertukaran budaya Nusantara di mana setiap pegawai mengenakan busana adat masing-masing. Seorang rekan lupa menyiapkan pakaian adat daerahnya dan tampak malu. Sikap Anda...",
+    "options": {
+      "E": "Menertawakannya karena dianggap tidak kompak",
+      "A": "Menenangkannya dan menawarkan aksesoris atau kain tenun cadangan agar ia tetap merasa nyaman berpartisipasi",
+      "B": "Memintanya tidak usah ikut sesi foto bersama",
+      "C": "Menegurnya di depan kepala dinas",
+      "D": "Mengabaikannya sepanjang acara"
+    },
+    "answer": "A",
+    "scores": {
+      "E": 1,
+      "A": 5,
+      "B": 2,
+      "C": 3,
+      "D": 4
+    },
+    "explanation": "Skor 5 (A) menunjukkan empati dan merangkul kebersamaan dalam perayaan keberagaman budaya."
+  },
+  {
+    "id": "P2-TKP-17",
+    "number": 82,
+    "type": "TKP",
+    "subtopic": "Sosial Budaya",
+    "stem": "Di daerah penempatan baru, warga memiliki tradisi musyawarah malam hari setelah selesai bekerja di ladang, sementara jam kerja kantor Anda berakhir pukul 16.00. Untuk menyukseskan program pemberdayaan desa, Anda...",
+    "options": {
+      "A": "Memaksa warga datang ke kantor pada siang hari meski mengganggu pekerjaan mereka",
+      "B": "Menyesuaikan jadwal kunjungan dialog pada waktu luang warga sesuai kesepakatan bersama dengan tetap melapor surat tugas ke atasan",
+      "C": "Membatalkan dialog dan hanya menitipkan dokumen ke kepala desa",
+      "D": "Menganggap warga tidak kooperatif terhadap program pemerintah",
+      "E": "Meminta honor lembur tambahan dulu sebelum mau hadir"
+    },
+    "answer": "B",
+    "scores": {
+      "A": 2,
+      "B": 5,
+      "C": 4,
+      "D": 1,
+      "E": 3
+    },
+    "explanation": "Skor 5 (B) adaptif terhadap ritme sosial ekonomi masyarakat setempat dengan tetap menjaga prosedur tugas."
+  },
+  {
+    "id": "P2-TKP-18",
+    "number": 83,
+    "type": "TKP",
+    "subtopic": "Sosial Budaya",
+    "stem": "Saat rapat warga perumahan dinas, terjadi perdebatan mengenai penentuan lokasi pendirian pos keamanan dan tempat ibadah bersama. Sikap Anda sebagai warga sekaligus ASN...",
+    "options": {
+      "B": "Mendukung usulan kelompok yang paling banyak pengikutnya saja",
+      "C": "Mendorong musyawarah mufakat yang adil dengan mempertimbangkan aksesibilitas dan kenyamanan seluruh warga lintas latar belakang",
+      "D": "Tidak ikut rapat karena takut menyinggung tetangga",
+      "E": "Memaksakan lokasi dekat rumah pribadi Anda",
+      "A": "Menyindir kelompok lain di grup perumahan"
+    },
+    "answer": "C",
+    "scores": {
+      "B": 3,
+      "C": 5,
+      "D": 4,
+      "E": 2,
+      "A": 1
+    },
+    "explanation": "Skor 5 (C) mengedepankan musyawarah inklusif dan solusi adil bagi seluruh warga."
+  },
+  {
+    "id": "P2-TKP-19",
+    "number": 84,
+    "type": "TKP",
+    "subtopic": "Sosial Budaya",
+    "stem": "Seorang pegawai dari luar daerah kesulitan mendapatkan makanan yang sesuai dengan pantangan agamanya di kantin kantor yang baru buka. Tindakan Anda sebagai rekan kerja...",
+    "options": {
+      "C": "Menyuruhnya membawa bekal sendiri selamanya",
+      "D": "Membantunya merekomendasikan tempat makan yang sesuai di sekitar kantor dan menyampaikan masukan ke pengelola kantin agar menyediakan menu yang lebih inklusif",
+      "E": "Menertawakan pantangan makanannya",
+      "A": "Memintanya menyesuaikan diri dan memakan apa saja yang ada",
+      "B": "Diam saja karena bukan urusan Anda"
+    },
+    "answer": "D",
+    "scores": {
+      "C": 4,
+      "D": 5,
+      "E": 1,
+      "A": 2,
+      "B": 3
+    },
+    "explanation": "Skor 5 (D) peduli terhadap kebutuhan keyakinan rekan dan mendorong fasilitas kantor yang inklusif."
+  },
+  {
+    "id": "P2-TKP-20",
+    "number": 85,
+    "type": "TKP",
+    "subtopic": "Sosial Budaya",
+    "stem": "Anda ditugaskan mewawancarai masyarakat adat untuk pendataan sosial, namun warga tampak segan berbicara kepada pendatang luar. Sikap Anda...",
+    "options": {
+      "D": "Mengisi formulir pendataan dengan perkiraan sendiri agar cepat",
+      "E": "Mendekati tokoh lokal yang dipercaya warga terlebih dahulu, bersikap sopan menghormati tata krama setempat, dan menjelaskan tujuan pendataan secara terbuka",
+      "A": "Memaksa warga menjawab dengan nada formal kaku",
+      "B": "Meninggalkan desa dan melaporkan warga menolak didata",
+      "C": "Memberikan uang agar warga mau menjawab cepat"
+    },
+    "answer": "E",
+    "scores": {
+      "D": 1,
+      "E": 5,
+      "A": 3,
+      "B": 2,
+      "C": 4
+    },
+    "explanation": "Skor 5 (E) membangun kepercayaan sosial melalui kearifan lokal dan etika komunikasi."
+  },
+  {
+    "id": "P2-TKP-21",
+    "number": 86,
+    "type": "TKP",
+    "subtopic": "Sosial Budaya",
+    "stem": "Di media sosial beredar stereotip negatif terhadap suku tertentu yang kebetulan juga ada di tim kerja Anda. Rekan tersebut tampak murung. Sikap Anda...",
+    "options": {
+      "E": "Ikut membagikan unggahan tersebut untuk bahan candaan",
+      "A": "Memberinya dukungan moral, menegaskan bahwa tim menilai rekan berdasarkan profesionalisme dan integritas, serta menolak prasangka suku",
+      "B": "Menjauhinya agar tidak ikut terseret isu",
+      "C": "Mengajaknya membalas komentar warganet dengan emosi",
+      "D": "Menganggapnya hal biasa di internet"
+    },
+    "answer": "A",
+    "scores": {
+      "E": 1,
+      "A": 5,
+      "B": 2,
+      "C": 4,
+      "D": 3
+    },
+    "explanation": "Skor 5 (A) menguatkan solidaritas, anti-diskriminasi, dan keharmonisan tim."
+  },
+  {
+    "id": "P2-TKP-22",
+    "number": 87,
+    "type": "TKP",
+    "subtopic": "Sosial Budaya",
+    "stem": "Saat acara perpisahan pegawai senior, panitia memilih menu dan hiburan yang hanya mencerminkan budaya mayoritas tanpa melibatkan pegawai dari daerah lain. Sebagai panitia, usulan Anda...",
+    "options": {
+      "A": "Menyetujui saja karena lebih praktis",
+      "B": "Mengusulkan penampilan dan sajian yang merepresentasikan keragaman budaya seluruh anggota unit agar semua merasa dihargai",
+      "C": "Membatalkan seluruh hiburan agar adil",
+      "D": "Meminta pegawai minoritas tidak usah hadir",
+      "E": "Mengkritik ketua panitia di grup chat setelah acara selesai"
+    },
+    "answer": "B",
+    "scores": {
+      "A": 3,
+      "B": 5,
+      "C": 4,
+      "D": 1,
+      "E": 2
+    },
+    "explanation": "Skor 5 (B) mendorong representasi budaya yang adil dan merangkul seluruh anggota tim."
+  },
+  {
+    "id": "P2-TKP-23",
+    "number": 88,
+    "type": "TKP",
+    "subtopic": "TIK",
+    "stem": "Instansi Anda beralih ke sistem penyimpanan awan (cloud) resmi pemerintah untuk berbagi dokumen kerja, namun banyak pegawai masih mengirim file bolak-balik lewat email sehingga versi dokumen sering tertukar. Sikap Anda...",
+    "options": {
+      "B": "Tetap mengirim lampiran email seperti rekan lain agar tidak repot",
+      "C": "Mulai menata folder kerja di sistem cloud resmi, menjelaskan manfaat kontrol versi kepada tim, dan membantu rekan mengaksesnya",
+      "D": "Menyimpan seluruh dokumen kerja di flashdisk pribadi saja",
+      "E": "Mengunggah dokumen rahasia kantor ke layanan cloud pribadi gratis tanpa enkripsi",
+      "A": "Menunggu instruksi tegas dengan sanksi dari pimpinan"
+    },
+    "answer": "C",
+    "scores": {
+      "B": 2,
+      "C": 5,
+      "D": 3,
+      "E": 1,
+      "A": 4
+    },
+    "explanation": "Skor 5 (C) mendorong adopsi sistem kolaborasi digital resmi untuk akurasi versi dan keamanan."
+  },
+  {
+    "id": "P2-TKP-24",
+    "number": 89,
+    "type": "TKP",
+    "subtopic": "TIK",
+    "stem": "Anda diminta membuat laporan visual perkembangan program bulanan agar mudah dibaca pimpinan dalam waktu singkat. Pendekatan TIK terbaik adalah...",
+    "options": {
+      "C": "Mengirimkan tabel angka mentah ratusan baris tanpa ringkasan",
+      "D": "Memanfaatkan perangkat lunak pengolah data untuk membuat dasbor grafik ringkas yang interaktif dan akurat beserta poin analisis utama",
+      "E": "Menulis paragraf panjang tanpa grafik maupun tabel",
+      "A": "Menyalin tangkapan layar buram dari aplikasi lain",
+      "B": "Meminta staf lain membacakan laporan secara lisan saja"
+    },
+    "answer": "D",
+    "scores": {
+      "C": 3,
+      "D": 5,
+      "E": 2,
+      "A": 1,
+      "B": 4
+    },
+    "explanation": "Skor 5 (D) memanfaatkan teknologi visualisasi data untuk efektivitas pengambilan keputusan."
+  },
+  {
+    "id": "P2-TKP-25",
+    "number": 90,
+    "type": "TKP",
+    "subtopic": "TIK",
+    "stem": "Anda melihat seorang rekan meninggalkan komputer kerjanya dalam keadaan layar terbuka dan akun sistem keuangan masih masuk (login) saat ia pergi makan siang. Tindakan Anda...",
+    "options": {
+      "D": "Membiarkannya karena bukan komputer Anda",
+      "E": "Mengunci layar komputer (Win+L) untuk mengamankan akses dan mengingatkannya dengan ramah saat ia kembali tentang risiko keamanan data",
+      "A": "Membuka riwayat perambannya karena penasaran",
+      "B": "Mengubah kata sandinya untuk mengerjainya",
+      "C": "Mematikan paksa tombol listrik komputer hingga datanya hilang"
+    },
+    "answer": "E",
+    "scores": {
+      "D": 3,
+      "E": 5,
+      "A": 1,
+      "B": 2,
+      "C": 4
+    },
+    "explanation": "Skor 5 (E) menjaga keamanan sistem informasi instansi dan mengedukasi rekan secara konstruktif."
+  },
+  {
+    "id": "P2-TKP-26",
+    "number": 91,
+    "type": "TKP",
+    "subtopic": "TIK",
+    "stem": "Layanan pengaduan masyarakat melalui WhatsApp resmi kantor sering menumpuk pada malam hari karena tidak ada respons awal. Inisiatif TIK Anda...",
+    "options": {
+      "E": "Mematikan ponsel dinas sejak pukul 16.00 tanpa pesan apa pun",
+      "A": "Mengusulkan penggunaan pesan balasan otomatis (auto-reply) resmi yang memuat informasi jam layanan dan tautan formulir pengaduan daring",
+      "B": "Menghapus pesan yang masuk di luar jam kerja",
+      "C": "Meminta seluruh warga menelepon saja",
+      "D": "Membalas seadanya keesokan minggunya"
+    },
+    "answer": "A",
+    "scores": {
+      "E": 2,
+      "A": 5,
+      "B": 1,
+      "C": 3,
+      "D": 4
+    },
+    "explanation": "Skor 5 (A) memanfaatkan fitur otomasi sederhana untuk meningkatkan kepastian informasi publik."
+  },
+  {
+    "id": "P2-TKP-27",
+    "number": 92,
+    "type": "TKP",
+    "subtopic": "TIK",
+    "stem": "Instansi mewajibkan aktivasi autentikasi dua faktor (2FA) pada seluruh akun pegawai, namun beberapa rekan mengeluh langkah login jadi lebih panjang. Sikap Anda...",
+    "options": {
+      "A": "Ikut menonaktifkan 2FA jika memungkinkan",
+      "B": "Langsung mengaktifkan 2FA dan menjelaskan kepada rekan bahwa langkah ekstra tersebut krusial untuk melindungi data instansi dari peretasan",
+      "C": "Meminta bagian IT menghapus kewajiban 2FA",
+      "D": "Menggunakan kata sandi sederhana '123456' agar cepat mengetik",
+      "E": "Menunda aktivasi hingga akun diretas terlebih dahulu"
+    },
+    "answer": "B",
+    "scores": {
+      "A": 2,
+      "B": 5,
+      "C": 3,
+      "D": 1,
+      "E": 4
+    },
+    "explanation": "Skor 5 (B) patuh terhadap keamanan siber dan aktif membangun kesadaran keamanan digital di tim."
+  },
+  {
+    "id": "P2-TKP-28",
+    "number": 93,
+    "type": "TKP",
+    "subtopic": "TIK",
+    "stem": "Dalam pelaksanaan survei kepuasan masyarakat, instansi masih memakai kuesioner kertas yang memakan waktu rekap berminggu-minggu. Usulan Anda...",
+    "options": {
+      "B": "Tetap memakai kertas karena warga sudah terbiasa",
+      "C": "Menyediakan kode QR menuju formulir survei digital di loket sekaligus tetap menyediakan opsi kertas bagi lansia yang kesulitan gawai",
+      "D": "Menghapus survei kepuasan masyarakat",
+      "E": "Mengisi sendiri kuesioner kertas agar cepat direkap",
+      "A": "Mewajibkan warga mengunduh aplikasi berbayar"
+    },
+    "answer": "C",
+    "scores": {
+      "B": 3,
+      "C": 5,
+      "D": 1,
+      "E": 2,
+      "A": 4
+    },
+    "explanation": "Skor 5 (C) mendigitalisasi proses secara efisien sekaligus tetap inklusif bagi kelompok non-digital."
+  },
+  {
+    "id": "P2-TKP-29",
+    "number": 94,
+    "type": "TKP",
+    "subtopic": "TIK",
+    "stem": "File presentasi rapat penting yang tersimpan di laptop Anda tiba-tiba tidak bisa dibuka 30 menit sebelum rapat dimulai karena kerusakan lokal. Sikap Anda...",
+    "options": {
+      "C": "Membatalkan rapat secara mendadak karena panik",
+      "D": "Mengambil salinan cadangan (backup) dari penyimpanan cloud resmi instansi dan segera menyiapkan perangkat cadangan agar rapat tetap berjalan tepat waktu",
+      "E": "Menyalahkan teknisi IT di hadapan peserta rapat",
+      "A": "Berbicara tanpa data dan mengarang angka perkiraan",
+      "B": "Menunda rapat hingga minggu depan"
+    },
+    "answer": "D",
+    "scores": {
+      "C": 2,
+      "D": 5,
+      "E": 1,
+      "A": 3,
+      "B": 4
+    },
+    "explanation": "Skor 5 (D) menunjukkan kesiapan manajemen risiko digital (backup) dan ketenangan menyelesaikan masalah."
+  },
+  {
+    "id": "P2-TKP-30",
+    "number": 95,
+    "type": "TKP",
+    "subtopic": "Profesionalisme",
+    "stem": "Anda baru saja dipindahkan ke bagian yang bidang pekerjaannya belum pernah Anda tangani sebelumnya. Langkah pertama Anda di minggu awal...",
+    "options": {
+      "D": "Menunggu rekan kerja menyuruh Anda mengerjakan sesuatu",
+      "E": "Mempelajari regulasi, SOP, serta arsip pekerjaan unit baru secara aktif dan berdiskusi dengan atasan serta senior untuk menyamakan ekspektasi",
+      "A": "Mengajukan keberatan mutasi karena merasa tidak sesuai latar belakang",
+      "B": "Mengerjakan tugas hanya berdasarkan perkiraan pribadi tanpa membaca SOP",
+      "C": "Sering izin keluar ruangan karena belum punya banyak tugas"
+    },
+    "answer": "E",
+    "scores": {
+      "D": 3,
+      "E": 5,
+      "A": 2,
+      "B": 4,
+      "C": 1
+    },
+    "explanation": "Skor 5 (E) menunjukkan adaptabilitas profesional dan inisiatif tinggi mempelajari amanah baru."
+  },
+  {
+    "id": "P2-TKP-31",
+    "number": 96,
+    "type": "TKP",
+    "subtopic": "Profesionalisme",
+    "stem": "Seorang rekan kerja mengajak Anda memperpanjang jam istirahat siang hingga 1,5 jam dengan alasan pekerjaan hari itu sedang tidak terlalu padat. Sikap Anda...",
+    "options": {
+      "E": "Ikut saja sesekali karena memang sedang sepi",
+      "A": "Menolak secara halus, tetap kembali ke meja kerja tepat waktu sesuai jam dinas, dan memanfaatkan waktu luang untuk merapikan arsip atau evaluasi kerja",
+      "B": "Memarahinya keras-keras di kantin",
+      "C": "Ikut keluar kantor asal tidak ketahuan atasan",
+      "D": "Pulang lebih awal sekalian di sore hari"
+    },
+    "answer": "A",
+    "scores": {
+      "E": 2,
+      "A": 5,
+      "B": 4,
+      "C": 3,
+      "D": 1
+    },
+    "explanation": "Skor 5 (A) menjaga disiplin jam kerja dan produktivitas meskipun tidak sedang diawasi."
+  },
+  {
+    "id": "P2-TKP-32",
+    "number": 97,
+    "type": "TKP",
+    "subtopic": "Profesionalisme",
+    "stem": "Dalam rapat evaluasi proyek, pimpinan menegur tim Anda karena target ketercapaian triwulan meleset 10%. Padahal sebagian besar keterlambatan disebabkan oleh bagian yang Anda pegang. Sikap Anda...",
+    "options": {
+      "A": "Diam saja agar pimpinan tidak tahu itu bagian Anda",
+      "B": "Mengakui secara jujur bagian yang menjadi tanggung jawab Anda, memaparkan akar masalahnya secara objektif, dan mengajukan rencana percepatan",
+      "C": "Menyalahkan pihak eksternal dan cuaca",
+      "D": "Membela diri dengan menuduh rekan lain ikut lambat",
+      "E": "Mengajukan cuti agar terhindar dari evaluasi lanjutan"
+    },
+    "answer": "B",
+    "scores": {
+      "A": 3,
+      "B": 5,
+      "C": 2,
+      "D": 1,
+      "E": 4
+    },
+    "explanation": "Skor 5 (B) mencerminkan akuntabilitas, kejujuran, dan orientasi solusi."
+  },
+  {
+    "id": "P2-TKP-33",
+    "number": 98,
+    "type": "TKP",
+    "subtopic": "Profesionalisme",
+    "stem": "Anda diminta menjadi narasumber sosialisasi peraturan baru di hadapan 100 peserta minggu depan, namun Anda belum menguasai seluruh detail teknis pasalnya. Tindakan Anda...",
+    "options": {
+      "B": "Menolak penugasan karena takut salah bicara",
+      "C": "Mempelajari naskah regulasi secara mendalam, berkonsultasi dengan tim perumus aturan, dan menyiapkan materi presentasi jauh sebelum hari-H",
+      "D": "Membaca salinan PDF mentah di depan peserta tanpa persiapan",
+      "E": "Meminta staf magang menggantikan Anda menjadi pembicara",
+      "A": "Berbicara hal-hal umum saja agar tidak ditanya detail"
+    },
+    "answer": "C",
+    "scores": {
+      "B": 2,
+      "C": 5,
+      "D": 3,
+      "E": 1,
+      "A": 4
+    },
+    "explanation": "Skor 5 (C) bertanggung jawab penuh meningkatkan kompetensi sebelum menjalankan amanah."
+  },
+  {
+    "id": "P2-TKP-34",
+    "number": 99,
+    "type": "TKP",
+    "subtopic": "Profesionalisme",
+    "stem": "Setelah menempuh perjalanan dinas 3 hari, masih terdapat sisa uang harian dan penginapan yang tidak terpakai karena Anda mendapat fasilitas kamar yang lebih hemat sesuai aturan riil (at cost). Sikap Anda...",
+    "options": {
+      "C": "Menganggapnya sebagai bonus perjalanan dinas pribadi",
+      "D": "Mengembalikan seluruh sisa dana perjalanan dinas yang tidak terpakai ke bendahara/kas negara disertai bukti kuitansi asli yang sah",
+      "E": "Membelanjakannya untuk oleh-oleh seluruh staf kantor",
+      "A": "Meminta hotel mencetak kuitansi dengan tarif maksimal",
+      "B": "Menyimpannya di laci meja untuk keperluan darurat pribadi"
+    },
+    "answer": "D",
+    "scores": {
+      "C": 2,
+      "D": 5,
+      "E": 3,
+      "A": 1,
+      "B": 4
+    },
+    "explanation": "Skor 5 (D) menjaga akuntabilitas keuangan negara dan kejujuran pelaporan."
+  },
+  {
+    "id": "P2-TKP-35",
+    "number": 100,
+    "type": "TKP",
+    "subtopic": "Profesionalisme",
+    "stem": "Anda mendapatkan tugas memeriksa kelengkapan 50 berkas pengajuan dalam satu hari. Di berkas ke-45 mata Anda mulai lelah dan jam sudah menunjukkan pukul 16.30. Sikap Anda...",
+    "options": {
+      "D": "Meloloskan sisa 5 berkas tanpa membaca detail agar cepat pulang",
+      "E": "Beristirahat sejenak 5 menit untuk menyegarkan fokus lalu memeriksa 5 berkas terakhir dengan standar ketelitian yang sama hingga tuntas",
+      "A": "Menyimpan 5 berkas di laci tanpa mencatat statusnya",
+      "B": "Mengacak persetujuan secara acak",
+      "C": "Meminta satpam menandatangani berkas terakhir"
+    },
+    "answer": "E",
+    "scores": {
+      "D": 2,
+      "E": 5,
+      "A": 4,
+      "B": 3,
+      "C": 1
+    },
+    "explanation": "Skor 5 (E) menjaga konsistensi standar mutu dan ketelitian hingga pekerjaan selesai 100%."
+  },
+  {
+    "id": "P2-TKP-36",
+    "number": 101,
+    "type": "TKP",
+    "subtopic": "Profesionalisme",
+    "stem": "Seorang kenalan yang berprofesi sebagai kontraktor mengajak Anda makan malam mewah sambil membahas rencana proyek tender yang akan dibuka instansi Anda bulan depan. Sikap Anda...",
+    "options": {
+      "E": "Datang saja karena hanya makan malam biasa",
+      "A": "Menolak ajakan tersebut secara santun untuk menghindari konflik kepentingan serta menjaga objektivitas dan integritas proses tender",
+      "B": "Datang sambil meminta dibayari untuk rekan sekantor juga",
+      "C": "Menerima ajakan dengan syarat membahas proyeknya di luar jam kerja",
+      "D": "Mengutus staf Anda untuk hadir mewakilkan"
+    },
+    "answer": "A",
+    "scores": {
+      "E": 3,
+      "A": 5,
+      "B": 1,
+      "C": 2,
+      "D": 4
+    },
+    "explanation": "Skor 5 (A) mencegah konflik kepentingan sejak dini demi integritas pengadaan publik."
+  },
+  {
+    "id": "P2-TKP-37",
+    "number": 102,
+    "type": "TKP",
+    "subtopic": "Profesionalisme",
+    "stem": "Peraturan baru mengharuskan setiap pegawai mendokumentasikan arsip kerja mingguan secara rapi di portal kinerja, sementara sebelumnya Anda tidak terbiasa mencatat harian. Sikap Anda...",
+    "options": {
+      "A": "Menunda pengisian hingga akhir tahun dengan mengarang aktivitas",
+      "B": "Membiasakan diri mencatat progres harian secara jujur dan teratur setiap selesai bekerja agar mudah diunggah tepat waktu",
+      "C": "Menyalin catatan aktivitas milik rekan kerja",
+      "D": "Mengeluhkan aturan baru tersebut sepanjang rapat",
+      "E": "Mengisi portal hanya ketika diingatkan bendahara"
+    },
+    "answer": "B",
+    "scores": {
+      "A": 2,
+      "B": 5,
+      "C": 1,
+      "D": 3,
+      "E": 4
+    },
+    "explanation": "Skor 5 (B) menunjukkan kedisiplinan administrasi dan akuntabilitas kerja nyata."
+  },
+  {
+    "id": "P2-TKP-38",
+    "number": 103,
+    "type": "TKP",
+    "subtopic": "Anti-Radikalisme",
+    "stem": "Seorang pegawai baru terlihat membagikan buku saku di meja rekan kerja yang isinya menyatakan bahwa sistem pemerintahan demokratis NKRI adalah sistem sesat yang wajib diganti. Tindakan Anda...",
+    "options": {
+      "B": "Membaca buku tersebut diam-diam tanpa melapor",
+      "C": "Menolak buku tersebut, meluruskan secara persuasif kewajiban sumpah setia ASN pada Pancasila dan NKRI, serta melaporkan temuan tersebut kepada pimpinan/unit pembinaan",
+      "D": "Mengumpulkan pegawai lain untuk menghakimi dan mengusirnya dari ruangan",
+      "E": "Membuang buku ke tempat sampah tanpa memberi tahu siapa pun",
+      "A": "Membiarkannya karena menganggap itu kebebasan membaca"
+    },
+    "answer": "C",
+    "scores": {
+      "B": 2,
+      "C": 5,
+      "D": 4,
+      "E": 3,
+      "A": 1
+    },
+    "explanation": "Skor 5 (C) mengikuti langkah berjenjang: tolak, edukasi persuasif tentang sumpah ASN, dan lapor resmi ke pembina."
+  },
+  {
+    "id": "P2-TKP-39",
+    "number": 104,
+    "type": "TKP",
+    "subtopic": "Anti-Radikalisme",
+    "stem": "Beredar pesan berantai di media sosial yang mencatut logo instansi pemerintah dan menghasut warga menolak program vaksinasi atau layanan publik dengan narasi ancaman konspirasi. Sikap Anda...",
+    "options": {
+      "C": "Membiarkannya karena bukan tugas humas",
+      "D": "Tidak ikut menyebarkan, mengonfirmasi fakta melalui kanal resmi instansi, melaporkan konten hoaks ke unit humas/Komdigi, dan membantu membagikan klarifikasi resmi",
+      "E": "Ikut meneruskan ke grup keluarga dengan tulisan 'katanya begini'",
+      "A": "Berdebat kasar di kolom komentar akun anonim",
+      "B": "Menghapus seluruh grup media sosial Anda"
+    },
+    "answer": "D",
+    "scores": {
+      "C": 2,
+      "D": 5,
+      "E": 1,
+      "A": 4,
+      "B": 3
+    },
+    "explanation": "Skor 5 (D) melakukan verifikasi, pelaporan hoaks, dan diseminasi klarifikasi resmi secara bertanggung jawab."
+  },
+  {
+    "id": "P2-TKP-40",
+    "number": 105,
+    "type": "TKP",
+    "subtopic": "Anti-Radikalisme",
+    "stem": "Dalam kegiatan orientasi CPNS, seorang peserta berpendapat bahwa pegawai tidak perlu mengikuti upacara bendera karena dianggap bentuk pengkultusan simbol. Tanggapan Anda...",
+    "options": {
+      "D": "Membenarkan pendapatnya agar tidak terjadi perdebatan",
+      "E": "Menjelaskan dengan bijak dan santun bahwa penghormatan bendera adalah wujud disiplin kebangsaan dan rasa syukur atas kemerdekaan NKRI, bukan pengkultusan",
+      "A": "Menyorakinya di depan peserta lain",
+      "B": "Diam saja dan pura-pura tidak mendengar",
+      "C": "Memintanya langsung mengundurkan diri saat itu juga"
+    },
+    "answer": "E",
+    "scores": {
+      "D": 1,
+      "E": 5,
+      "A": 2,
+      "B": 3,
+      "C": 4
+    },
+    "explanation": "Skor 5 (E) meluruskan pemahaman keliru secara rasional, santun, dan edukatif."
+  },
+  {
+    "id": "P2-TKP-41",
+    "number": 106,
+    "type": "TKP",
+    "subtopic": "Anti-Radikalisme",
+    "stem": "Anda melihat unggahan akun media sosial seorang rekan kerja yang secara terbuka memuji aksi terorisme dan menyebut pelaku kekerasan sebagai pahlawan. Sikap Anda...",
+    "options": {
+      "D": "Memberi tanda suka (like) sebagai bentuk pertemanan",
+      "E": "Mengabaikannya karena itu akun pribadi di luar jam kerja",
+      "A": "Menyimpan tangkapan layar bukti, mengingatkan rekan tentang bahaya paham terorisme serta pelanggaran kode etik ASN, dan melaporkannya ke pejabat pembina kepegawaian",
+      "B": "Membagikan ulang unggahan tersebut agar ramai dikomentari",
+      "C": "Memblokir akunnya lalu melupakannya"
+    },
+    "answer": "A",
+    "scores": {
+      "D": 1,
+      "E": 3,
+      "A": 5,
+      "B": 2,
+      "C": 4
+    },
+    "explanation": "Skor 5 (A) bertindak tegas atas dukungan terhadap terorisme dengan bukti dan pelaporan berjenjang."
+  },
+  {
+    "id": "P2-TKP-42",
+    "number": 107,
+    "type": "TKP",
+    "subtopic": "Anti-Radikalisme",
+    "stem": "Saat membina karang taruna di lingkungan tempat tinggal, Anda mendapati seorang remaja mulai terpengaruh propaganda ekstremis dari gim daring dan forum tertutup. Tindakan Anda...",
+    "options": {
+      "A": "Membiarkannya karena bukan anak kandung Anda",
+      "B": "Mengajak dialog empatik bersama orang tuanya, melibatkan tokoh masyarakat/pemuka agama moderat, dan mengarahkannya pada kegiatan positif kebangsaan",
+      "C": "Melarangnya memegang ponsel selamanya tanpa penjelasan",
+      "D": "Mengucilkannya dari seluruh kegiatan pemuda",
+      "E": "Memarahinya di depan teman-temannya"
+    },
+    "answer": "B",
+    "scores": {
+      "A": 2,
+      "B": 5,
+      "C": 4,
+      "D": 1,
+      "E": 3
+    },
+    "explanation": "Skor 5 (B) melakukan deteksi dini dan pendampingan kolaboratif bersama keluarga dan tokoh moderat."
+  },
+  {
+    "id": "P2-TKP-43",
+    "number": 108,
+    "type": "TKP",
+    "subtopic": "Anti-Radikalisme",
+    "stem": "Sekelompok orang tidak dikenal mendatangi kantor kelurahan dan memaksa aparatur menghentikan pelayanan bagi warga yang berbeda keyakinan. Sebagai aparatur yang bertugas, sikap Anda...",
+    "options": {
+      "B": "Menuruti paksaan tersebut demi menghindari keributan",
+      "C": "Tetap melayani warga secara adil sesuai konstitusi, berkomunikasi tenang bahwa layanan publik wajib nondiskriminatif, dan segera berkoordinasi dengan aparat keamanan bila ada ancaman",
+      "D": "Menutup kantor selama seminggu penuh",
+      "E": "Meminta warga yang ditolak mengurus dokumen di kota lain",
+      "A": "Menantang kelompok tersebut berkelahi di halaman kantor"
+    },
+    "answer": "C",
+    "scores": {
+      "B": 1,
+      "C": 5,
+      "D": 3,
+      "E": 2,
+      "A": 4
+    },
+    "explanation": "Skor 5 (C) melindungi hak konstitusional warga tanpa diskriminasi dan mengutamakan prosedur pengamanan sah."
+  },
+  {
+    "id": "P2-TKP-44",
+    "number": 109,
+    "type": "TKP",
+    "subtopic": "Anti-Radikalisme",
+    "stem": "Dalam sebuah seminar moderasi beragama, peserta berdebat panas tentang batas toleransi dalam kehidupan bernegara. Sebagai peserta ASN, kontribusi Anda...",
+    "options": {
+      "C": "Memanaskan suasana dengan menyalahkan kelompok tertentu",
+      "D": "Menyampaikan gagasan konstruktif bahwa moderasi beragama menjaga keseimbangan antara ketaatan beragama dan komitmen kebangsaan dalam bingkai Bhinneka Tunggal Ika",
+      "E": "Tidur selama sesi berlangsung",
+      "A": "Memaksa seluruh peserta menyetujui satu tafsir tunggal",
+      "B": "Keluar dari ruang seminar sebelum diskusi selesai"
+    },
+    "answer": "D",
+    "scores": {
+      "C": 1,
+      "D": 5,
+      "E": 2,
+      "A": 3,
+      "B": 4
+    },
+    "explanation": "Skor 5 (D) menyumbangkan perspektif moderat, menyejukkan, dan berlandaskan konsensus kebangsaan."
+  },
+  {
+    "id": "P2-TKP-45",
+    "number": 110,
+    "type": "TKP",
+    "subtopic": "Anti-Radikalisme",
+    "stem": "Anda menemukan situs web palsu menyerupai portal rekrutmen instansi yang ternyata menyebarkan propaganda ideologi terlarang sekaligus penipuan data pelamar. Langkah Anda...",
+    "options": {
+      "D": "Membiarkannya karena bukan tugas pribadi Anda",
+      "E": "Melaporkan tautan situs palsu tersebut ke tim IT/humas instansi dan kanal aduan konten negatif resmi agar segera diblokir serta diumumkan klarifikasinya",
+      "A": "Mengklik semua tautan di dalamnya karena penasaran",
+      "B": "Menyebarkan tautannya tanpa peringatan ke grup chat",
+      "C": "Menunggu ada korban yang melapor terlebih dahulu"
+    },
+    "answer": "E",
+    "scores": {
+      "D": 2,
+      "E": 5,
+      "A": 3,
+      "B": 1,
+      "C": 4
+    },
+    "explanation": "Skor 5 (E) mengambil tindakan pencegahan cepat melalui kanal resmi instansi dan otoritas siber."
+  }
+]

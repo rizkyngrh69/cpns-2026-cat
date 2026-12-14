@@ -1,0 +1,482 @@
+[
+  {
+    "id": "P5-TWK-01",
+    "number": 1,
+    "type": "TWK",
+    "subtopic": "Nasionalisme",
+    "stem": "Peristiwa Sumpah Palapa yang diucapkan Mahapatih Gajah Mada pada masa Kerajaan Majapahit kerap dijadikan inspirasi sejarah dalam wawasan nusantara modern karena...",
+    "options": {
+      "E": "Mengajarkan pemisahan pulau-pulau di Nusantara",
+      "A": "Mencerminkan tekad persatuan wilayah kepulauan Nusantara di bawah cita-cita kebangsaan bersama",
+      "B": "Menghapuskan seluruh bahasa daerah di Jawa",
+      "C": "Menolak hubungan perdagangan maritim internasional",
+      "D": "Membentuk sistem parlementer modern pada abad ke-14"
+    },
+    "answer": "A",
+    "explanation": "Sumpah Palapa menjadi simbol historis semangat penyatuan wilayah kepulauan Nusantara yang kemudian mengilhami kesadaran persatuan Indonesia."
+  },
+  {
+    "id": "P5-TWK-02",
+    "number": 2,
+    "type": "TWK",
+    "subtopic": "Nasionalisme",
+    "stem": "Seorang atlet nasional asal Indonesia menolak tawaran naturalisasi dengan bayaran fantastis dari negara lain agar tetap dapat mengibarkan bendera Merah Putih di kejuaraan dunia. Sikap tersebut merupakan cerminan...",
+    "options": {
+      "B": "Nasionalisme dan kecintaan tulus terhadap tanah air",
+      "C": "Ketidakmampuan bersaing di level internasional",
+      "D": "Penolakan terhadap sportivitas olahraga global",
+      "E": "Keterpaksaan karena aturan visa",
+      "A": "Sikap fanatisme sempit terhadap suku tertentu"
+    },
+    "answer": "B",
+    "explanation": "Memilih tetap membela Merah Putih di atas keuntungan materi pribadi merupakan manifestasi cinta tanah air."
+  },
+  {
+    "id": "P5-TWK-03",
+    "number": 3,
+    "type": "TWK",
+    "subtopic": "Nasionalisme",
+    "stem": "Dalam sidang BPUPKI kedua (10–17 Juli 1945), dibentuk Panitia Perancang Undang-Undang Dasar yang diketuai oleh...",
+    "options": {
+      "B": "Drs. Moh. Hatta",
+      "C": "Ir. Soekarno",
+      "D": "Prof. Dr. Soepomo",
+      "E": "Mr. Moh. Yamin",
+      "A": "Dr. Radjiman Wedyodiningrat"
+    },
+    "answer": "C",
+    "explanation": "Ir. Soekarno mengetuai Panitia Perancang UUD dalam sidang BPUPKI II, sementara Prof. Soepomo mengetuai Panitia Kecil perancang batang tubuh UUD."
+  },
+  {
+    "id": "P5-TWK-04",
+    "number": 4,
+    "type": "TWK",
+    "subtopic": "Nasionalisme",
+    "stem": "Mengapa peran pers perjuangan pada masa pergerakan nasional (seperti surat kabar Medan Prijaji pimpinan Tirto Adhi Soerjo) sangat penting bagi tumbuhnya nasionalisme Indonesia?",
+    "options": {
+      "D": "Menjadi media penyebar kesadaran harga diri bangsa, kritik terhadap kolonialisme, dan pemersatu gagasan kemerdekaan lintas daerah",
+      "E": "Hanya memuat iklan perdagangan perusahaan Belanda",
+      "A": "Melarang pembacaan tulisan berbahasa Melayu",
+      "B": "Membatasi sirkulasi koran hanya untuk pejabat kolonial",
+      "C": "Menggantikan fungsi organisasi pendidikan"
+    },
+    "answer": "D",
+    "explanation": "Pers nasional menjadi alat mobilisasi kesadaran kebangsaan dan penyebaran gagasan kemerdekaan kepada masyarakat luas."
+  },
+  {
+    "id": "P5-TWK-05",
+    "number": 5,
+    "type": "TWK",
+    "subtopic": "Nasionalisme",
+    "stem": "Seorang insinyur ASN mengembangkan teknologi pengolahan air bersih murah untuk desa tertinggal menggunakan komponen lokal Indonesia agar masyarakat tidak bergantung pada suku cadang impor mahal. Tindakan ini memadukan inovasi dengan nilai...",
+    "options": {
+      "E": "Nasionalisme dan kemandirian teknologi bangsa",
+      "A": "Chauvinisme antarsuku",
+      "B": "Penolakan terhadap ilmu teknik modern",
+      "C": "Monopoli proyek daerah",
+      "D": "Kepatuhan pasif tanpa kreativitas"
+    },
+    "answer": "E",
+    "explanation": "Mengoptimalkan sumber daya lokal untuk memecahkan masalah rakyat merupakan wujud nasionalisme produktif dan kemandirian bangsa."
+  },
+  {
+    "id": "P5-TWK-06",
+    "number": 6,
+    "type": "TWK",
+    "subtopic": "Nasionalisme",
+    "stem": "Perbedaan utama antara Kongres Pemuda I (1926) dan Kongres Pemuda II (1928) adalah...",
+    "options": {
+      "A": "Kongres Pemuda I masih menumbuhkan cita-cita persatuan di tengah kuatnya sifat kedaerahan, sedangkan Kongres Pemuda II berhasil menyatukannya dalam ikrar Sumpah Pemuda",
+      "B": "Kongres Pemuda I dilaksanakan di Belanda, sedangkan Kongres Pemuda II di Tokyo",
+      "C": "Kongres Pemuda I menghasilkan UUD 1945",
+      "D": "Kongres Pemuda II menolak penggunaan bahasa Indonesia",
+      "E": "Kongres Pemuda I hanya diikuti organisasi buruh"
+    },
+    "answer": "A",
+    "explanation": "Kongres Pemuda I merintis gagasan persatuan organisasi pemuda daerah, yang kemudian dikristalkan menjadi ikrar satu tanah air, bangsa, dan bahasa pada Kongres Pemuda II (1928)."
+  },
+  {
+    "id": "P5-TWK-07",
+    "number": 7,
+    "type": "TWK",
+    "subtopic": "Integritas",
+    "stem": "Seorang pegawai negeri menolak menerima uang 'ucapan terima kasih' dari pemenang lelang proyek yang sudah selesai sesuai prosedur. Meskipun proyek telah rampung dan tidak ada syarat tambahan, penolakan tersebut wajib dilakukan karena...",
+    "options": {
+      "B": "Pemberian tersebut berkaitan dengan jabatan dan berpotensi memengaruhi objektivitas pada penugasan berikutnya (gratifikasi)",
+      "C": "Uang tersebut jumlahnya terlalu kecil untuk dibagi rata",
+      "D": "Pegawai negeri dilarang menerima gaji bulanan",
+      "E": "Pemenang lelang tidak datang ke rumah pribadi pegawai",
+      "A": "Aturan hanya melarang pemberian barang elektronik"
+    },
+    "answer": "B",
+    "explanation": "Gratifikasi pasca-proyek dari mitra kerja tetap dilarang karena berkaitan dengan jabatan dan dapat merusak independensi ASN di masa mendatang."
+  },
+  {
+    "id": "P5-TWK-08",
+    "number": 8,
+    "type": "TWK",
+    "subtopic": "Integritas",
+    "stem": "Seorang pegawai inspektorat menemukan bukti kuat bahwa pejabat tinggi di instansinya melakukan perjalanan dinas fiktif. Meskipun mendapat tekanan halus agar temuan dihapus dari laporan audit, ia tetap mencantumkan seluruh bukti secara objektif. Sikap ini mencerminkan...",
+    "options": {
+      "C": "Keberanian moral dan keteguhan integritas di atas tekanan kekuasaan",
+      "D": "Ketidakpatuhan terhadap hierarki birokrasi",
+      "E": "Sikap mencari sensasi di lingkungan kantor",
+      "A": "Pelanggaran kerahasiaan tim audit",
+      "B": "Ketidakmampuan berkomunikasi dengan pimpinan"
+    },
+    "answer": "C",
+    "explanation": "Berani menyuarakan dan mencatat kebenaran audit di tengah tekanan merupakan puncak nilai keberanian dan kejujuran dalam integritas."
+  },
+  {
+    "id": "P5-TWK-09",
+    "number": 9,
+    "type": "TWK",
+    "subtopic": "Integritas",
+    "stem": "Apa yang dimaksud dengan 'benturan kepentingan' (conflict of interest) dalam penyelenggaraan pemerintahan?",
+    "options": {
+      "D": "Situasi di mana pejabat memiliki kepentingan pribadi, keluarga, atau golongan yang berpotensi memengaruhi objektivitas keputusan jabatannya",
+      "E": "Perbedaan pendapat teknis dalam rapat anggaran",
+      "A": "Persaingan sehat antarpeserta lelang terbuka",
+      "B": "Pembagian tugas antara dua kementerian berbeda",
+      "C": "Penggunaan aplikasi digital untuk pelayanan publik"
+    },
+    "answer": "D",
+    "explanation": "Benturan kepentingan terjadi saat kepentingan pribadi/relasi berpotensi mencederai netralitas dan objektivitas keputusan publik."
+  },
+  {
+    "id": "P5-TWK-10",
+    "number": 10,
+    "type": "TWK",
+    "subtopic": "Integritas",
+    "stem": "Seorang petugas loket tidak sengaja salah memberi kembalian biaya retribusi resmi berlebih Rp50.000 kepada kas daerah, lalu segera mencatat selisihnya dalam berita acara penyetoran harian secara transparan. Perilaku ini menunjukkan...",
+    "options": {
+      "E": "Kejujuran dan tanggung jawab akuntabel",
+      "A": "Kecerobohan yang harus ditutupi",
+      "B": "Upaya mencari keuntungan pribadi",
+      "C": "Penghindaran pemeriksaan bendahara",
+      "D": "Pelanggaran prosedur kas negara"
+    },
+    "answer": "E",
+    "explanation": "Mengakui dan mencatat selisih secara terbuka adalah wujud kejujuran dan akuntabilitas."
+  },
+  {
+    "id": "P5-TWK-11",
+    "number": 11,
+    "type": "TWK",
+    "subtopic": "Integritas",
+    "stem": "Salah satu ciri khas ASN yang memegang teguh nilai 'Tanggung Jawab' adalah...",
+    "options": {
+      "A": "Menuntaskan pekerjaan hingga hasil akhir terverifikasi tanpa melempar kesalahan kepada orang lain saat terjadi kendala",
+      "B": "Selalu menunggu instruksi detail untuk setiap hal kecil",
+      "C": "Menyalahkan bawahan jika target unit gagal tercapai",
+      "D": "Meninggalkan pekerjaan sebelum selesai saat jam pulang tiba",
+      "E": "Mengambil kredit atas keberhasilan rekan kerja"
+    },
+    "answer": "A",
+    "explanation": "Tanggung jawab berarti kesediaan menanggung amanah dan menyelesaikan tugas dengan mutu terjaga."
+  },
+  {
+    "id": "P5-TWK-12",
+    "number": 12,
+    "type": "TWK",
+    "subtopic": "Integritas",
+    "stem": "Sistem pengadaan barang/jasa pemerintah secara elektronik (e-procurement / e-catalog) dirancang terutama untuk memperkuat integritas birokrasi karena...",
+    "options": {
+      "B": "Mengurangi pertemuan tatap muka langsung yang rawan transaksi suap dan membuka jejak audit digital yang transparan",
+      "C": "Membatasi peserta tender hanya untuk perusahaan keluarga pejabat",
+      "D": "Menghapus kewajiban pengiriman barang sesuai spesifikasi",
+      "E": "Menjamin harga barang selalu naik setiap tahun",
+      "A": "Menghilangkan peran panitia pengadaan"
+    },
+    "answer": "B",
+    "explanation": "Digitalisasi pengadaan meminimalkan interaksi transaksional tertutup dan menyediakan rekam jejak yang dapat diaudit."
+  },
+  {
+    "id": "P5-TWK-13",
+    "number": 13,
+    "type": "TWK",
+    "subtopic": "Bela Negara",
+    "stem": "Dalam menghadapi ancaman siber terhadap infrastruktur kritis nasional (seperti perbankan, listrik, dan pusat data kependudukan), lembaga pemerintah yang berperan mengoordinasikan keamanan dan ketahanan siber nasional adalah...",
+    "options": {
+      "C": "Badan Siber dan Sandi Negara (BSSN)",
+      "D": "Badan Meteorologi, Klimatologi, dan Geofisika (BMKG)",
+      "E": "Badan Pusat Statistik (BPS)",
+      "A": "Perpustakaan Nasional",
+      "B": "Komisi Pemilihan Umum (KPU)"
+    },
+    "answer": "C",
+    "explanation": "BSSN bertugas melaksanakan tugas pemerintahan di bidang keamanan siber dan persandian untuk mendukung ketahanan nasional."
+  },
+  {
+    "id": "P5-TWK-14",
+    "number": 14,
+    "type": "TWK",
+    "subtopic": "Bela Negara",
+    "stem": "Mengapa pelestarian terumbu karang dan penjagaan batas wilayah perairan Indonesia dari penangkapan ikan ilegal (illegal fishing) merupakan bagian penting dari bela negara?",
+    "options": {
+      "D": "Karena menjaga kedaulatan wilayah laut NKRI sekaligus melindungi sumber daya ekonomi bangsa bagi generasi mendatang",
+      "E": "Karena melarang nelayan tradisional Indonesia melaut",
+      "A": "Karena hanya angkatan darat yang bertugas di laut",
+      "B": "Karena Indonesia tidak memiliki batas laut teritorial",
+      "C": "Karena sumber daya laut tidak berdampak pada ekonomi nasional"
+    },
+    "answer": "D",
+    "explanation": "Sebagai negara kepulauan, menjaga kedaulatan maritim dan sumber daya laut dari pencurian merupakan bentuk pertahanan kedaulatan dan ekonomi bangsa."
+  },
+  {
+    "id": "P5-TWK-15",
+    "number": 15,
+    "type": "TWK",
+    "subtopic": "Bela Negara",
+    "stem": "Seorang pegawai negeri sipil mengikuti pelatihan dasar pertahanan sipil, tanggap darurat bencana, serta pertolongan pertama pada kecelakaan di daerah rawan gempa. Hal ini mencerminkan nilai dasar bela negara...",
+    "options": {
+      "E": "Memiliki kemampuan awal bela negara",
+      "A": "Dominasi militer di lingkungan sipil",
+      "B": "Penolakan terhadap tugas administrasi kantor",
+      "C": "Kepentingan pribadi mencari sertifikat",
+      "D": "Penggantian tugas kepolisian"
+    },
+    "answer": "E",
+    "explanation": "Kesiapsiagaan fisik, mental, dan keterampilan tanggap darurat merupakan perwujudan nilai kemampuan awal bela negara."
+  },
+  {
+    "id": "P5-TWK-16",
+    "number": 16,
+    "type": "TWK",
+    "subtopic": "Bela Negara",
+    "stem": "Manakah di antara situasi berikut yang merupakan contoh ancaman non-militer berdimensi sosial budaya?",
+    "options": {
+      "A": "Memudarnya semangat gotong royong serta merebaknya gaya hidup konsumtif dan individualisme ekstrem yang memicu kesenjangan sosial",
+      "B": "Pelanggaran batas udara oleh pesawat tempur negara lain",
+      "C": "Penempatan kapal selam asing di perairan teritorial tanpa izin",
+      "D": "Serangan artileri di perbatasan darat",
+      "E": "Latihan gabungan pasukan penjaga perdamaian PBB"
+    },
+    "answer": "A",
+    "explanation": "Erosi nilai gotong royong, konsumerisme ekstrem, dan konflik sosial merupakan ancaman non-militer di bidang sosial budaya."
+  },
+  {
+    "id": "P5-TWK-17",
+    "number": 17,
+    "type": "TWK",
+    "subtopic": "Bela Negara",
+    "stem": "Setia pada Pancasila sebagai ideologi negara dalam 5 nilai dasar bela negara berarti...",
+    "options": {
+      "B": "Meyakini, mengamalkan, dan mempertahankan nilai-nilai Pancasila dari berbagai upaya penggantian ideologi bangsa",
+      "C": "Sekadar menghafal lima sila tanpa menerapkannya",
+      "D": "Menolak seluruh kerja sama ekonomi dengan negara lain",
+      "E": "Mengutamakan kepentingan kelompok sendiri di atas hukum",
+      "A": "Membatasi kebebasan beribadah warga negara"
+    },
+    "answer": "B",
+    "explanation": "Kesetiaan pada Pancasila diwujudkan dengan pengamalan nilai-nilainya dan keteguhan menjaga dasar negara."
+  },
+  {
+    "id": "P5-TWK-18",
+    "number": 18,
+    "type": "TWK",
+    "subtopic": "Pilar Negara",
+    "stem": "Menurut UUD 1945 Pasal 20 Ayat (1), lembaga negara yang memegang kekuasaan membentuk undang-undang adalah...",
+    "options": {
+      "B": "Majelis Permusyawaratan Rakyat (MPR)",
+      "C": "Dewan Perwakilan Rakyat (DPR)",
+      "D": "Mahkamah Konstitusi (MK)",
+      "E": "Dewan Perwakilan Daerah (DPD)",
+      "A": "Komisi Yudisial (KY)"
+    },
+    "answer": "C",
+    "explanation": "Pasal 20 Ayat (1) UUD 1945 hasil amandemen menegaskan DPR memegang kekuasaan membentuk undang-undang (pergeseran kekuasaan legislatif dari Presiden ke DPR)."
+  },
+  {
+    "id": "P5-TWK-19",
+    "number": 19,
+    "type": "TWK",
+    "subtopic": "Pilar Negara",
+    "stem": "Perubahan kekuasaan membentuk undang-undang dari tangan Presiden ke tangan DPR merupakan fokus utama pada...",
+    "options": {
+      "D": "Amandemen Pertama UUD 1945 (1999)",
+      "E": "Amandemen Kedua UUD 1945 (2000)",
+      "A": "Amandemen Ketiga UUD 1945 (2001)",
+      "B": "Amandemen Keempat UUD 1945 (2002)",
+      "C": "Dekrit Presiden 1959"
+    },
+    "answer": "D",
+    "explanation": "Amandemen Pertama (1999) membatasi kekuasaan Presiden dan menggeser kekuasaan legislatif utama ke DPR."
+  },
+  {
+    "id": "P5-TWK-20",
+    "number": 20,
+    "type": "TWK",
+    "subtopic": "Pilar Negara",
+    "stem": "Seorang ketua RT mengutamakan dialog terbuka bersama seluruh warga untuk menyepakati jadwal ronda malam dan tidak memaksakan kehendaknya meskipun ia ketua lingkungan. Sikap tersebut paling mencerminkan Pancasila sila ke...",
+    "options": {
+      "B": "Pertama",
+      "C": "Kedua",
+      "D": "Ketiga",
+      "E": "Keempat",
+      "A": "Kelima"
+    },
+    "answer": "E",
+    "explanation": "Tidak memaksakan kehendak kepada orang lain dan mengutamakan musyawarah mufakat adalah inti Sila ke-4."
+  },
+  {
+    "id": "P5-TWK-21",
+    "number": 21,
+    "type": "TWK",
+    "subtopic": "Pilar Negara",
+    "stem": "Dalam hierarki peraturan perundang-undangan RI menurut UU No. 12 Tahun 2011 (sebagaimana diubah UU No. 13 Tahun 2022), kedudukan tertinggi berada pada...",
+    "options": {
+      "E": "Ketetapan MPR",
+      "A": "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945",
+      "B": "Undang-Undang / Perppu",
+      "C": "Peraturan Pemerintah",
+      "D": "Peraturan Presiden"
+    },
+    "answer": "A",
+    "explanation": "UUD NRI Tahun 1945 merupakan hukum dasar tertinggi dalam tata urutan peraturan perundang-undangan Indonesia."
+  },
+  {
+    "id": "P5-TWK-22",
+    "number": 22,
+    "type": "TWK",
+    "subtopic": "Pilar Negara",
+    "stem": "Pasal 35 UUD 1945 secara tegas menetapkan bahwa Bendera Negara Indonesia ialah...",
+    "options": {
+      "B": "Sang Merah Putih",
+      "C": "Garuda Pancasila",
+      "D": "Bahasa Indonesia",
+      "E": "Indonesia Raya",
+      "A": "Bhinneka Tunggal Ika"
+    },
+    "answer": "B",
+    "explanation": "Pasal 35 UUD 1945 berbunyi: 'Bendera Negara Indonesia ialah Sang Merah Putih.'"
+  },
+  {
+    "id": "P5-TWK-23",
+    "number": 23,
+    "type": "TWK",
+    "subtopic": "Pilar Negara",
+    "stem": "Hak asasi manusia untuk memperoleh pendidikan, mengembangkan diri melalui pemenuhan kebutuhan dasarnya, dan mendapat manfaat dari ilmu pengetahuan dan teknologi diatur dalam UUD 1945...",
+    "options": {
+      "C": "Pasal 28C Ayat (1)",
+      "D": "Pasal 35",
+      "E": "Pasal 36B",
+      "A": "Pasal 7A",
+      "B": "Pasal 22E"
+    },
+    "answer": "C",
+    "explanation": "Pasal 28C Ayat (1) UUD 1945 menjamin hak setiap orang mengembangkan diri melalui pemenuhan kebutuhan dasar, mendapat pendidikan, serta manfaat IPTEK."
+  },
+  {
+    "id": "P5-TWK-24",
+    "number": 24,
+    "type": "TWK",
+    "subtopic": "Pilar Negara",
+    "stem": "Salah satu wujud nyata pengamalan Pancasila sila ketiga di lingkungan instansi pemerintah adalah...",
+    "options": {
+      "D": "Menjaga persatuan dan kekompakan antarpegawai lintas suku dan daerah demi keberhasilan pelayanan negara",
+      "E": "Membentuk kelompok arisan eksklusif berdasarkan asal provinsi saja",
+      "A": "Menggunakan fasilitas kantor untuk kepentingan pribadi",
+      "B": "Menunda pelaksanaan keputusan rapat yang sudah disepakati",
+      "C": "Menolak melayani warga dari luar daerah"
+    },
+    "answer": "D",
+    "explanation": "Merawat persatuan di atas perbedaan latar belakang daerah demi kepentingan bangsa dan negara mencerminkan Sila ke-3."
+  },
+  {
+    "id": "P5-TWK-25",
+    "number": 25,
+    "type": "TWK",
+    "subtopic": "Pilar Negara",
+    "stem": "Berdasarkan Pasal 18B Ayat (2) UUD 1945, negara mengakui dan menghormati kesatuan-kesatuan masyarakat hukum adat beserta hak-hak tradisionalnya sepanjang...",
+    "options": {
+      "E": "Masih hidup dan sesuai dengan perkembangan masyarakat dan prinsip Negara Kesatuan Republik Indonesia yang diatur dalam undang-undang",
+      "A": "Memiliki angkatan bersenjata tersendiri yang terpisah dari TNI",
+      "B": "Menolak seluruh peraturan pemerintah pusat",
+      "C": "Berada di luar wilayah hukum Indonesia",
+      "D": "Menggunakan mata uang terpisah dari rupiah"
+    },
+    "answer": "E",
+    "explanation": "Pasal 18B Ayat (2) UUD 1945 mengakui masyarakat hukum adat sepanjang masih hidup dan selaras dengan perkembangan masyarakat serta prinsip NKRI."
+  },
+  {
+    "id": "P5-TWK-26",
+    "number": 26,
+    "type": "TWK",
+    "subtopic": "Bahasa Indonesia",
+    "stem": "Manakah kalimat berikut yang seluruh ejaan, kata baku, dan strukturnya efektif sesuai EYD V?",
+    "options": {
+      "A": "Menurut pendapat ahli menyatakan bahwa literasi digital sangat penting.",
+      "B": "Para ahli menyatakan bahwa literasi digital sangat penting bagi masyarakat.",
+      "C": "Di dalam surat edaran itu menjelaskan jadwal libur nasional.",
+      "D": "Walaupun sibuk sekali, namun ia tetap menyelesaikan laporan tepat waktu.",
+      "E": "Seluruh peserta saling bersalam-salaman satu sama lain."
+    },
+    "answer": "B",
+    "explanation": "Opsi B memiliki S-P-O jelas tanpa kata depan perusak subjek ('Menurut ...', 'Di dalam ...'), tidak memakai konjungsi ganda ('walaupun ... namun'), dan tidak berpleonasme."
+  },
+  {
+    "id": "P5-TWK-27",
+    "number": 27,
+    "type": "TWK",
+    "subtopic": "Bahasa Indonesia",
+    "stem": "Penulisan unsur serapan dan gabungan kata berikut yang tepat menurut EYD Edisi V adalah...",
+    "options": {
+      "B": "nonaktif, subbagian, antarkota",
+      "C": "non aktif, sub bagian, antar kota",
+      "D": "non-aktif, sub-bagian, antar-kota",
+      "E": "nonaktif, sub bagian, antar-kota",
+      "A": "non-aktif, subbagian, antar kota"
+    },
+    "answer": "B",
+    "explanation": "Unsur terikat ('non-', 'sub-', 'antar-') ditulis serangkai dengan kata yang mengikutinya apabila bukan kata berhuruf awal kapital: 'nonaktif', 'subbagian', 'antarkota'."
+  },
+  {
+    "id": "P5-TWK-28",
+    "number": 28,
+    "type": "TWK",
+    "subtopic": "Bahasa Indonesia",
+    "stem": "Bacalah paragraf berikut: 'Pemanfaatan layanan kependudukan berbasis digital membawa banyak manfaat. Masyarakat tidak perlu lagi mengantre berjam-jam di kantor dinas. Selain itu, kesalahan pencatatan data dapat ditekan secara signifikan. Kemudahan pelacakan status berkas pun membuat warga merasa lebih tenang.' Letak kalimat utama paragraf tersebut berada di...",
+    "options": {
+      "C": "Awal paragraf (deduktif)",
+      "D": "Akhir paragraf (induktif)",
+      "E": "Tengah paragraf (ineratif)",
+      "A": "Awal dan akhir paragraf (campuran)",
+      "B": "Seluruh kalimat tanpa gagasan utama"
+    },
+    "answer": "C",
+    "explanation": "Kalimat pertama ('Pemanfaatan layanan kependudukan berbasis digital membawa banyak manfaat') merupakan pernyataan umum yang dirinci oleh kalimat kedua hingga keempat (paragraf deduktif)."
+  },
+  {
+    "id": "P5-TWK-29",
+    "number": 29,
+    "type": "TWK",
+    "subtopic": "Bahasa Indonesia",
+    "stem": "Penggunaan huruf kapital yang salah menurut EYD Edisi V terdapat pada kalimat...",
+    "options": {
+      "A": "Selat Sunda memisahkan Pulau Jawa dan Pulau Sumatra.",
+      "B": "Ibu membeli jeruk bali dan pisang ambon di pasar pagi.",
+      "C": "Rapat koordinasi dipimpin oleh Menteri Keuangan.",
+      "D": "Semua Mahasiswa Baru wajib mengikuti upacara pembukaan.",
+      "E": "Peringatan Hari Kebangkitan Nasional dilaksanakan setiap 20 Mei."
+    },
+    "answer": "D",
+    "explanation": "'mahasiswa baru' bukan nama diri, gelar, atau jabatan yang diikuti nama sehingga harus ditulis dengan huruf kecil."
+  },
+  {
+    "id": "P5-TWK-30",
+    "number": 30,
+    "type": "TWK",
+    "subtopic": "Bahasa Indonesia",
+    "stem": "Manakah pasangan kata baku yang tepat menurut KBBI?",
+    "options": {
+      "E": "diagnosis, nasihat, kuitansi",
+      "A": "diagnosa, nasehat, kwitansi",
+      "B": "diagnosis, nasehat, kuitansi",
+      "C": "diagnosa, nasihat, kwitansi",
+      "D": "diagnosa, nasihat, kuitansi"
+    },
+    "answer": "E",
+    "explanation": "Bentuk baku sesuai KBBI: 'diagnosis' (bukan diagnosa), 'nasihat' (bukan nasehat), dan 'kuitansi' (bukan kwitansi)."
+  }
+]

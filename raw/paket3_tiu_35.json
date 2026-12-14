@@ -1,0 +1,1263 @@
+[
+  {
+    "id": "P3-TIU-01",
+    "number": 31,
+    "type": "TIU",
+    "subtopic": "Analogi",
+    "stem": "KUAS : PELUKIS = ... : ...",
+    "options": {
+      "A": "Stetoskop : Dokter",
+      "B": "Sawah : Petani",
+      "C": "Pasien : Perawat",
+      "D": "Meja : Kayu",
+      "E": "Buku : Perpustakaan"
+    },
+    "answer": "A",
+    "explanation": "Kuas adalah alat kerja utama yang digunakan oleh pelukis; stetoskop adalah alat kerja utama yang digunakan oleh dokter."
+  },
+  {
+    "id": "P3-TIU-02",
+    "number": 32,
+    "type": "TIU",
+    "subtopic": "Analogi",
+    "stem": "GEMPA : KERUSAKAN = VAKSIN : ...",
+    "options": {
+      "A": "Jarum",
+      "B": "Kekebalan",
+      "C": "Penyakit",
+      "D": "Rumah sakit",
+      "E": "Demam"
+    },
+    "answer": "B",
+    "explanation": "Gempa menimbulkan kerusakan (sebab -> akibat); vaksin menimbulkan kekebalan (sebab -> akibat positif)."
+  },
+  {
+    "id": "P3-TIU-03",
+    "number": 33,
+    "type": "TIU",
+    "subtopic": "Penalaran Induktif",
+    "stem": "Dalam evaluasi 12 puskesmas di Kabupaten Suka Maju tahun ini, 10 puskesmas yang mengaktifkan rekam medis elektronik berhasil memangkas waktu tunggu pasien hingga di bawah 15 menit. Sementara 2 puskesmas yang masih manual memiliki rata-rata waktu tunggu 40 menit. Simpulan induktif yang paling tepat adalah...",
+    "options": {
+      "C": "Rekam medis elektronik berkaitan dengan waktu tunggu pasien yang lebih singkat di puskesmas Kabupaten Suka Maju",
+      "D": "Semua rumah sakit di Indonesia wajib memakai sistem yang persis sama",
+      "E": "Pasien di puskesmas manual tidak pernah mendapatkan obat",
+      "A": "Waktu tunggu 15 menit tidak mungkin dicapai tanpa menambah jumlah dokter",
+      "B": "Kedua puskesmas manual tersebut tidak memiliki tenaga administrasi"
+    },
+    "answer": "C",
+    "explanation": "Simpulan induktif yang sah merangkum hubungan empiris pada 12 puskesmas yang diamati tanpa melompat ke kesimpulan absolut di luar data."
+  },
+  {
+    "id": "P3-TIU-04",
+    "number": 34,
+    "type": "TIU",
+    "subtopic": "Penalaran Induktif",
+    "stem": "Setiap bulan selama semester pertama, penjualan motor listrik di dealer X naik rata-rata 15% setelah pemerintah daerah memberikan insentif bebas pajak balik nama dan membangun 20 stasiun pengisian baterai baru. Pernyataan yang paling sesuai data adalah...",
+    "options": {
+      "A": "Motor berbahan bakar bensin sudah dilarang beredar di kota tersebut",
+      "B": "Pemberian insentif pajak dan penambahan stasiun pengisian beriringan dengan tren kenaikan penjualan motor listrik di dealer X",
+      "C": "Penjualan motor listrik di seluruh dunia pasti naik tepat 15% per bulan",
+      "D": "Stasiun pengisian baterai tidak memengaruhi minat pembeli sama sekali",
+      "E": "Dealer X tidak lagi menjual kendaraan jenis lain"
+    },
+    "answer": "B",
+    "explanation": "Opsi B menyatakan korelasi faktual dalam ruang lingkup data semester pertama di dealer X."
+  },
+  {
+    "id": "P3-TIU-05",
+    "number": 35,
+    "type": "TIU",
+    "subtopic": "Silogisme",
+    "stem": "Semua arsip penting disimpan di lemari besi. Sebagian dokumen kontrak adalah arsip penting. Kesimpulan yang paling tepat adalah...",
+    "options": {
+      "D": "Semua dokumen kontrak disimpan di lemari besi",
+      "E": "Sebagian dokumen kontrak disimpan di lemari besi",
+      "A": "Semua yang disimpan di lemari besi adalah dokumen kontrak",
+      "B": "Tidak ada dokumen kontrak yang disimpan di lemari besi",
+      "C": "Sebagian arsip penting bukan milik kantor"
+    },
+    "answer": "E",
+    "explanation": "Sebagian dokumen kontrak = arsip penting, dan semua arsip penting disimpan di lemari besi => sebagian dokumen kontrak disimpan di lemari besi."
+  },
+  {
+    "id": "P3-TIU-06",
+    "number": 36,
+    "type": "TIU",
+    "subtopic": "Silogisme",
+    "stem": "Jika jaringan internet stabil, maka rapat koordinasi dilakukan secara daring. Jika rapat koordinasi dilakukan secara daring, maka biaya perjalanan dinas berkurang. Ternyata biaya perjalanan dinas tidak berkurang. Kesimpulan yang sah adalah...",
+    "options": {
+      "E": "Jaringan internet stabil",
+      "A": "Jaringan internet tidak stabil",
+      "B": "Rapat koordinasi dilakukan secara daring namun boros",
+      "C": "Seluruh peserta rapat tidak hadir",
+      "D": "Tidak dapat ditarik kesimpulan"
+    },
+    "answer": "A",
+    "explanation": "P -> Q dan Q -> R menghasilkan P -> R. Karena ~R (biaya perjalanan dinas tidak berkurang), maka dengan Modus Tollens disimpulkan ~P: jaringan internet tidak stabil."
+  },
+  {
+    "id": "P3-TIU-07",
+    "number": 37,
+    "type": "TIU",
+    "subtopic": "Silogisme",
+    "stem": "Pernyataan yang setara dengan 'Jika prosedur kerja disederhanakan, maka kepuasan masyarakat meningkat' adalah...",
+    "options": {
+      "E": "Jika prosedur kerja tidak disederhanakan, maka kepuasan masyarakat tidak meningkat",
+      "A": "Jika kepuasan masyarakat meningkat, maka prosedur kerja disederhanakan",
+      "B": "Jika kepuasan masyarakat tidak meningkat, maka prosedur kerja tidak disederhanakan",
+      "C": "Prosedur kerja disederhanakan dan kepuasan masyarakat tidak meningkat",
+      "D": "Kepuasan masyarakat meningkat tanpa penyederhanaan prosedur"
+    },
+    "answer": "B",
+    "explanation": "Kontraposisi dari P -> Q adalah ~Q -> ~P."
+  },
+  {
+    "id": "P3-TIU-08",
+    "number": 38,
+    "type": "TIU",
+    "subtopic": "Silogisme",
+    "stem": "Ingkaran yang tepat dari pernyataan 'Jika hari ini hujan, maka semua pegawai memakai jas hujan' adalah...",
+    "options": {
+      "B": "Jika hari ini tidak hujan, maka semua pegawai tidak memakai jas hujan",
+      "C": "Hari ini hujan dan ada pegawai yang tidak memakai jas hujan",
+      "D": "Hari ini tidak hujan dan semua pegawai memakai jas hujan",
+      "E": "Hari ini hujan dan semua pegawai memakai jas hujan",
+      "A": "Jika ada pegawai tidak memakai jas hujan, maka hari ini tidak hujan"
+    },
+    "answer": "C",
+    "explanation": "Negasi dari implikasi (P -> Q) adalah (P dan ~Q). Karena Q adalah 'semua pegawai memakai jas hujan', maka ~Q adalah 'ada pegawai yang tidak memakai jas hujan'."
+  },
+  {
+    "id": "P3-TIU-09",
+    "number": 39,
+    "type": "TIU",
+    "subtopic": "Silogisme",
+    "stem": "Setiap peserta yang lulus administrasi wajib mengunggah swafoto atau mencetak kartu ujian. Budi lulus administrasi dan tidak mengunggah swafoto. Kesimpulan yang sah adalah...",
+    "options": {
+      "C": "Budi tidak lulus administrasi",
+      "D": "Budi mencetak kartu ujian",
+      "E": "Budi tidak mencetak kartu ujian",
+      "A": "Budi mengunggah swafoto terlambat",
+      "B": "Budi gugur otomatis"
+    },
+    "answer": "D",
+    "explanation": "Budi lulus administrasi => (unggah swafoto ATAU cetak kartu). Karena tidak unggah swafoto, ia pasti mencetak kartu ujian."
+  },
+  {
+    "id": "P3-TIU-10",
+    "number": 40,
+    "type": "TIU",
+    "subtopic": "Penalaran Analitis",
+    "stem": "Lima berkas (V, W, X, Y, Z) disusun dalam map bernomor 1 hingga 5 dari atas ke bawah. Berkas X tepat di atas berkas Z. Berkas V berada di posisi paling atas atau paling bawah. Berkas Y berada di nomor 3. Jika berkas W tepat di atas berkas Y, di nomor berapakah berkas X berada?",
+    "options": {
+      "B": "Nomor 1",
+      "C": "Nomor 2",
+      "D": "Nomor 3",
+      "E": "Nomor 4",
+      "A": "Nomor 5"
+    },
+    "answer": "E",
+    "explanation": "Y = 3, W tepat di atas Y => W = 2. Blok berurutan (X di atas Z) hanya muat di posisi (4, 5), sehingga X = 4, Z = 5, dan V = 1."
+  },
+  {
+    "id": "P3-TIU-11",
+    "number": 41,
+    "type": "TIU",
+    "subtopic": "Penalaran Analitis",
+    "stem": "Empat rumah dinas (Merah, Biru, Hijau, Kuning) berjajar dari barat ke timur. Rumah Hijau tepat di sebelah timur Rumah Merah. Rumah Kuning tidak berada di ujung barat maupun ujung timur. Jika Rumah Biru berada di ujung timur, rumah manakah yang berada di ujung barat?",
+    "options": {
+      "A": "Merah",
+      "B": "Biru",
+      "C": "Hijau",
+      "D": "Kuning",
+      "E": "Tidak dapat ditentukan"
+    },
+    "answer": "A",
+    "explanation": "Posisi 4 (timur) = Biru. Kuning bukan di 1 atau 4 => Kuning = 2 atau 3. Blok (Merah, Hijau) berurutan butuh 2 slot => hanya muat di (1, 2) sehingga Kuning = 3, atau (2, 3) sehingga Kuning tidak muat! Jadi pasti Merah = 1, Hijau = 2, Kuning = 3, Biru = 4. Ujung barat = Merah."
+  },
+  {
+    "id": "P3-TIU-12",
+    "number": 42,
+    "type": "TIU",
+    "subtopic": "Penalaran Analitis",
+    "stem": "Dalam sebuah lomba cerdas cermat, skor Tim Elang lebih tinggi dari Tim Rajawali, tetapi lebih rendah dari Tim Garuda. Skor Tim Merpati lebih rendah dari Tim Rajawali. Urutan tim dari skor terendah ke tertinggi adalah...",
+    "options": {
+      "B": "Merpati, Rajawali, Elang, Garuda",
+      "C": "Garuda, Elang, Rajawali, Merpati",
+      "D": "Rajawali, Merpati, Elang, Garuda",
+      "E": "Merpati, Elang, Rajawali, Garuda",
+      "A": "Elang, Merpati, Rajawali, Garuda"
+    },
+    "answer": "B",
+    "explanation": "Garuda > Elang > Rajawali > Merpati. Jadi dari terendah ke tertinggi: Merpati, Rajawali, Elang, Garuda."
+  },
+  {
+    "id": "P3-TIU-13",
+    "number": 43,
+    "type": "TIU",
+    "subtopic": "Penalaran Analitis",
+    "stem": "Enam pegawai (A, B, C, D, E, F) duduk mengelilingi meja bundar dengan jarak sama. A berhadapan dengan D. C duduk tepat di sebelah kanan A (menghadap pusat meja). F berhadapan dengan C. Jika E duduk di antara A dan F, siapakah yang duduk di antara D dan C?",
+    "options": {
+      "A": "A",
+      "B": "B",
+      "C": "E",
+      "D": "F",
+      "E": "Tidak ada"
+    },
+    "answer": "B",
+    "explanation": "Letakkan A di jam 12, D di jam 6. Menghadap ke pusat dari jam 12: kanan adalah jam 10 = C. F berhadapan dengan C => F di jam 4. E di antara A (12) dan F (4) => E di jam 2. Tersisa jam 8 = B, yang tepat berada di antara D (6) dan C (10)."
+  },
+  {
+    "id": "P3-TIU-14",
+    "number": 44,
+    "type": "TIU",
+    "subtopic": "Berhitung",
+    "stem": "Nilai dari 66,67% x 45 + 12,5% x 96 adalah...",
+    "options": {
+      "C": "40",
+      "D": "42",
+      "E": "44",
+      "A": "46",
+      "B": "48"
+    },
+    "answer": "D",
+    "explanation": "66,67% = 2/3 => 2/3 x 45 = 30. 12,5% = 1/8 => 1/8 x 96 = 12. Total = 30 + 12 = 42."
+  },
+  {
+    "id": "P3-TIU-15",
+    "number": 45,
+    "type": "TIU",
+    "subtopic": "Berhitung",
+    "stem": "Hasil dari (82^2 - 18^2) / 64 adalah...",
+    "options": {
+      "C": "64",
+      "D": "80",
+      "E": "100",
+      "A": "128",
+      "B": "164"
+    },
+    "answer": "E",
+    "explanation": "(82 + 18)(82 - 18) / 64 = (100 x 64) / 64 = 100."
+  },
+  {
+    "id": "P3-TIU-16",
+    "number": 46,
+    "type": "TIU",
+    "subtopic": "Berhitung",
+    "stem": "Jika x = 3 dan y = 5, nilai dari (x^3 + y^2 - 2xy) adalah...",
+    "options": {
+      "D": "18",
+      "E": "20",
+      "A": "22",
+      "B": "24",
+      "C": "26"
+    },
+    "answer": "A",
+    "explanation": "3^3 + 5^2 - 2(3)(5) = 27 + 25 - 30 = 22."
+  },
+  {
+    "id": "P3-TIU-17",
+    "number": 47,
+    "type": "TIU",
+    "subtopic": "Berhitung",
+    "stem": "Nilai dari 24% dari 50 ditambah 36% dari 25 adalah...",
+    "options": {
+      "E": "19",
+      "A": "20",
+      "B": "21",
+      "C": "22",
+      "D": "24"
+    },
+    "answer": "B",
+    "explanation": "24% x 50 = 50% x 24 = 12. 36% x 25 = 25% x 36 = 9. Total = 12 + 9 = 21."
+  },
+  {
+    "id": "P3-TIU-18",
+    "number": 48,
+    "type": "TIU",
+    "subtopic": "Deret Angka",
+    "stem": "4, 9, 16, 25, 36, 49, ...",
+    "options": {
+      "A": "56",
+      "B": "60",
+      "C": "64",
+      "D": "72",
+      "E": "81"
+    },
+    "answer": "C",
+    "explanation": "Kuadrat berurutan 2^2, 3^2, 4^2, 5^2, 6^2, 7^2, berikutnya 8^2 = 64."
+  },
+  {
+    "id": "P3-TIU-19",
+    "number": 49,
+    "type": "TIU",
+    "subtopic": "Deret Angka",
+    "stem": "256, 128, 64, 32, 16, ...",
+    "options": {
+      "B": "4",
+      "C": "6",
+      "D": "8",
+      "E": "10",
+      "A": "12"
+    },
+    "answer": "D",
+    "explanation": "Deret geometri dibagi 2 tiap suku: 16 / 2 = 8."
+  },
+  {
+    "id": "P3-TIU-20",
+    "number": 50,
+    "type": "TIU",
+    "subtopic": "Deret Angka",
+    "stem": "5, 8, 14, 23, 35, 50, ...",
+    "options": {
+      "D": "65",
+      "E": "68",
+      "A": "70",
+      "B": "72",
+      "C": "75"
+    },
+    "answer": "E",
+    "explanation": "Selisih +3, +6, +9, +12, +15. Berikutnya +18 => 50 + 18 = 68."
+  },
+  {
+    "id": "P3-TIU-21",
+    "number": 51,
+    "type": "TIU",
+    "subtopic": "Deret Angka",
+    "stem": "6, 9, 15, 24, 39, 63, ...",
+    "options": {
+      "D": "92",
+      "E": "98",
+      "A": "102",
+      "B": "105",
+      "C": "110"
+    },
+    "answer": "A",
+    "explanation": "Pola Fibonacci: 24 + 39 = 63, maka berikutnya 39 + 63 = 102."
+  },
+  {
+    "id": "P3-TIU-22",
+    "number": 52,
+    "type": "TIU",
+    "subtopic": "Deret Angka",
+    "stem": "A, D, G, J, M, ...",
+    "options": {
+      "E": "N",
+      "A": "O",
+      "B": "P",
+      "C": "Q",
+      "D": "R"
+    },
+    "answer": "B",
+    "explanation": "Posisi huruf: 1, 4, 7, 10, 13 (+3). Posisi ke-16 adalah huruf P."
+  },
+  {
+    "id": "P3-TIU-23",
+    "number": 53,
+    "type": "TIU",
+    "subtopic": "Perbandingan Kuantitatif",
+    "stem": "Diketahui P = 3/4 dari 84 dan Q = 70% dari 90. Hubungan antara P dan Q adalah...",
+    "options": {
+      "A": "P > Q",
+      "B": "P < Q",
+      "C": "P = Q",
+      "D": "P = Q + 3",
+      "E": "Informasi tidak cukup"
+    },
+    "answer": "C",
+    "explanation": "P = 3/4 x 84 = 63. Q = 0,7 x 90 = 63. Jadi P = Q."
+  },
+  {
+    "id": "P3-TIU-24",
+    "number": 54,
+    "type": "TIU",
+    "subtopic": "Perbandingan Kuantitatif",
+    "stem": "Diketahui 0 < x < 1. Jika P = x^2 dan Q = x, maka hubungan antara P dan Q adalah...",
+    "options": {
+      "C": "P > Q",
+      "D": "P < Q",
+      "E": "P = Q",
+      "A": "P = 2Q",
+      "B": "Informasi tidak cukup"
+    },
+    "answer": "D",
+    "explanation": "Untuk pecahan positif antara 0 dan 1 (misal x = 1/2), kuadratnya lebih kecil (1/4 < 1/2), sehingga P < Q."
+  },
+  {
+    "id": "P3-TIU-25",
+    "number": 55,
+    "type": "TIU",
+    "subtopic": "Perbandingan Kuantitatif",
+    "stem": "Diketahui P = keliling persegi dengan sisi 12 cm dan Q = keliling persegi panjang berukuran panjang 15 cm dan lebar 8 cm. Hubungan P dan Q adalah...",
+    "options": {
+      "E": "P > Q",
+      "A": "P < Q",
+      "B": "P = Q",
+      "C": "P = 2Q",
+      "D": "Informasi tidak cukup"
+    },
+    "answer": "E",
+    "explanation": "P = 4 x 12 = 48 cm. Q = 2 x (15 + 8) = 46 cm. Maka P > Q."
+  },
+  {
+    "id": "P3-TIU-26",
+    "number": 56,
+    "type": "TIU",
+    "subtopic": "Perbandingan Kuantitatif",
+    "stem": "Diketahui x dan y bilangan real dengan x > y. Jika P = -2x dan Q = -2y, maka hubungan antara P dan Q adalah...",
+    "options": {
+      "E": "P > Q",
+      "A": "P < Q",
+      "B": "P = Q",
+      "C": "P = -Q",
+      "D": "Informasi tidak cukup"
+    },
+    "answer": "A",
+    "explanation": "Mengalikan pertidaksamaan x > y dengan bilangan negatif (-2) membalikkan tanda menjadi -2x < -2y, sehingga P < Q."
+  },
+  {
+    "id": "P3-TIU-27",
+    "number": 57,
+    "type": "TIU",
+    "subtopic": "Soal Cerita",
+    "stem": "Persediaan makanan untuk 30 ekor ternak cukup selama 20 hari. Jika peternak membeli 10 ekor ternak lagi, berapa hari persediaan makanan tersebut akan habis?",
+    "options": {
+      "E": "12 hari",
+      "A": "14 hari",
+      "B": "15 hari",
+      "C": "16 hari",
+      "D": "18 hari"
+    },
+    "answer": "B",
+    "explanation": "Perbandingan berbalik nilai: 30 x 20 = 40 x H => H = 600 / 40 = 15 hari."
+  },
+  {
+    "id": "P3-TIU-28",
+    "number": 58,
+    "type": "TIU",
+    "subtopic": "Soal Cerita",
+    "stem": "Jarak rumah Ani ke kantor adalah 90 km. Ani berangkat pukul 07.00 dengan kecepatan 45 km/jam. Pada pukul 07.30, Budi berangkat dari rumah yang sama menyusul Ani dengan kecepatan 60 km/jam. Pukul berapa Budi menyusul Ani?",
+    "options": {
+      "B": "08.30",
+      "C": "09.00",
+      "D": "09.30",
+      "E": "10.00",
+      "A": "10.30"
+    },
+    "answer": "C",
+    "explanation": "Dalam 0,5 jam (07.00–07.30), Ani menempuh 45 x 0,5 = 22,5 km. Waktu menyusul setelah 07.30 = 22,5 / (60 - 45) = 22,5 / 15 = 1,5 jam. Jadi 07.30 + 1 jam 30 menit = 09.00."
+  },
+  {
+    "id": "P3-TIU-29",
+    "number": 59,
+    "type": "TIU",
+    "subtopic": "Soal Cerita",
+    "stem": "Harga sebuah printer setelah mendapat potongan harga 15% adalah Rp1.700.000. Berapakah harga asli printer sebelum diskon?",
+    "options": {
+      "B": "Rp1.950.000",
+      "C": "Rp1.980.000",
+      "D": "Rp2.000.000",
+      "E": "Rp2.100.000",
+      "A": "Rp2.250.000"
+    },
+    "answer": "D",
+    "explanation": "85% x Harga Asli = 1.700.000 => Harga Asli = 1.700.000 / 0,85 = Rp2.000.000."
+  },
+  {
+    "id": "P3-TIU-30",
+    "number": 60,
+    "type": "TIU",
+    "subtopic": "Soal Cerita",
+    "stem": "Rata-rata nilai 8 siswa adalah 75. Setelah 2 siswa baru bergabung, rata-rata nilai menjadi 78. Berapakah rata-rata nilai kedua siswa baru tersebut?",
+    "options": {
+      "C": "85",
+      "D": "88",
+      "E": "90",
+      "A": "92",
+      "B": "95"
+    },
+    "answer": "E",
+    "explanation": "Total awal = 8 x 75 = 600. Total akhir = 10 x 78 = 780. Jumlah nilai 2 siswa baru = 780 - 600 = 180. Rata-ratanya = 180 / 2 = 90."
+  },
+  {
+    "id": "P3-TIU-31",
+    "number": 61,
+    "type": "TIU",
+    "subtopic": "Serial Gambar",
+    "stem": "Perhatikan rotasi segitiga dan posisi titik hitam pada deret gambar berikut. Tentukan gambar kelima!",
+    "figureSpec": {
+      "kind": "serial",
+      "frames": [
+        {
+          "items": [
+            {
+              "shape": "triangle",
+              "rotate": 0,
+              "fill": "none"
+            },
+            {
+              "shape": "dot",
+              "pos": "tl",
+              "fill": "solid"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "shape": "triangle",
+              "rotate": 90,
+              "fill": "tinted"
+            },
+            {
+              "shape": "dot",
+              "pos": "bl",
+              "fill": "solid"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "shape": "triangle",
+              "rotate": 180,
+              "fill": "none"
+            },
+            {
+              "shape": "dot",
+              "pos": "br",
+              "fill": "solid"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "shape": "triangle",
+              "rotate": 270,
+              "fill": "tinted"
+            },
+            {
+              "shape": "dot",
+              "pos": "tr",
+              "fill": "solid"
+            }
+          ]
+        }
+      ]
+    },
+    "options": {
+      "A": "Segitiga menghadap atas kosong, titik kiri atas",
+      "B": "Segitiga menghadap atas berarsir, titik kiri atas",
+      "C": "Segitiga menghadap bawah kosong, titik kanan bawah",
+      "D": "Segitiga menghadap kanan kosong, titik kiri atas",
+      "E": "Segitiga menghadap atas kosong, titik kanan atas"
+    },
+    "optionFigures": {
+      "A": {
+        "items": [
+          {
+            "shape": "triangle",
+            "rotate": 0,
+            "fill": "none"
+          },
+          {
+            "shape": "dot",
+            "pos": "tl",
+            "fill": "solid"
+          }
+        ]
+      },
+      "B": {
+        "items": [
+          {
+            "shape": "triangle",
+            "rotate": 0,
+            "fill": "tinted"
+          },
+          {
+            "shape": "dot",
+            "pos": "tl",
+            "fill": "solid"
+          }
+        ]
+      },
+      "C": {
+        "items": [
+          {
+            "shape": "triangle",
+            "rotate": 180,
+            "fill": "none"
+          },
+          {
+            "shape": "dot",
+            "pos": "br",
+            "fill": "solid"
+          }
+        ]
+      },
+      "D": {
+        "items": [
+          {
+            "shape": "triangle",
+            "rotate": 90,
+            "fill": "none"
+          },
+          {
+            "shape": "dot",
+            "pos": "tl",
+            "fill": "solid"
+          }
+        ]
+      },
+      "E": {
+        "items": [
+          {
+            "shape": "triangle",
+            "rotate": 0,
+            "fill": "none"
+          },
+          {
+            "shape": "dot",
+            "pos": "tr",
+            "fill": "solid"
+          }
+        ]
+      }
+    },
+    "answer": "A",
+    "explanation": "Segitiga berputar 90 derajat searah jarum jam (0 -> 90 -> 180 -> 270 -> 0), isi bergantian kosong/arsir, dan titik bergerak berlawanan arah jarum jam (tl -> bl -> br -> tr -> tl)."
+  },
+  {
+    "id": "P3-TIU-32",
+    "number": 62,
+    "type": "TIU",
+    "subtopic": "Serial Gambar",
+    "stem": "Amati perubahan orientasi garis dan jumlah garis bawah pada deret gambar berikut!",
+    "figureSpec": {
+      "kind": "serial",
+      "frames": [
+        {
+          "items": [
+            {
+              "shape": "line",
+              "dir": "h"
+            },
+            {
+              "shape": "bars",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "shape": "line",
+              "dir": "d1"
+            },
+            {
+              "shape": "bars",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "shape": "line",
+              "dir": "v"
+            },
+            {
+              "shape": "bars",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "shape": "line",
+              "dir": "d2"
+            },
+            {
+              "shape": "bars",
+              "count": 3
+            }
+          ]
+        }
+      ]
+    },
+    "options": {
+      "B": "Garis horizontal dengan 2 garis bawah",
+      "C": "Garis vertikal dengan 2 garis bawah",
+      "D": "Garis horizontal dengan 1 garis bawah",
+      "E": "Garis diagonal dengan 2 garis bawah",
+      "A": "Garis horizontal dengan 3 garis bawah"
+    },
+    "optionFigures": {
+      "B": {
+        "items": [
+          {
+            "shape": "line",
+            "dir": "h"
+          },
+          {
+            "shape": "bars",
+            "count": 2
+          }
+        ]
+      },
+      "C": {
+        "items": [
+          {
+            "shape": "line",
+            "dir": "v"
+          },
+          {
+            "shape": "bars",
+            "count": 2
+          }
+        ]
+      },
+      "D": {
+        "items": [
+          {
+            "shape": "line",
+            "dir": "h"
+          },
+          {
+            "shape": "bars",
+            "count": 1
+          }
+        ]
+      },
+      "E": {
+        "items": [
+          {
+            "shape": "line",
+            "dir": "d1"
+          },
+          {
+            "shape": "bars",
+            "count": 2
+          }
+        ]
+      },
+      "A": {
+        "items": [
+          {
+            "shape": "line",
+            "dir": "h"
+          },
+          {
+            "shape": "bars",
+            "count": 3
+          }
+        ]
+      }
+    },
+    "answer": "B",
+    "explanation": "Garis tengah berputar 45 derajat tiap langkah (h -> d1 -> v -> d2 -> kembali h) dan jumlah garis bawah berulang turun 3 -> 2 -> 1 -> 3 -> 2."
+  },
+  {
+    "id": "P3-TIU-33",
+    "number": 63,
+    "type": "TIU",
+    "subtopic": "Analogi Gambar",
+    "stem": "Tentukan gambar keempat yang sesuai dengan pola transformasi pasangan pertama!",
+    "figureSpec": {
+      "kind": "analogy",
+      "a": {
+        "items": [
+          {
+            "shape": "square",
+            "fill": "none",
+            "size": "lg"
+          },
+          {
+            "shape": "arrow",
+            "rotate": 0
+          }
+        ]
+      },
+      "b": {
+        "items": [
+          {
+            "shape": "square",
+            "fill": "tinted",
+            "size": "lg"
+          },
+          {
+            "shape": "arrow",
+            "rotate": 180
+          }
+        ]
+      },
+      "c": {
+        "items": [
+          {
+            "shape": "circle",
+            "fill": "none",
+            "size": "lg"
+          },
+          {
+            "shape": "arrow",
+            "rotate": 90
+          }
+        ]
+      }
+    },
+    "options": {
+      "C": "Lingkaran berarsir dengan panah ke kiri",
+      "D": "Lingkaran kosong dengan panah ke kiri",
+      "E": "Lingkaran berarsir dengan panah ke kanan",
+      "A": "Persegi berarsir dengan panah ke kiri",
+      "B": "Lingkaran berarsir dengan panah ke atas"
+    },
+    "optionFigures": {
+      "C": {
+        "items": [
+          {
+            "shape": "circle",
+            "fill": "tinted",
+            "size": "lg"
+          },
+          {
+            "shape": "arrow",
+            "rotate": 270
+          }
+        ]
+      },
+      "D": {
+        "items": [
+          {
+            "shape": "circle",
+            "fill": "none",
+            "size": "lg"
+          },
+          {
+            "shape": "arrow",
+            "rotate": 270
+          }
+        ]
+      },
+      "E": {
+        "items": [
+          {
+            "shape": "circle",
+            "fill": "tinted",
+            "size": "lg"
+          },
+          {
+            "shape": "arrow",
+            "rotate": 90
+          }
+        ]
+      },
+      "A": {
+        "items": [
+          {
+            "shape": "square",
+            "fill": "tinted",
+            "size": "lg"
+          },
+          {
+            "shape": "arrow",
+            "rotate": 270
+          }
+        ]
+      },
+      "B": {
+        "items": [
+          {
+            "shape": "circle",
+            "fill": "tinted",
+            "size": "lg"
+          },
+          {
+            "shape": "arrow",
+            "rotate": 0
+          }
+        ]
+      }
+    },
+    "answer": "C",
+    "explanation": "Bangun luar berubah dari kosong menjadi berarsir (tinted) dan panah berbalik arah 180 derajat (90 -> 270/ke kiri)."
+  },
+  {
+    "id": "P3-TIU-34",
+    "number": 64,
+    "type": "TIU",
+    "subtopic": "Penalaran Matriks",
+    "stem": "Amati distribusi bentuk poligon, arsiran, dan posisi titik pada matriks 3x3 berikut. Gambar manakah yang tepat mengisi kotak kosong (?)",
+    "figureSpec": {
+      "kind": "matrix3x3",
+      "cells": [
+        {
+          "items": [
+            {
+              "shape": "hexagon",
+              "fill": "none"
+            },
+            {
+              "shape": "dot",
+              "pos": "top",
+              "fill": "solid"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "shape": "triangle",
+              "fill": "tinted"
+            },
+            {
+              "shape": "dot",
+              "pos": "right",
+              "fill": "solid"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "shape": "square",
+              "fill": "solid"
+            },
+            {
+              "shape": "dot",
+              "pos": "bottom",
+              "fill": "solid"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "shape": "triangle",
+              "fill": "solid"
+            },
+            {
+              "shape": "dot",
+              "pos": "bottom",
+              "fill": "solid"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "shape": "square",
+              "fill": "none"
+            },
+            {
+              "shape": "dot",
+              "pos": "top",
+              "fill": "solid"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "shape": "hexagon",
+              "fill": "tinted"
+            },
+            {
+              "shape": "dot",
+              "pos": "right",
+              "fill": "solid"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "shape": "square",
+              "fill": "tinted"
+            },
+            {
+              "shape": "dot",
+              "pos": "right",
+              "fill": "solid"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "shape": "hexagon",
+              "fill": "solid"
+            },
+            {
+              "shape": "dot",
+              "pos": "bottom",
+              "fill": "solid"
+            }
+          ]
+        },
+        null
+      ]
+    },
+    "options": {
+      "D": "Segitiga kosong dengan titik di atas",
+      "E": "Segitiga berarsir dengan titik di atas",
+      "A": "Segitiga kosong dengan titik di bawah",
+      "B": "Segi enam kosong dengan titik di atas",
+      "C": "Persegi kosong dengan titik di atas"
+    },
+    "optionFigures": {
+      "D": {
+        "items": [
+          {
+            "shape": "triangle",
+            "fill": "none"
+          },
+          {
+            "shape": "dot",
+            "pos": "top",
+            "fill": "solid"
+          }
+        ]
+      },
+      "E": {
+        "items": [
+          {
+            "shape": "triangle",
+            "fill": "tinted"
+          },
+          {
+            "shape": "dot",
+            "pos": "top",
+            "fill": "solid"
+          }
+        ]
+      },
+      "A": {
+        "items": [
+          {
+            "shape": "triangle",
+            "fill": "none"
+          },
+          {
+            "shape": "dot",
+            "pos": "bottom",
+            "fill": "solid"
+          }
+        ]
+      },
+      "B": {
+        "items": [
+          {
+            "shape": "hexagon",
+            "fill": "none"
+          },
+          {
+            "shape": "dot",
+            "pos": "top",
+            "fill": "solid"
+          }
+        ]
+      },
+      "C": {
+        "items": [
+          {
+            "shape": "square",
+            "fill": "none"
+          },
+          {
+            "shape": "dot",
+            "pos": "top",
+            "fill": "solid"
+          }
+        ]
+      }
+    },
+    "answer": "D",
+    "explanation": "Setiap baris memuat tepat 1 Segi Enam, 1 Segitiga, dan 1 Persegi; 1 isi Kosong (titik atas), 1 Arsir (titik kanan), dan 1 Hitam (titik bawah). Baris 3 kurang Segitiga Kosong dengan titik di atas."
+  },
+  {
+    "id": "P3-TIU-35",
+    "number": 65,
+    "type": "TIU",
+    "subtopic": "Penalaran Matriks",
+    "stem": "Kolom ketiga matriks 3x3 berikut terbentuk dengan menggabungkan elemen kolom 1 dan kolom 2. Pilih gambar yang tepat untuk sel kosong!",
+    "figureSpec": {
+      "kind": "matrix3x3",
+      "cells": [
+        {
+          "items": [
+            {
+              "shape": "square",
+              "fill": "none"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "shape": "circle",
+              "fill": "solid",
+              "size": "sm"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "shape": "square",
+              "fill": "none"
+            },
+            {
+              "shape": "circle",
+              "fill": "solid",
+              "size": "sm"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "shape": "diamond",
+              "fill": "none"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "shape": "bars",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "shape": "diamond",
+              "fill": "none"
+            },
+            {
+              "shape": "bars",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "shape": "pentagon",
+              "fill": "none"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "shape": "dot",
+              "pos": "center",
+              "fill": "solid"
+            },
+            {
+              "shape": "bars",
+              "count": 3
+            }
+          ]
+        },
+        null
+      ]
+    },
+    "options": {
+      "E": "Segi lima kosong dengan titik tengah dan 3 garis",
+      "A": "Segi lima kosong dengan titik tengah dan 2 garis",
+      "B": "Segi lima hitam dengan titik tengah dan 3 garis",
+      "C": "Segi enam kosong dengan titik tengah dan 3 garis",
+      "D": "Segi lima kosong dengan 3 garis tanpa titik tengah"
+    },
+    "optionFigures": {
+      "E": {
+        "items": [
+          {
+            "shape": "pentagon",
+            "fill": "none"
+          },
+          {
+            "shape": "dot",
+            "pos": "center",
+            "fill": "solid"
+          },
+          {
+            "shape": "bars",
+            "count": 3
+          }
+        ]
+      },
+      "A": {
+        "items": [
+          {
+            "shape": "pentagon",
+            "fill": "none"
+          },
+          {
+            "shape": "dot",
+            "pos": "center",
+            "fill": "solid"
+          },
+          {
+            "shape": "bars",
+            "count": 2
+          }
+        ]
+      },
+      "B": {
+        "items": [
+          {
+            "shape": "pentagon",
+            "fill": "solid"
+          },
+          {
+            "shape": "dot",
+            "pos": "center",
+            "fill": "solid"
+          },
+          {
+            "shape": "bars",
+            "count": 3
+          }
+        ]
+      },
+      "C": {
+        "items": [
+          {
+            "shape": "hexagon",
+            "fill": "none"
+          },
+          {
+            "shape": "dot",
+            "pos": "center",
+            "fill": "solid"
+          },
+          {
+            "shape": "bars",
+            "count": 3
+          }
+        ]
+      },
+      "D": {
+        "items": [
+          {
+            "shape": "pentagon",
+            "fill": "none"
+          },
+          {
+            "shape": "bars",
+            "count": 3
+          }
+        ]
+      }
+    },
+    "answer": "E",
+    "explanation": "Kolom 3 menggabungkan Segi Lima kosong (Kolom 1) dengan titik tengah dan 3 garis bawah (Kolom 2)."
+  }
+]

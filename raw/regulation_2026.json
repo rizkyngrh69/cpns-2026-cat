@@ -1,0 +1,136 @@
+{
+  "regulation": {
+    "name": "Keputusan Menteri PANRB Nomor 674 Tahun 2026",
+    "shortName": "KepmenPANRB No. 674/2026",
+    "title": "Mekanisme Seleksi Pengadaan Pegawai Negeri Sipil dan Nilai Ambang Batas Seleksi Kompetensi Dasar Tahun Anggaran 2026",
+    "system": "CAT BKN (Computer Assisted Test Badan Kepegawaian Negara)",
+    "totalQuestions": 110,
+    "durationMinutes": 100,
+    "durationDisabilitasNetraMinutes": 130,
+    "maxScore": 550
+  },
+  "subtests": {
+    "TWK": {
+      "code": "TWK",
+      "name": "Tes Wawasan Kebangsaan",
+      "questionCount": 30,
+      "correctPoints": 5,
+      "wrongPoints": 0,
+      "unansweredPoints": 0,
+      "maxScore": 150,
+      "recommendedMinutes": 27,
+      "subtopics": [
+        "Nasionalisme",
+        "Integritas",
+        "Bela Negara",
+        "Pilar Negara",
+        "Bahasa Indonesia"
+      ]
+    },
+    "TIU": {
+      "code": "TIU",
+      "name": "Tes Intelegensia Umum",
+      "questionCount": 35,
+      "correctPoints": 5,
+      "wrongPoints": 0,
+      "unansweredPoints": 0,
+      "maxScore": 175,
+      "recommendedMinutes": 35,
+      "subtopics": [
+        "Analogi",
+        "Silogisme",
+        "Penalaran Induktif",
+        "Penalaran Analitis",
+        "Berhitung",
+        "Deret Angka",
+        "Perbandingan Kuantitatif",
+        "Soal Cerita",
+        "Analogi Gambar",
+        "Serial Gambar",
+        "Penalaran Matriks"
+      ]
+    },
+    "TKP": {
+      "code": "TKP",
+      "name": "Tes Karakteristik Pribadi",
+      "questionCount": 45,
+      "minPoints": 1,
+      "maxPoints": 5,
+      "unansweredPoints": 0,
+      "maxScore": 225,
+      "recommendedMinutes": 38,
+      "subtopics": [
+        "Pelayanan Publik",
+        "Jejaring Kerja",
+        "Sosial Budaya",
+        "TIK",
+        "Profesionalisme",
+        "Anti-Radikalisme"
+      ]
+    }
+  },
+  "jalur": {
+    "umum": {
+      "key": "umum",
+      "label": "Kebutuhan Umum",
+      "twk": 65,
+      "tiu": 80,
+      "tkp": 166,
+      "totalMin": null,
+      "mode": "per_subtest",
+      "description": "Wajib memenuhi nilai ambang batas pada setiap subtes: TWK >= 65, TIU >= 80, dan TKP >= 166."
+    },
+    "cumlaude_diaspora": {
+      "key": "cumlaude_diaspora",
+      "label": "Cumlaude / Diaspora",
+      "twk": null,
+      "tiu": 85,
+      "tkp": null,
+      "totalMin": 311,
+      "mode": "cumulative_plus_tiu",
+      "description": "Nilai kumulatif SKD minimal 311 dengan nilai TIU minimal 85."
+    },
+    "disabilitas_papua": {
+      "key": "disabilitas_papua",
+      "label": "Penyandang Disabilitas / Putra-Putri Papua",
+      "twk": null,
+      "tiu": 60,
+      "tkp": null,
+      "totalMin": 286,
+      "mode": "cumulative_plus_tiu",
+      "description": "Nilai kumulatif SKD minimal 286 dengan nilai TIU minimal 60."
+    }
+  },
+  "studyPlan": [
+    { "day": 1, "phase": "Fondasi TWK", "moduleIds": ["twk-01"], "task": "Nasionalisme & Sejarah Pergerakan Nasional + 1x Mini Drill" },
+    { "day": 2, "phase": "Fondasi TWK", "moduleIds": ["twk-02"], "task": "Integritas ASN & Anti-Korupsi + Studi Kasus Gratifikasi" },
+    { "day": 3, "phase": "Fondasi TWK", "moduleIds": ["twk-03"], "task": "Bela Negara & Ancaman Non-Militer + Sishankamrata" },
+    { "day": 4, "phase": "Fondasi TWK", "moduleIds": ["twk-04"], "task": "Pilar Negara: Pancasila (Sila 1-5) & Bhinneka Tunggal Ika" },
+    { "day": 5, "phase": "Fondasi TWK", "moduleIds": ["twk-04"], "task": "Pilar Negara: Pasal UUD 1945 Wajib Hafal & 4 Amandemen" },
+    { "day": 6, "phase": "Fondasi TWK", "moduleIds": ["twk-05"], "task": "Bahasa Indonesia, EYD V & Kalimat Efektif" },
+    { "day": 7, "phase": "Evaluasi TWK", "moduleIds": ["twk-01", "twk-02", "twk-03", "twk-04", "twk-05"], "task": "Review Flashcard TWK & Latihan Subtes TWK (30 Soal / 27 Menit)" },
+    { "day": 8, "phase": "TIU Verbal", "moduleIds": ["tiu-01"], "task": "Analogi Verbal & Penalaran Induktif" },
+    { "day": 9, "phase": "TIU Verbal", "moduleIds": ["tiu-02"], "task": "Silogisme Kuantor & Ekuivalensi Kontraposisi" },
+    { "day": 10, "phase": "TIU Verbal", "moduleIds": ["tiu-02"], "task": "Drill Modus Ponens, Tollens, & De Morgan" },
+    { "day": 11, "phase": "TIU Verbal", "moduleIds": ["tiu-03"], "task": "Penalaran Analitis: Urutan Linier & Meja Bundar" },
+    { "day": 12, "phase": "TIU Numerik", "moduleIds": ["tiu-04"], "task": "Berhitung Cepat: Pecahan Istimewa, Persen & Aljabar" },
+    { "day": 13, "phase": "TIU Numerik", "moduleIds": ["tiu-04"], "task": "Perbandingan Kuantitatif X vs Y Tanpa Hitung Penuh" },
+    { "day": 14, "phase": "TIU Numerik", "moduleIds": ["tiu-05"], "task": "Deret Angka & Huruf: 5 Pola Utama & Larik Ganda" },
+    { "day": 15, "phase": "TIU Numerik", "moduleIds": ["tiu-06"], "task": "Soal Cerita: Perbandingan Berbalik Nilai & Proyek Terhenti" },
+    { "day": 16, "phase": "TIU Numerik & Figural", "moduleIds": ["tiu-06"], "task": "Kecepatan Berpapasan/Menyusul + Strategi Figural" },
+    { "day": 17, "phase": "Evaluasi TIU", "moduleIds": ["tiu-01", "tiu-02", "tiu-03", "tiu-04", "tiu-05", "tiu-06"], "task": "Review Rumus Cepat & Latihan Subtes TIU (35 Soal / 35 Menit)" },
+    { "day": 18, "phase": "TKP Karakteristik", "moduleIds": ["tkp-01"], "task": "TKP Pelayanan Publik: Matriks Skor 5 vs 4" },
+    { "day": 19, "phase": "TKP Karakteristik", "moduleIds": ["tkp-02"], "task": "TKP Jejaring Kerja & Kolaborasi Lintas Unit" },
+    { "day": 20, "phase": "TKP Karakteristik", "moduleIds": ["tkp-03"], "task": "TKP Sosial Budaya & Adaptasi Keberagaman" },
+    { "day": 21, "phase": "TKP Karakteristik", "moduleIds": ["tkp-04"], "task": "TKP Adaptasi TIK & Literasi Digital ASN" },
+    { "day": 22, "phase": "TKP Karakteristik", "moduleIds": ["tkp-05"], "task": "TKP Profesionalisme & Kepatuhan SOP" },
+    { "day": 23, "phase": "TKP Karakteristik", "moduleIds": ["tkp-06"], "task": "TKP Anti-Radikalisme & Langkah Berjenjang" },
+    { "day": 24, "phase": "Evaluasi TKP", "moduleIds": ["tkp-01", "tkp-02", "tkp-03", "tkp-04", "tkp-05", "tkp-06"], "task": "Latihan Subtes TKP (45 Soal / 38 Menit)" },
+    { "day": 25, "phase": "Simulasi Penuh", "moduleIds": [], "task": "Simulasi CAT BKN Penuh 110 Soal (100 Menit Strict Mode)" },
+    { "day": 26, "phase": "Bedah Kesalahan", "moduleIds": [], "task": "Audit Pembahasan Simulasi 1: Catat Subtopik Terlemah" },
+    { "day": 27, "phase": "Penguatan Target", "moduleIds": ["twk-04", "tiu-02", "tiu-06"], "task": "Ulang Materi & Flashcard pada Subtopik di Bawah Target" },
+    { "day": 28, "phase": "Drill Kecepatan", "moduleIds": ["tiu-04", "tiu-05"], "task": "Latihan Subtes TIU & TWK dengan Target <50 Detik/Soal" },
+    { "day": 29, "phase": "Simulasi Final", "moduleIds": [], "task": "Simulasi CAT BKN Penuh Ulang (Target Skor >= 400)" },
+    { "day": 30, "phase": "Kesiapan Hari-H", "moduleIds": [], "task": "Review Ringkasan UUD 1945, Rumus TIU, Kata Kunci TKP & Istirahat" }
+  ]
+}
