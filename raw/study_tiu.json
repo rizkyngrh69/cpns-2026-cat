@@ -15,12 +15,32 @@
           "Perhatikan arah hubungan (kiri -> kanan vs kanan -> kiri) dan jenis relasi: Fungsi/Alat, Sebab-Akibat, Bagian-Keseluruhan, Bahan Baku-Produk, Sinonim/Antonim, atau Pelaku-Objek."
         ],
         "table": {
-          "headers": ["Jenis Relasi", "Contoh Pasangan", "Jembatan Kalimat"],
+          "headers": [
+            "Jenis Relasi",
+            "Contoh Pasangan",
+            "Jembatan Kalimat"
+          ],
           "rows": [
-            ["Alat & Fungsi Spesifik", "Termometer : Suhu", "Termometer digunakan untuk mengukur suhu (sama dengan Barometer : Tekanan)."],
-            ["Bahan Baku & Produk", "Kapas : Kain", "Kapas diolah menjadi kain (sama dengan Kayu : Kertas)."],
-            ["Pelaku & Tempat/Alat", "Hakim : Palu", "Hakim menggunakan palu saat bertugas (sama dengan Dokter : Stetoskop)."],
-            ["Sebab & Akibat", "Kuman : Penyakit", "Kuman menyebabkan penyakit (sama dengan Api : Kebakaran)."]
+            [
+              "Alat & Fungsi Spesifik",
+              "Termometer : Suhu",
+              "Termometer digunakan untuk mengukur suhu (sama dengan Barometer : Tekanan)."
+            ],
+            [
+              "Bahan Baku & Produk",
+              "Kapas : Kain",
+              "Kapas diolah menjadi kain (sama dengan Kayu : Kertas)."
+            ],
+            [
+              "Pelaku & Tempat/Alat",
+              "Hakim : Palu",
+              "Hakim menggunakan palu saat bertugas (sama dengan Dokter : Stetoskop)."
+            ],
+            [
+              "Sebab & Akibat",
+              "Kuman : Penyakit",
+              "Kuman menyebabkan penyakit (sama dengan Api : Kebakaran)."
+            ]
           ]
         }
       },
@@ -47,10 +67,26 @@
       "Pada penalaran induktif, korelasi dua kejadian belum tentu membuktikan sebab-akibat langsung."
     ],
     "flashcards": [
-      { "id": "fc-tiu01-1", "front": "Apa langkah pertama menjawab soal analogi kata?", "back": "Membuat kalimat penghubung yang spesifik antara kata pertama dan kedua dengan mempertahankan urutan arahnya." },
-      { "id": "fc-tiu01-2", "front": "Apa yang dimaksud dengan kesesatan overgeneralization pada penalaran induktif?", "back": "Menarik kesimpulan mutlak ('semua', 'pasti') hanya dari sampel yang terbatas atau tidak representatif." },
-      { "id": "fc-tiu01-3", "front": "Jika 'Hujan : Basah', mengapa 'Haus : Minum' salah jika diarahkan sama?", "back": "Hujan menyebabkan basah (sebab -> akibat), sedangkan haus mendorong tindakan minum (kebutuhan -> solusi), bukan haus menyebabkan minum." },
-      { "id": "fc-tiu01-4", "front": "Bagaimana mengatasi dua opsi analogi yang sama-sama tampak cocok?", "back": "Pertajam jembatan kalimat dengan menambahkan kategori kelas kata (kata benda/kerja), intensitas, atau sifat khusus." }
+      {
+        "id": "fc-tiu01-1",
+        "front": "Apa langkah pertama menjawab soal analogi kata?",
+        "back": "Membuat kalimat penghubung yang spesifik antara kata pertama dan kedua dengan mempertahankan urutan arahnya."
+      },
+      {
+        "id": "fc-tiu01-2",
+        "front": "Apa yang dimaksud dengan kesesatan overgeneralization pada penalaran induktif?",
+        "back": "Menarik kesimpulan mutlak ('semua', 'pasti') hanya dari sampel yang terbatas atau tidak representatif."
+      },
+      {
+        "id": "fc-tiu01-3",
+        "front": "Jika 'Hujan : Basah', mengapa 'Haus : Minum' salah jika diarahkan sama?",
+        "back": "Hujan menyebabkan basah (sebab -> akibat), sedangkan haus mendorong tindakan minum (kebutuhan -> solusi), bukan haus menyebabkan minum."
+      },
+      {
+        "id": "fc-tiu01-4",
+        "front": "Bagaimana mengatasi dua opsi analogi yang sama-sama tampak cocok?",
+        "back": "Pertajam jembatan kalimat dengan menambahkan kategori kelas kata (kata benda/kerja), intensitas, atau sifat khusus."
+      }
     ],
     "miniDrills": [
       {
@@ -98,6 +134,23 @@
         "scores": null,
         "explanation": "Opsi B menyimpulkan secara proporsional sesuai data empiris instansi X tanpa melakukan overgeneralization ke seluruh Indonesia."
       }
+    ],
+    "driveSources": [
+      {
+        "filename": "TIU VERBAL.pdf",
+        "driveUrl": "https://drive.google.com/file/d/1y45AAjufJ2FWSs4MHswYMhlJNln0NuLB/view",
+        "folderLabel": "TIU - Materi"
+      },
+      {
+        "filename": "TIU.pdf",
+        "driveUrl": "https://drive.google.com/file/d/1vxB1KblBhYt4ZUADjvSxiiNY6FFeQGlF/view",
+        "folderLabel": "TIU - Materi"
+      },
+      {
+        "filename": "SEMUA MATERI TIU.pdf",
+        "driveUrl": "https://drive.google.com/file/d/1IUglaSW-TVjQX89CNOVKjkGurwLIAgTI/view",
+        "folderLabel": "TIU - Materi"
+      }
     ]
   },
   {
@@ -116,11 +169,27 @@
           "Jika salah satu premis negatif ('tidak/bukan'), kesimpulan wajib bersifat negatif. Ingkaran (negasi) dari 'Semua A adalah B' adalah 'Ada/Beberapa A bukan B' (bukan 'Semua A bukan B')."
         ],
         "table": {
-          "headers": ["Bentuk Premis", "Kesimpulan Sah", "Contoh Cepat"],
+          "headers": [
+            "Bentuk Premis",
+            "Kesimpulan Sah",
+            "Contoh Cepat"
+          ],
           "rows": [
-            ["Semua A = B, Semua B = C", "Semua A = C (B dicoret)", "Semua ASN jujur. Semua orang jujur dipercaya => Semua ASN dipercaya."],
-            ["Semua A = B, Sebagian A = C", "Sebagian B = C / Sebagian C = B", "Semua peserta hadir. Sebagian peserta membawa laptop => Sebagian yang hadir membawa laptop."],
-            ["Semua A = B, Sebagian B = C", "Tidak pasti hubungan A & C", "Hati-hati: himpunan C bisa di luar A meskipun di dalam B!"]
+            [
+              "Semua A = B, Semua B = C",
+              "Semua A = C (B dicoret)",
+              "Semua ASN jujur. Semua orang jujur dipercaya => Semua ASN dipercaya."
+            ],
+            [
+              "Semua A = B, Sebagian A = C",
+              "Sebagian B = C / Sebagian C = B",
+              "Semua peserta hadir. Sebagian peserta membawa laptop => Sebagian yang hadir membawa laptop."
+            ],
+            [
+              "Semua A = B, Sebagian B = C",
+              "Tidak pasti hubungan A & C",
+              "Hati-hati: himpunan C bisa di luar A meskipun di dalam B!"
+            ]
           ]
         }
       },
@@ -135,6 +204,40 @@
           "title": "4 Rumus Kunci Logika Proposisi",
           "text": "1) Modus Ponens: (P -> Q) & P => Q | 2) Modus Tollens: (P -> Q) & ~Q => ~P | 3) Kontraposisi: P -> Q == ~Q -> ~P | 4) Silogisme: (P -> Q) & (Q -> R) => P -> R."
         }
+      },
+      {
+        "heading": "5 Pola Analisis Diagram Venn Silogisme (Materi Drive)",
+        "body": [
+          "Saat premis sulit diselesaikan dengan rumus implikasi, gunakan 5 pola irisan himpunan (Diagram Venn):"
+        ],
+        "table": {
+          "headers": [
+            "Pola Himpunan",
+            "Makna Logis yang Sah"
+          ],
+          "rows": [
+            [
+              "1. Semua A bersifat B",
+              "Himpunan A berada penuh di dalam B; ada anggota B yang tidak bersifat A."
+            ],
+            [
+              "2. Irisan C bersifat A dan B",
+              "Ada anggota C yang sekaligus A dan B, namun ada A yang bukan B dan B yang bukan A."
+            ],
+            [
+              "3. A dan B Saling Lepas",
+              "Tidak ada anggota A yang bersifat B, dan tidak ada anggota B yang bersifat A."
+            ],
+            [
+              "4. Sifat Transitif (A -> B -> C)",
+              "Semua A bersifat B dan semua B bersifat C, maka semua A pasti bersifat C."
+            ],
+            [
+              "5. Irisan Tiga Kejadian (D)",
+              "D berada di irisan A, B, dan C; tetap ada bagian tiap himpunan yang di luar irisan."
+            ]
+          ]
+        }
       }
     ],
     "keyTakeaways": [
@@ -147,10 +250,31 @@
       "Jebakan Konvers: 'Jika hujan maka jalan basah; jalan basah' => TIDAK dapat disimpulkan pasti hujan (bisa jadi disiram)."
     ],
     "flashcards": [
-      { "id": "fc-tiu02-1", "front": "Apa bentuk ekuivalen (kontraposisi) dari 'Jika ASN disiplin, maka layanan cepat'?", "back": "'Jika layanan tidak cepat, maka ASN tidak disiplin' (~Q -> ~P)." },
-      { "id": "fc-tiu02-2", "front": "Apa negasi dari 'Semua peserta membawa kartu ujian dan pensil'?", "back": "'Ada/beberapa peserta tidak membawa kartu ujian atau tidak membawa pensil' (De Morgan)." },
-      { "id": "fc-tiu02-3", "front": "Jika P -> Q dan ~Q benar, apa kesimpulannya dan apa nama kaidahnya?", "back": "Kesimpulannya ~P, menggunakan kaidah Modus Tollens." },
-      { "id": "fc-tiu02-4", "front": "Mengapa 'Semua kucing mamalia' dan 'Sebagian mamalia berenang' tidak menghasilkan 'Sebagian kucing berenang'?", "back": "Karena irisan 'mamalia yang berenang' bisa seluruhnya berada di luar himpunan kucing (misal paus/lumba-lumba)." }
+      {
+        "id": "fc-tiu02-1",
+        "front": "Apa bentuk ekuivalen (kontraposisi) dari 'Jika ASN disiplin, maka layanan cepat'?",
+        "back": "'Jika layanan tidak cepat, maka ASN tidak disiplin' (~Q -> ~P)."
+      },
+      {
+        "id": "fc-tiu02-2",
+        "front": "Apa negasi dari 'Semua peserta membawa kartu ujian dan pensil'?",
+        "back": "'Ada/beberapa peserta tidak membawa kartu ujian atau tidak membawa pensil' (De Morgan)."
+      },
+      {
+        "id": "fc-tiu02-3",
+        "front": "Jika P -> Q dan ~Q benar, apa kesimpulannya dan apa nama kaidahnya?",
+        "back": "Kesimpulannya ~P, menggunakan kaidah Modus Tollens."
+      },
+      {
+        "id": "fc-tiu02-4",
+        "front": "Mengapa 'Semua kucing mamalia' dan 'Sebagian mamalia berenang' tidak menghasilkan 'Sebagian kucing berenang'?",
+        "back": "Karena irisan 'mamalia yang berenang' bisa seluruhnya berada di luar himpunan kucing (misal paus/lumba-lumba)."
+      },
+      {
+        "id": "fc-tiu02-gd1",
+        "front": "Jika 'Semua A bersifat B', apakah pasti 'Semua B bersifat A'?",
+        "back": "Tidak! Himpunan A berada di dalam B, sehingga mungkin ada anggota B yang tidak memiliki sifat A."
+      }
     ],
     "miniDrills": [
       {
@@ -198,6 +322,23 @@
         "scores": null,
         "explanation": "Kontraposisi dari P -> Q adalah ~Q -> ~P: Jika pembangunan jembatan tidak dimulai, maka anggaran tidak disetujui."
       }
+    ],
+    "driveSources": [
+      {
+        "filename": "TIU VERBAL.pdf",
+        "driveUrl": "https://drive.google.com/file/d/1y45AAjufJ2FWSs4MHswYMhlJNln0NuLB/view",
+        "folderLabel": "TIU - Materi"
+      },
+      {
+        "filename": "MATERI TIU penalaran SILOGISME dan ANALITIK.pdf",
+        "driveUrl": "https://drive.google.com/file/d/1kdziQQQvkHgCmt4JbM187RhEbAtu0Z-0/view",
+        "folderLabel": "TIU - Materi"
+      },
+      {
+        "filename": "PENALARAN LOGIS.pdf",
+        "driveUrl": "https://drive.google.com/file/d/1DQIG6cNVUe-6H1K_dQf9Ou-dnWvyE3k7/view",
+        "folderLabel": "KHUSUS SOAL TIU"
+      }
     ]
   },
   {
@@ -233,10 +374,26 @@
       "Kata 'di antara A dan B' tidak selalu berarti tepat bersebelahan, kecuali ditulis 'tepat di antara'."
     ],
     "flashcards": [
-      { "id": "fc-tiu03-1", "front": "Langkah pertama menyelesaikan soal urutan 6 orang?", "back": "Buat 6 slot kosong 1-6 di kertas buram dan isi terlebih dahulu syarat posisi yang pasti/mutlak." },
-      { "id": "fc-tiu03-2", "front": "Pada meja bundar 6 kursi, jika Andi duduk di jam 12 menghadap pusat, siapa yang berhadapan dengannya?", "back": "Orang yang berada di posisi jam 6 (berjarak 3 kursi dari Andi)." },
-      { "id": "fc-tiu03-3", "front": "Apa arti syarat 'Jika X dipilih, maka Y tidak dipilih' jika ternyata Y dipilih?", "back": "Dengan kontraposisi, X pasti tidak boleh dipilih." },
-      { "id": "fc-tiu03-4", "front": "Apa beda 'A lebih tinggi dari B' dengan 'A tepat di atas B'?", "back": "'A lebih tinggi dari B' memperbolehkan ada orang lain di antara A dan B; 'tepat di atas' berarti berurutan langsung." }
+      {
+        "id": "fc-tiu03-1",
+        "front": "Langkah pertama menyelesaikan soal urutan 6 orang?",
+        "back": "Buat 6 slot kosong 1-6 di kertas buram dan isi terlebih dahulu syarat posisi yang pasti/mutlak."
+      },
+      {
+        "id": "fc-tiu03-2",
+        "front": "Pada meja bundar 6 kursi, jika Andi duduk di jam 12 menghadap pusat, siapa yang berhadapan dengannya?",
+        "back": "Orang yang berada di posisi jam 6 (berjarak 3 kursi dari Andi)."
+      },
+      {
+        "id": "fc-tiu03-3",
+        "front": "Apa arti syarat 'Jika X dipilih, maka Y tidak dipilih' jika ternyata Y dipilih?",
+        "back": "Dengan kontraposisi, X pasti tidak boleh dipilih."
+      },
+      {
+        "id": "fc-tiu03-4",
+        "front": "Apa beda 'A lebih tinggi dari B' dengan 'A tepat di atas B'?",
+        "back": "'A lebih tinggi dari B' memperbolehkan ada orang lain di antara A dan B; 'tepat di atas' berarti berurutan langsung."
+      }
     ],
     "miniDrills": [
       {
@@ -284,6 +441,18 @@
         "scores": null,
         "explanation": "Syarat eksplisit menyatakan jika A dipilih maka B tidak dipilih, sehingga B pasti tidak dapat bergabung bersama A."
       }
+    ],
+    "driveSources": [
+      {
+        "filename": "TIU SUB ANALITIS.pdf",
+        "driveUrl": "https://drive.google.com/file/d/1Dxo4KZa6jfvUSPZ2cjqubCnZGTcXetsD/view",
+        "folderLabel": "TIU - Materi"
+      },
+      {
+        "filename": "MATERI TIU penalaran SILOGISME dan ANALITIK.pdf",
+        "driveUrl": "https://drive.google.com/file/d/1kdziQQQvkHgCmt4JbM187RhEbAtu0Z-0/view",
+        "folderLabel": "TIU - Materi"
+      }
     ]
   },
   {
@@ -301,12 +470,37 @@
           "Menghafal padanan pecahan-persen menghemat 20–30 detik per soal pada hitungan cepat TIU."
         ],
         "table": {
-          "headers": ["Pecahan", "Persentase / Desimal", "Pecahan", "Persentase / Desimal"],
+          "headers": [
+            "Pecahan",
+            "Persentase / Desimal",
+            "Pecahan",
+            "Persentase / Desimal"
+          ],
           "rows": [
-            ["1/8", "12,5% (0,125)", "5/8", "62,5% (0,625)"],
-            ["3/8", "37,5% (0,375)", "7/8", "87,5% (0,875)"],
-            ["1/6", "16,67% (0,167)", "1/3", "33,33% (0,333)"],
-            ["2/3", "66,67% (0,667)", "1/16", "6,25% (0,0625)"]
+            [
+              "1/8",
+              "12,5% (0,125)",
+              "5/8",
+              "62,5% (0,625)"
+            ],
+            [
+              "3/8",
+              "37,5% (0,375)",
+              "7/8",
+              "87,5% (0,875)"
+            ],
+            [
+              "1/6",
+              "16,67% (0,167)",
+              "1/3",
+              "33,33% (0,333)"
+            ],
+            [
+              "2/3",
+              "66,67% (0,667)",
+              "1/16",
+              "6,25% (0,0625)"
+            ]
           ]
         }
       },
@@ -321,6 +515,36 @@
           "title": "Jebakan Uji Nilai Variabel",
           "text": "Jika soal tidak menyebut x > 0 atau x bilangan bulat, selalu uji x = 2, x = 1/2, x = 0, dan x = -2. Jika hasilnya bisa P > Q sekaligus P < Q, jawabannya adalah 'Informasi yang diberikan tidak cukup untuk memutuskan salah satu pilihan'."
         }
+      },
+      {
+        "heading": "Rumus Serba Cepat TIU: Akar Berulang & Metode Silang Rata-Rata (Materi Drive)",
+        "body": [
+          "Dari arsip RUMUS SERBA CEPAT.pdf, tiga pola berikut memangkas waktu hitung dari 60 detik menjadi 5 detik:"
+        ],
+        "table": {
+          "headers": [
+            "Tipe Soal",
+            "Rumus Cepat",
+            "Contoh Aplikasi"
+          ],
+          "rows": [
+            [
+              "Akar Berulang Perkalian",
+              "akar(a * akar(a * akar(a * ...))) = a",
+              "akar(9 * akar(9 * akar(9 * ...))) = 9"
+            ],
+            [
+              "Akar Berulang (+/-)",
+              "Cari dua faktor selisih 1: a = n(n+1). Jika (+) ambil faktor besar (n+1); jika (-) ambil faktor kecil (n).",
+              "akar(6 + akar(6 + ...)) = 3 (karena 6 = 3x2, ambil 3); untuk (-) hasilnya 2."
+            ],
+            [
+              "Metode Silang Rata-Rata Gabungan",
+              "nA : nB = |xB - xGab| : |xGab - xA| (selisih dibandingkan terbalik)",
+              "Rata-rata A=152, B=155, Gabungan=154 -> selisih B=1, selisih A=2 -> rasio nA:nB = 1:2."
+            ]
+          ]
+        }
       }
     ],
     "keyTakeaways": [
@@ -333,10 +557,36 @@
       "Perkalian persen bersifat komutatif: A% dari B = B% dari A (contoh: 16% dari 25 = 25% dari 16 = 4)."
     ],
     "flashcards": [
-      { "id": "fc-tiu04-1", "front": "Berapa nilai cepat dari 37,5% x 64?", "back": "3/8 x 64 = 3 x 8 = 24." },
-      { "id": "fc-tiu04-2", "front": "Berapa nilai 18% dari 50 menggunakan sifat komutatif persen?", "back": "50% dari 18 = 9." },
-      { "id": "fc-tiu04-3", "front": "Jika P = x^2 dan Q = x, kapan hubungan P dan Q tidak dapat ditentukan?", "back": "Saat domain x tidak dibatasi (misal x = 2 maka P > Q; x = 1/2 maka P < Q)." },
-      { "id": "fc-tiu04-4", "front": "Sederhanakan 999^2 - 1^2 tanpa kalkulator!", "back": "(999 + 1)(999 - 1) = 1000 x 998 = 998.000." }
+      {
+        "id": "fc-tiu04-1",
+        "front": "Berapa nilai cepat dari 37,5% x 64?",
+        "back": "3/8 x 64 = 3 x 8 = 24."
+      },
+      {
+        "id": "fc-tiu04-2",
+        "front": "Berapa nilai 18% dari 50 menggunakan sifat komutatif persen?",
+        "back": "50% dari 18 = 9."
+      },
+      {
+        "id": "fc-tiu04-3",
+        "front": "Jika P = x^2 dan Q = x, kapan hubungan P dan Q tidak dapat ditentukan?",
+        "back": "Saat domain x tidak dibatasi (misal x = 2 maka P > Q; x = 1/2 maka P < Q)."
+      },
+      {
+        "id": "fc-tiu04-4",
+        "front": "Sederhanakan 999^2 - 1^2 tanpa kalkulator!",
+        "back": "(999 + 1)(999 - 1) = 1000 x 998 = 998.000."
+      },
+      {
+        "id": "fc-tiu04-gd1",
+        "front": "Berapa nilai cepat dari akar(12 + akar(12 + akar(12 + ...)))?",
+        "back": "4 (faktorkan 12 = 4 x 3 yang berselisih 1; karena tandanya tambah, ambil faktor lebih besar = 4)."
+      },
+      {
+        "id": "fc-tiu04-gd2",
+        "front": "Bagaimana rumus cepat mencari rasio jumlah kelompok A dan B jika diketahui rata-rata A, B, dan gabungan?",
+        "back": "Gunakan perbandingan terbalik selisih terhadap rata-rata gabungan: nA : nB = |xB - xGab| : |xGab - xA|."
+      }
     ],
     "miniDrills": [
       {
@@ -384,6 +634,28 @@
         "scores": null,
         "explanation": "(105 + 95)(105 - 95) / 40 = (200 x 10) / 40 = 2000 / 40 = 50."
       }
+    ],
+    "driveSources": [
+      {
+        "filename": "RUMUS SERBA CEPAT.pdf",
+        "driveUrl": "https://drive.google.com/file/d/1SxroGVanVcAIc-tW63IBwhbt6bvM_zpt/view",
+        "folderLabel": "TIU - Materi"
+      },
+      {
+        "filename": "TIU SUB ALJABAR.pdf",
+        "driveUrl": "https://drive.google.com/file/d/1tJ2a_Jzzg4Yh2m-CW3rCj5eAR7U4J3hO/view",
+        "folderLabel": "TIU - Materi"
+      },
+      {
+        "filename": "TIU SUB PROSENTASE.pdf",
+        "driveUrl": "https://drive.google.com/file/d/13z6vnPyJWaKdWyFOKV21sBtXg7IFY0KW/view",
+        "folderLabel": "TIU - Materi"
+      },
+      {
+        "filename": "ARITMATIKA.pdf",
+        "driveUrl": "https://drive.google.com/file/d/1B-VHsjTolla3MOC2QlQs6rWlNoobXpB-/view",
+        "folderLabel": "TIU - Materi"
+      }
     ]
   },
   {
@@ -421,10 +693,26 @@
       "Pada deret kombinasi (x2 + 1, x2 + 2, ...), perhatikan perubahan pengali dan penambahnya."
     ],
     "flashcards": [
-      { "id": "fc-tiu05-1", "front": "Apa posisi huruf J, O, T pada metode jangkar EJOTY?", "back": "E = 5, J = 10, O = 15, T = 20, Y = 25." },
-      { "id": "fc-tiu05-2", "front": "Ciri khas deret menggunakan pola larik/loncat?", "back": "Nilai suku-sukunya naik turun tidak beraturan atau terdapat dua bilangan kembar berdekatan." },
-      { "id": "fc-tiu05-3", "front": "Apa itu deret Fibonacci?", "back": "Deret di mana setiap suku (mulai suku ke-3) merupakan penjumlahan dari dua suku tepat sebelumnya (misal: 2, 3, 5, 8, 13, 21)." },
-      { "id": "fc-tiu05-4", "front": "Jika selisih berurutan adalah +3, +5, +7, +9, disebut pola apa?", "back": "Deret aritmatika tingkat dua (selisih tingkat kedua konstan +2)." }
+      {
+        "id": "fc-tiu05-1",
+        "front": "Apa posisi huruf J, O, T pada metode jangkar EJOTY?",
+        "back": "E = 5, J = 10, O = 15, T = 20, Y = 25."
+      },
+      {
+        "id": "fc-tiu05-2",
+        "front": "Ciri khas deret menggunakan pola larik/loncat?",
+        "back": "Nilai suku-sukunya naik turun tidak beraturan atau terdapat dua bilangan kembar berdekatan."
+      },
+      {
+        "id": "fc-tiu05-3",
+        "front": "Apa itu deret Fibonacci?",
+        "back": "Deret di mana setiap suku (mulai suku ke-3) merupakan penjumlahan dari dua suku tepat sebelumnya (misal: 2, 3, 5, 8, 13, 21)."
+      },
+      {
+        "id": "fc-tiu05-4",
+        "front": "Jika selisih berurutan adalah +3, +5, +7, +9, disebut pola apa?",
+        "back": "Deret aritmatika tingkat dua (selisih tingkat kedua konstan +2)."
+      }
     ],
     "miniDrills": [
       {
@@ -472,6 +760,18 @@
         "scores": null,
         "explanation": "Posisi huruf: 2, 5, 8, 11, 14 (selisih +3). Posisi ke-17 adalah huruf Q."
       }
+    ],
+    "driveSources": [
+      {
+        "filename": "BARIS DERET TIU.pdf",
+        "driveUrl": "https://drive.google.com/file/d/1HYQ9oRbtXienpOVQjWgaJnetFzqSJC9K/view",
+        "folderLabel": "TIU - Materi"
+      },
+      {
+        "filename": "TIU SUB DERET ANGKA DAN HURUF.pdf",
+        "driveUrl": "https://drive.google.com/file/d/1pE_yELChEmWioQzSDHRf1HlhLIDhYkmb/view",
+        "folderLabel": "TIU - Materi"
+      }
     ]
   },
   {
@@ -490,12 +790,32 @@
           "Kasus Proyek Terhenti di Tengah Jalan: Sisa Pekerja Total = (Sisa Hari Awal / Sisa Hari Baru) x Pekerja Awal, lalu kurangi Pekerja Awal untuk mencari tambahan pekerja."
         ],
         "table": {
-          "headers": ["Kasus", "Rumus Cepat", "Catatan Penting"],
+          "headers": [
+            "Kasus",
+            "Rumus Cepat",
+            "Catatan Penting"
+          ],
           "rows": [
-            ["Berpapasan Waktu Sama", "t = Jarak Total / (K1 + K2)", "Waktu bertemu dihitung dari jam berangkat bersama."],
-            ["Berpapasan Beda Waktu", "t = (Jarak Total - Jarak Duluan) / (K1 + K2)", "Jarak Duluan = K1 x selisih jam berangkat; t dihitung dari jam berangkat orang kedua."],
-            ["Menyusul", "t = Selisih Jarak / (K2 - K1)", "Syarat K2 > K1; Selisih Jarak = K1 x selisih waktu berangkat."],
-            ["Untung / Diskon", "Harga Jual = (100% + %U) x Harga Beli", "Hati-hati diskon bertingkat: 20% + 10% BUKAN 30%, melainkan 28%!"]
+            [
+              "Berpapasan Waktu Sama",
+              "t = Jarak Total / (K1 + K2)",
+              "Waktu bertemu dihitung dari jam berangkat bersama."
+            ],
+            [
+              "Berpapasan Beda Waktu",
+              "t = (Jarak Total - Jarak Duluan) / (K1 + K2)",
+              "Jarak Duluan = K1 x selisih jam berangkat; t dihitung dari jam berangkat orang kedua."
+            ],
+            [
+              "Menyusul",
+              "t = Selisih Jarak / (K2 - K1)",
+              "Syarat K2 > K1; Selisih Jarak = K1 x selisih waktu berangkat."
+            ],
+            [
+              "Untung / Diskon",
+              "Harga Jual = (100% + %U) x Harga Beli",
+              "Hati-hati diskon bertingkat: 20% + 10% BUKAN 30%, melainkan 28%!"
+            ]
           ]
         }
       },
@@ -510,6 +830,13 @@
           "title": "Trik Diskon Ganda",
           "text": "Diskon beruntun d1% lalu d2% setara dengan diskon tunggal = d1 + d2 - (d1 x d2)/100. Contoh: diskon 20% + 10% = 30 - 2 = 28%."
         }
+      },
+      {
+        "heading": "Rumus Cepat Diskon Berganda & Perbandingan Waktu/Pekerja (Materi Drive)",
+        "body": [
+          "Untuk diskon bertingkat d1% lalu d2%: %Diskon Total = d1 + d2 - (d1 x d2)/100, lalu Harga Bayar = (100% - %Diskon Total) x Harga Awal. Contoh: diskon 30% + 50% menghasilkan total diskon 30 + 50 - 15 = 65%, sehingga pembeli cukup membayar 35%.",
+          "Pada soal proyek dengan jumlah mesin atau pekerja berubah, gunakan hukum proporsi total satuan kerja: Total Kerja = Pekerja x Hari x Jam/Hari."
+        ]
       }
     ],
     "keyTakeaways": [
@@ -522,10 +849,26 @@
       "Pada Matriks 3x3, pola bisa berupa penjumlahan garis baris 1 + baris 2 = baris 3 (garis yang sama saling meniadakan/XOR)."
     ],
     "flashcards": [
-      { "id": "fc-tiu06-1", "front": "Apa rumus tambahan pekerja jika proyek terhenti di tengah jalan?", "back": "Pekerja Total = (Sisa Hari Awal / Sisa Hari Baru) x Pekerja Awal; Tambahan = Pekerja Total - Pekerja Awal." },
-      { "id": "fc-tiu06-2", "front": "Berapa diskon efektif jika toko memberi diskon 30% + 20%?", "back": "30 + 20 - (30 x 20)/100 = 50 - 6 = 44%." },
-      { "id": "fc-tiu06-3", "front": "Bagaimana mencari waktu menyusul dua kendaraan?", "back": "t_susul = Selisih Jarak Awal / (Kecepatan Pengejar - Kecepatan Dikejar)." },
-      { "id": "fc-tiu06-4", "front": "Apa teknik tercepat menyelesaikan soal Figural Serial & Matriks 3x3?", "back": "Fokus pada 1 atribut saja (misal rotasi atau posisi titik) untuk mengeliminasi opsi yang salah secara instan." }
+      {
+        "id": "fc-tiu06-1",
+        "front": "Apa rumus tambahan pekerja jika proyek terhenti di tengah jalan?",
+        "back": "Pekerja Total = (Sisa Hari Awal / Sisa Hari Baru) x Pekerja Awal; Tambahan = Pekerja Total - Pekerja Awal."
+      },
+      {
+        "id": "fc-tiu06-2",
+        "front": "Berapa diskon efektif jika toko memberi diskon 30% + 20%?",
+        "back": "30 + 20 - (30 x 20)/100 = 50 - 6 = 44%."
+      },
+      {
+        "id": "fc-tiu06-3",
+        "front": "Bagaimana mencari waktu menyusul dua kendaraan?",
+        "back": "t_susul = Selisih Jarak Awal / (Kecepatan Pengejar - Kecepatan Dikejar)."
+      },
+      {
+        "id": "fc-tiu06-4",
+        "front": "Apa teknik tercepat menyelesaikan soal Figural Serial & Matriks 3x3?",
+        "back": "Fokus pada 1 atribut saja (misal rotasi atau posisi titik) untuk mengeliminasi opsi yang salah secara instan."
+      }
     ],
     "miniDrills": [
       {
@@ -572,6 +915,43 @@
         "answer": "D",
         "scores": null,
         "explanation": "80% x Harga Awal = 360.000 => Harga Awal = 360.000 / 0,8 = Rp450.000."
+      }
+    ],
+    "driveSources": [
+      {
+        "filename": "SOAL CERITA.pdf",
+        "driveUrl": "https://drive.google.com/file/d/1k4hH7GP9QgMrS4CifrxUyxUg4nmIPSMR/view",
+        "folderLabel": "TIU - Materi"
+      },
+      {
+        "filename": "TIU SUB PERBANDING.pdf",
+        "driveUrl": "https://drive.google.com/file/d/1IJRRGOjnVx1xF-LgRTaOSF0Sf4W9F_sq/view",
+        "folderLabel": "TIU - Materi"
+      },
+      {
+        "filename": "TIU SUB JARAK, WAKTU, KECEPATAN.pdf",
+        "driveUrl": "https://drive.google.com/file/d/1uzPgQsUhTnOM0plId-sNz3wh7cu2rZ6o/view",
+        "folderLabel": "TIU - Materi"
+      },
+      {
+        "filename": "TIU SUB PELUANG.pdf",
+        "driveUrl": "https://drive.google.com/file/d/1jFrjdSQNMuIqPxVLuZGl339CAemNSFM6/view",
+        "folderLabel": "TIU - Materi"
+      },
+      {
+        "filename": "TIU SUB ARITMATIKA SOSIAL.pdf",
+        "driveUrl": "https://drive.google.com/file/d/1fxCf-1NRdyabYVF144X_kcuLm-2FoZlx/view",
+        "folderLabel": "TIU - Materi"
+      },
+      {
+        "filename": "FIGURAL.pdf",
+        "driveUrl": "https://drive.google.com/file/d/1gs7Je1UklZnSQKM1mGRJlVZYwhVxWVRZ/view",
+        "folderLabel": "TIU - Materi"
+      },
+      {
+        "filename": "TIU SUB DERET GAMBAR.pdf",
+        "driveUrl": "https://drive.google.com/file/d/10KdxxKymtw-ZtwzZ2OXzDw4aNIZuRYxC/view",
+        "folderLabel": "TIU - Materi"
       }
     ]
   }

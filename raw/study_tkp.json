@@ -15,12 +15,32 @@
           "Hindari opsi yang langsung menolak mentah-mentah tanpa solusi, menyuruh warga kembali esok hari padahal bisa dibantu hari ini, atau melanggar SOP demi jalan pintas."
         ],
         "table": {
-          "headers": ["Peringkat Skor", "Pola Tindakan dalam Opsi", "Contoh Sikap"],
+          "headers": [
+            "Peringkat Skor",
+            "Pola Tindakan dalam Opsi",
+            "Contoh Sikap"
+          ],
           "rows": [
-            ["Skor 5", "Proaktif, empatik, memberi solusi tuntas sesuai wewenang/SOP", "Menjelaskan prosedur dengan sabar dan membantu mengarahkan/memfasilitasi hingga tuntas."],
-            ["Skor 4", "Sopan dan membantu namun terbatas/menyerahkan ke pihak lain", "Menjelaskan dengan ramah lalu meminta pemohon ke loket informasi lain."],
-            ["Skor 3", "Normatif/kaku pada aturan tanpa inisiatif membantu", "Menyarankan pemohon membaca papan pengumuman saja."],
-            ["Skor 2 / 1", "Pasif, acuh, menyalahkan pemohon, atau melanggar aturan", "Meminta pemohon pulang atau melayani dengan imbalan tidak resmi."]
+            [
+              "Skor 5",
+              "Proaktif, empatik, memberi solusi tuntas sesuai wewenang/SOP",
+              "Menjelaskan prosedur dengan sabar dan membantu mengarahkan/memfasilitasi hingga tuntas."
+            ],
+            [
+              "Skor 4",
+              "Sopan dan membantu namun terbatas/menyerahkan ke pihak lain",
+              "Menjelaskan dengan ramah lalu meminta pemohon ke loket informasi lain."
+            ],
+            [
+              "Skor 3",
+              "Normatif/kaku pada aturan tanpa inisiatif membantu",
+              "Menyarankan pemohon membaca papan pengumuman saja."
+            ],
+            [
+              "Skor 2 / 1",
+              "Pasif, acuh, menyalahkan pemohon, atau melanggar aturan",
+              "Meminta pemohon pulang atau melayani dengan imbalan tidak resmi."
+            ]
           ]
         }
       },
@@ -34,6 +54,17 @@
           "title": "Jebakan Skor 4 vs Skor 5",
           "text": "Opsi yang hanya berkata 'akan saya laporkan ke atasan' atau 'saya dengarkan saja' sering hanya bernilai 3–4 jika Anda sebenarnya memiliki kewenangan untuk langsung menindaklanjuti sesuai SOP."
         }
+      },
+      {
+        "heading": "UU No. 25/2009: 8 Prinsip Pelayanan Publik & Batas Kewenangan Jabatan (Materi Drive)",
+        "body": [
+          "Undang-Undang Nomor 25 Tahun 2009 membagi ruang lingkup pelayanan publik menjadi (1) Pelayanan Barang & Jasa Publik dan (2) Pelayanan Administratif, dengan 8 prinsip wajib: Kepastian Hukum, Keterbukaan, Partisipatif, Akuntabilitas, Kepentingan Umum, Profesionalisme, Kesamaan Hak (nondiskriminasi), serta Keseimbangan Hak & Kewajiban."
+        ],
+        "callout": {
+          "type": "trap",
+          "title": "Jebakan Batas Kewenangan Jabatan (Bongkar Soal TKP)",
+          "text": "Perhatikan peran Anda di soal! Jika Anda berperan sebagai resepsionis/penerima tamu sedangkan penyelesaian keluhan merupakan wewenang divisi teknis lain, skor 5 adalah menerima keluhan dengan ramah, meneruskannya ke divisi berwenang, sambil mengedukasi pemohon—bukan melampaui wewenang."
+        }
       }
     ],
     "keyTakeaways": [
@@ -46,10 +77,36 @@
       "Menunda penyelesaian masalah dengan alasan jam istirahat ketika ada layanan darurat bernilai rendah."
     ],
     "flashcards": [
-      { "id": "fc-tkp01-1", "front": "Apa 4 kata kunci utama skor 5 Pelayanan Publik?", "back": "Ramah, proaktif/sigap, solutif hingga tuntas, dan taat SOP tanpa diskriminasi." },
-      { "id": "fc-tkp01-2", "front": "Bagaimana sikap skor 5 menghadapi warga yang marah karena antrean lama?", "back": "Mendengarkan keluhannya dengan tenang dan empatik, meminta maaf atas ketidaknyamanan, lalu menjelaskan solusi atau progres antrean." },
-      { "id": "fc-tkp01-3", "front": "Mengapa opsi 'menyarankan pemohon datang lagi besok' tanpa upaya bantu sering bernilai rendah?", "back": "Karena tidak mencerminkan sifat solutif dan empatik terhadap kesulitan masyarakat." },
-      { "id": "fc-tkp01-4", "front": "Apa yang harus didahulukan jika teman dekat meminta didahulukan di loket pelayanan?", "back": "Menolak secara halus dan tetap melayaninya sesuai urutan antrean demi keadilan publik." }
+      {
+        "id": "fc-tkp01-1",
+        "front": "Apa 4 kata kunci utama skor 5 Pelayanan Publik?",
+        "back": "Ramah, proaktif/sigap, solutif hingga tuntas, dan taat SOP tanpa diskriminasi."
+      },
+      {
+        "id": "fc-tkp01-2",
+        "front": "Bagaimana sikap skor 5 menghadapi warga yang marah karena antrean lama?",
+        "back": "Mendengarkan keluhannya dengan tenang dan empatik, meminta maaf atas ketidaknyamanan, lalu menjelaskan solusi atau progres antrean."
+      },
+      {
+        "id": "fc-tkp01-3",
+        "front": "Mengapa opsi 'menyarankan pemohon datang lagi besok' tanpa upaya bantu sering bernilai rendah?",
+        "back": "Karena tidak mencerminkan sifat solutif dan empatik terhadap kesulitan masyarakat."
+      },
+      {
+        "id": "fc-tkp01-4",
+        "front": "Apa yang harus didahulukan jika teman dekat meminta didahulukan di loket pelayanan?",
+        "back": "Menolak secara halus dan tetap melayaninya sesuai urutan antrean demi keadilan publik."
+      },
+      {
+        "id": "fc-tkp01-gd1",
+        "front": "Sebutkan 8 prinsip pelayanan publik menurut UU No. 25 Tahun 2009!",
+        "back": "Kepastian hukum, keterbukaan, partisipatif, akuntabilitas, kepentingan umum, profesionalisme, kesamaan hak, dan keseimbangan hak-kewajiban."
+      },
+      {
+        "id": "fc-tkp01-gd2",
+        "front": "Mengapa penting memperhatikan peran jabatan pada soal TKP Pelayanan Publik?",
+        "back": "Karena skor 5 selalu sesuai tugas dan wewenang (misal resepsionis menerima & mengarahkan ke divisi teknis, bukan mengambil alih wewenang divisi lain)."
+      }
     ],
     "miniDrills": [
       {
@@ -64,7 +121,13 @@
           "E": "Meminta petugas lain yang lebih junior untuk mengurusinya karena Anda sedang sibuk"
         },
         "answer": "B",
-        "scores": { "A": 2, "B": 5, "C": 3, "D": 1, "E": 4 },
+        "scores": {
+          "A": 2,
+          "B": 5,
+          "C": 3,
+          "D": 1,
+          "E": 4
+        },
         "explanation": "Opsi B (skor 5) paling solutif, empatik kepada kelompok rentan, dan tetap memenuhi kelengkapan dokumen sesuai SOP. E (4) masih membantu lewat rekan, C (3) kurang empatik, A (2) kaku, D (1) melanggar SOP."
       },
       {
@@ -79,7 +142,13 @@
           "E": "Mengarahkannya ke meja rekan yang terlihat sudah selesai makan"
         },
         "answer": "A",
-        "scores": { "A": 5, "B": 3, "C": 2, "D": 1, "E": 4 },
+        "scores": {
+          "A": 5,
+          "B": 3,
+          "C": 2,
+          "D": 1,
+          "E": 4
+        },
         "explanation": "Jam layanan belum berakhir; melayani dengan tulus hingga tuntas (A) meraih skor 5."
       },
       {
@@ -94,8 +163,26 @@
           "E": "Memintanya menulis keluhan di kotak saran tanpa menjelaskan situasi"
         },
         "answer": "C",
-        "scores": { "A": 2, "B": 1, "C": 5, "D": 3, "E": 4 },
+        "scores": {
+          "A": 2,
+          "B": 1,
+          "C": 5,
+          "D": 3,
+          "E": 4
+        },
         "explanation": "Opsi C menunjukkan empati, komunikasi transparan, dan penyediaan alternatif solusi untuk menenangkan pemohon."
+      }
+    ],
+    "driveSources": [
+      {
+        "filename": "TKP Pelayanan Publik.pdf",
+        "driveUrl": "https://drive.google.com/file/d/1u2gp7KvXl5nMyQtderZqeOEJoGCcnlJN/view",
+        "folderLabel": "TKP - Materi"
+      },
+      {
+        "filename": "BONGKAR SEMUA SOAL TKP.pdf",
+        "driveUrl": "https://drive.google.com/file/d/16CnnhvuVSYocXp4J1ZBJ5zrdPQyaSV53/view",
+        "folderLabel": "TKP - Materi"
       }
     ]
   },
@@ -119,6 +206,12 @@
           "title": "Sikap Terhadap Rekan yang Kesulitan",
           "text": "Jika pekerjaan Anda sudah selesai dan rekan tim kewalahan mengejar tenggat bersama, menawarkan bantuan secara sukarela tanpa merasa dirugikan adalah ciri skor 5."
         }
+      },
+      {
+        "heading": "3 Prinsip Dasar Jejaring Kerja / Kemitraan (Materi Drive)",
+        "body": [
+          "Membangun kemitraan strategis antarunit atau antarinstansi bertumpu pada tiga pilar: (1) Kesamaan Visi-Misi sebagai perekat tujuan bersama, (2) Kepercayaan (Trust) yang dibangun lewat komunikasi jujur dan itikad baik, serta (3) Saling Menguntungkan di mana tiap pihak memberi kontribusi sesuai perannya."
+        ]
       }
     ],
     "keyTakeaways": [
@@ -130,10 +223,31 @@
       "Mengambil alih seluruh tugas rekan secara sepihak tanpa koordinasi bisa menggeser nilai ke 4 dibanding memberdayakan kolaborasi bersama."
     ],
     "flashcards": [
-      { "id": "fc-tkp02-1", "front": "Apa inti dari aspek Jejaring Kerja?", "back": "Kemampuan membangun hubungan, berkolaborasi lintas pihak, dan berbagi informasi untuk mencapai tujuan organisasi." },
-      { "id": "fc-tkp02-2", "front": "Bagaimana sikap skor 5 saat dua anggota tim berselisih paham soal metode kerja?", "back": "Memfasilitasi diskusi terbuka untuk menilai kelebihan masing-masing metode dan menyepakati solusi terbaik bagi tim." },
-      { "id": "fc-tkp02-3", "front": "Mengapa menyembunyikan trik kerja efisien dari rekan satu divisi bernilai rendah?", "back": "Karena bertentangan dengan semangat berbagi pengetahuan dan penguatan kinerja kolektif." },
-      { "id": "fc-tkp02-4", "front": "Apa langkah pertama saat ditugaskan dalam proyek lintas kementerian yang baru?", "back": "Memetakan peran, membuka komunikasi awal dengan perwakilan tiap unit, dan menyepakati alur koordinasi." }
+      {
+        "id": "fc-tkp02-1",
+        "front": "Apa inti dari aspek Jejaring Kerja?",
+        "back": "Kemampuan membangun hubungan, berkolaborasi lintas pihak, dan berbagi informasi untuk mencapai tujuan organisasi."
+      },
+      {
+        "id": "fc-tkp02-2",
+        "front": "Bagaimana sikap skor 5 saat dua anggota tim berselisih paham soal metode kerja?",
+        "back": "Memfasilitasi diskusi terbuka untuk menilai kelebihan masing-masing metode dan menyepakati solusi terbaik bagi tim."
+      },
+      {
+        "id": "fc-tkp02-3",
+        "front": "Mengapa menyembunyikan trik kerja efisien dari rekan satu divisi bernilai rendah?",
+        "back": "Karena bertentangan dengan semangat berbagi pengetahuan dan penguatan kinerja kolektif."
+      },
+      {
+        "id": "fc-tkp02-4",
+        "front": "Apa langkah pertama saat ditugaskan dalam proyek lintas kementerian yang baru?",
+        "back": "Memetakan peran, membuka komunikasi awal dengan perwakilan tiap unit, dan menyepakati alur koordinasi."
+      },
+      {
+        "id": "fc-tkp02-gd1",
+        "front": "Sebutkan 3 prinsip utama membangun kemitraan/jejaring kerja!",
+        "back": "Kesamaan visi-misi, kepercayaan (trust), dan asas saling menguntungkan."
+      }
     ],
     "miniDrills": [
       {
@@ -148,7 +262,13 @@
           "E": "Menyarankan mereka mencari pelatihan sendiri di internet"
         },
         "answer": "B",
-        "scores": { "A": 1, "B": 5, "C": 3, "D": 4, "E": 2 },
+        "scores": {
+          "A": 1,
+          "B": 5,
+          "C": 3,
+          "D": 4,
+          "E": 2
+        },
         "explanation": "Berbagi ilmu secara proaktif lintas unit untuk meningkatkan kinerja bersama merupakan puncak skor 5 Jejaring Kerja."
       },
       {
@@ -163,7 +283,13 @@
           "E": "Membuat dua versi laporan berbeda tanpa berdiskusi"
         },
         "answer": "B",
-        "scores": { "A": 1, "B": 5, "C": 3, "D": 2, "E": 4 },
+        "scores": {
+          "A": 1,
+          "B": 5,
+          "C": 3,
+          "D": 2,
+          "E": 4
+        },
         "explanation": "Koordinasi langsung yang konstruktif menyelesaikan hambatan lintas divisi tanpa memperkeruh suasana."
       },
       {
@@ -178,8 +304,21 @@
           "E": "Mengambil seluruh datanya dan mengerjakannya sendiri tanpa mengajarinya"
         },
         "answer": "B",
-        "scores": { "A": 2, "B": 5, "C": 1, "D": 3, "E": 4 },
+        "scores": {
+          "A": 2,
+          "B": 5,
+          "C": 1,
+          "D": 3,
+          "E": 4
+        },
         "explanation": "Membantu sekaligus membimbing rekan baru mencerminkan kolaborasi tim yang sehat dan berkelanjutan (skor 5)."
+      }
+    ],
+    "driveSources": [
+      {
+        "filename": "TKP Jejaring Kerja.pdf",
+        "driveUrl": "https://drive.google.com/file/d/1mfEE6eiASv9x6wrw0dgL5NXJ7q_Bimsm/view",
+        "folderLabel": "TKP - Materi"
       }
     ]
   },
@@ -202,6 +341,32 @@
           "title": "Batas Kepatuhan Adat",
           "text": "Jika tradisi lokal bertentangan dengan hukum atau etika ASN (misal praktik suap berkedok 'uang terima kasih adat'), tetap hormati warganya namun tolak praktiknya dengan penjelasan santun."
         }
+      },
+      {
+        "heading": "3 Proses Perubahan Sosial Budaya (Materi Drive)",
+        "body": [
+          "Dalam memahami dinamika masyarakat majemuk, materi TKP Sosial Budaya membedakan tiga proses perubahan budaya:"
+        ],
+        "table": {
+          "headers": [
+            "Proses Budaya",
+            "Pengertian Kunci"
+          ],
+          "rows": [
+            [
+              "Difusi",
+              "Penyebaran unsur kebudayaan dari satu orang/masyarakat ke orang/masyarakat lain."
+            ],
+            [
+              "Akulturasi",
+              "Penerimaan unsur budaya baru dari luar secara lambat tanpa menghilangkan kepribadian budaya sendiri."
+            ],
+            [
+              "Asimilasi",
+              "Percampuran budaya luar dan budaya lokal menjadi unsur kebudayaan baru yang berbeda."
+            ]
+          ]
+        }
       }
     ],
     "keyTakeaways": [
@@ -213,10 +378,36 @@
       "Mengucilkan diri hanya bergaul dengan rekan sesuku di perantauan menurunkan skor sosial budaya."
     ],
     "flashcards": [
-      { "id": "fc-tkp03-1", "front": "Apa peran ASN dalam konteks sosial budaya?", "back": "Sebagai perekat dan pemersatu bangsa yang mampu beradaptasi dan melayani secara inklusif di masyarakat majemuk." },
-      { "id": "fc-tkp03-2", "front": "Bagaimana sikap skor 5 ketika ditempatkan di daerah dengan bahasa dan adat yang belum Anda kenal?", "back": "Proaktif mempelajari bahasa serta tata krama setempat dan berinteraksi hangat dengan warga." },
-      { "id": "fc-tkp03-3", "front": "Bagaimana menyikapi program pemerintah yang ditolak warga karena kekhawatiran melanggar adat?", "back": "Berdialog dengan tokoh adat secara santun untuk menjelaskan manfaat program dan mencari penyesuaian teknis yang menghormati budaya lokal." },
-      { "id": "fc-tkp03-4", "front": "Apa sikap tepat saat rekan berbeda agama merayakan hari besarnya?", "back": "Menghormati, mengucapkan selamat secara tulus sesuai batas keyakinan, dan menjaga suasana kerja kondusif." }
+      {
+        "id": "fc-tkp03-1",
+        "front": "Apa peran ASN dalam konteks sosial budaya?",
+        "back": "Sebagai perekat dan pemersatu bangsa yang mampu beradaptasi dan melayani secara inklusif di masyarakat majemuk."
+      },
+      {
+        "id": "fc-tkp03-2",
+        "front": "Bagaimana sikap skor 5 ketika ditempatkan di daerah dengan bahasa dan adat yang belum Anda kenal?",
+        "back": "Proaktif mempelajari bahasa serta tata krama setempat dan berinteraksi hangat dengan warga."
+      },
+      {
+        "id": "fc-tkp03-3",
+        "front": "Bagaimana menyikapi program pemerintah yang ditolak warga karena kekhawatiran melanggar adat?",
+        "back": "Berdialog dengan tokoh adat secara santun untuk menjelaskan manfaat program dan mencari penyesuaian teknis yang menghormati budaya lokal."
+      },
+      {
+        "id": "fc-tkp03-4",
+        "front": "Apa sikap tepat saat rekan berbeda agama merayakan hari besarnya?",
+        "back": "Menghormati, mengucapkan selamat secara tulus sesuai batas keyakinan, dan menjaga suasana kerja kondusif."
+      },
+      {
+        "id": "fc-tkp03-gd1",
+        "front": "Apa perbedaan Akulturasi dan Asimilasi?",
+        "back": "Akulturasi menerima unsur budaya luar tanpa menghilangkan ciri budaya asli; Asimilasi meleburkan keduanya menjadi budaya baru yang berbeda."
+      },
+      {
+        "id": "fc-tkp03-gd2",
+        "front": "Apa yang dimaksud dengan Difusi budaya?",
+        "back": "Proses penyebaran unsur-unsur kebudayaan dari individu/masyarakat satu ke individu/masyarakat lainnya."
+      }
     ],
     "miniDrills": [
       {
@@ -231,7 +422,13 @@
           "E": "Menjalankan program secara diam-diam tanpa sosialisasi"
         },
         "answer": "B",
-        "scores": { "A": 2, "B": 5, "C": 1, "D": 4, "E": 3 },
+        "scores": {
+          "A": 2,
+          "B": 5,
+          "C": 1,
+          "D": 4,
+          "E": 3
+        },
         "explanation": "Menghormati struktur sosial budaya setempat melalui dialog persuasif menjamin keberhasilan program dan keharmonisan sosial."
       },
       {
@@ -246,7 +443,13 @@
           "E": "Menegur pegawai pendatang agar cepat belajar bahasa daerah tersebut dalam seminggu"
         },
         "answer": "B",
-        "scores": { "A": 3, "B": 5, "C": 2, "D": 1, "E": 4 },
+        "scores": {
+          "A": 3,
+          "B": 5,
+          "C": 2,
+          "D": 1,
+          "E": 4
+        },
         "explanation": "Mengajak penggunaan bahasa persatuan saat forum bersama menjaga inklusivitas tanpa merendahkan bahasa daerah."
       },
       {
@@ -261,8 +464,21 @@
           "E": "Membicarakannya di grup warga perumahan"
         },
         "answer": "B",
-        "scores": { "A": 2, "B": 5, "C": 3, "D": 4, "E": 1 },
+        "scores": {
+          "A": 2,
+          "B": 5,
+          "C": 3,
+          "D": 4,
+          "E": 1
+        },
         "explanation": "Sikap toleran dan menjaga kerukunan bertetangga di tengah perbedaan latar belakang meraih skor 5."
+      }
+    ],
+    "driveSources": [
+      {
+        "filename": "TKP Sosial Budaya.pdf",
+        "driveUrl": "https://drive.google.com/file/d/1aU8rKI-SB2XZfXDXx7s53aJRxFAeUvVw/view",
+        "folderLabel": "TKP - Materi"
       }
     ]
   },
@@ -285,6 +501,12 @@
           "title": "Jebakan Keamanan Data",
           "text": "Hati-hati dengan opsi yang tampak 'cepat dan praktis' seperti membagikan password akun dinas kepada rekan atau mengunggah dokumen rahasia negara ke aplikasi pihak ketiga yang tidak resmi."
         }
+      },
+      {
+        "heading": "Teknologi Informasi vs Teknologi Komunikasi & Manfaatnya (Materi Drive)",
+        "body": [
+          "Teknologi Informasi mencakup proses, manipulasi, dan pengelolaan informasi; sedangkan Teknologi Komunikasi mencakup alat bantu memproses serta mentransfer data antarperangkat. Pemanfaatannya meliputi akses informasi cepat, konsultasi pakar jarak jauh, perpustakaan digital, diskusi daring, dan e-learning."
+        ]
       }
     ],
     "keyTakeaways": [
@@ -296,10 +518,26 @@
       "Menggunakan akun pribadi orang lain atau memberi password sendiri demi 'kerja cepat' melanggar keamanan TIK."
     ],
     "flashcards": [
-      { "id": "fc-tkp04-1", "front": "Apa sikap skor 5 ketika instansi meluncurkan aplikasi persuratan elektronik baru yang cukup rumit?", "back": "Mempelajari panduan secara aktif, langsung mempraktikkannya, dan membantu rekan yang masih kesulitan." },
-      { "id": "fc-tkp04-2", "front": "Mengapa membagikan kata sandi akun SPBE kepada rekan saat Anda cuti berisiko?", "back": "Melanggar prinsip keamanan informasi dan akuntabilitas digital instansi." },
-      { "id": "fc-tkp04-3", "front": "Apa tindakan tepat saat menemukan tautan mencurigakan (phishing) di email dinas?", "back": "Tidak mengklik tautan, segera menghapus/menandai, dan melaporkannya ke tim IT atau keamanan siber instansi." },
-      { "id": "fc-tkp04-4", "front": "Bagaimana sikap terhadap rekan senior yang enggan beralih dari arsip kertas ke sistem digital?", "back": "Mendampinginya dengan sabar, menunjukkan kemudahan sistem baru, dan membantu proses transisinya." }
+      {
+        "id": "fc-tkp04-1",
+        "front": "Apa sikap skor 5 ketika instansi meluncurkan aplikasi persuratan elektronik baru yang cukup rumit?",
+        "back": "Mempelajari panduan secara aktif, langsung mempraktikkannya, dan membantu rekan yang masih kesulitan."
+      },
+      {
+        "id": "fc-tkp04-2",
+        "front": "Mengapa membagikan kata sandi akun SPBE kepada rekan saat Anda cuti berisiko?",
+        "back": "Melanggar prinsip keamanan informasi dan akuntabilitas digital instansi."
+      },
+      {
+        "id": "fc-tkp04-3",
+        "front": "Apa tindakan tepat saat menemukan tautan mencurigakan (phishing) di email dinas?",
+        "back": "Tidak mengklik tautan, segera menghapus/menandai, dan melaporkannya ke tim IT atau keamanan siber instansi."
+      },
+      {
+        "id": "fc-tkp04-4",
+        "front": "Bagaimana sikap terhadap rekan senior yang enggan beralih dari arsip kertas ke sistem digital?",
+        "back": "Mendampinginya dengan sabar, menunjukkan kemudahan sistem baru, dan membantu proses transisinya."
+      }
     ],
     "miniDrills": [
       {
@@ -314,7 +552,13 @@
           "E": "Mengkritik kebijakan pimpinan karena dianggap terburu-buru"
         },
         "answer": "B",
-        "scores": { "A": 2, "B": 5, "C": 4, "D": 3, "E": 1 },
+        "scores": {
+          "A": 2,
+          "B": 5,
+          "C": 4,
+          "D": 3,
+          "E": 1
+        },
         "explanation": "Opsi B menggabungkan kemandirian belajar teknologi baru sekaligus inisiatif kolaboratif membantu rekan."
       },
       {
@@ -329,7 +573,13 @@
           "E": "Menyuruhnya memalsukan tanda tangan basah saja"
         },
         "answer": "B",
-        "scores": { "A": 2, "B": 5, "C": 3, "D": 4, "E": 1 },
+        "scores": {
+          "A": 2,
+          "B": 5,
+          "C": 3,
+          "D": 4,
+          "E": 1
+        },
         "explanation": "Menjaga kerahasiaan kredensial akun sekaligus memberi solusi prosedur resmi (pelimpahan wewenang) meraih skor 5."
       },
       {
@@ -344,8 +594,21 @@
           "E": "Mengisi dengan data palsu untuk menjebak pengirim"
         },
         "answer": "C",
-        "scores": { "A": 1, "B": 4, "C": 5, "D": 2, "E": 3 },
+        "scores": {
+          "A": 1,
+          "B": 4,
+          "C": 5,
+          "D": 2,
+          "E": 3
+        },
         "explanation": "Verifikasi lewat kanal resmi dan pelaporan ke tim keamanan informasi melindungi seluruh sistem instansi."
+      }
+    ],
+    "driveSources": [
+      {
+        "filename": "TKP TIK.pdf",
+        "driveUrl": "https://drive.google.com/file/d/1QxElLgYNNwZkNIi3rGxk30y-B14xP6Uj/view",
+        "folderLabel": "TKP - Materi"
       }
     ]
   },
@@ -369,6 +632,13 @@
           "title": "Menghadapi Dua Tugas Mendesak Sekaligus",
           "text": "Jangan panik atau menolak. Buat skala prioritas berdasarkan urgensi dan dampak, komunikasikan estimasi waktu secara transparan kepada atasan, dan tuntaskan satu per satu."
         }
+      },
+      {
+        "heading": "3 Ciri Profesionalisme & Trik Modifikasi Bertahap (Materi Drive)",
+        "body": [
+          "Jiwa profesionalisme ditandai oleh: (1) keinginan menampilkan perilaku mendekati standar ideal (piawai), (2) menjaga citra dan etika profesi, dan (3) kemauan terus mengembangkan pengetahuan serta keterampilan.",
+          "Trik dari materi Drive: saat solusi yang sudah Anda jalankan di tengah proyek terasa sedikit kurang optimal, langkah pertama skor 5 adalah melakukan modifikasi/penyempurnaan kecil terlebih dahulu sebelum merombak seluruh sistem atau melimpahkan tugas ke orang lain."
+        ]
       }
     ],
     "keyTakeaways": [
@@ -380,10 +650,31 @@
       "Mengiyakan semua tugas tanpa mengatur prioritas hingga hasilnya berantakan lebih rendah nilainya daripada berkoordinasi mengatur tenggat secara realistis."
     ],
     "flashcards": [
-      { "id": "fc-tkp05-1", "front": "Bagaimana sikap profesional saat menyadari Anda salah input data laporan yang sudah dikirim ke atasan?", "back": "Segera mengakui kekeliruan secara jujur kepada atasan, mengirimkan revisi data yang benar, dan memperketat ketelitian." },
-      { "id": "fc-tkp05-2", "front": "Apa langkah profesional jika tugas dinas mendesak berbenturan dengan acara keluarga non-darurat?", "back": "Menyelesaikan tugas dinas terlebih dahulu sesuai tanggung jawab jabatan dan memberi penjelasan baik kepada keluarga." },
-      { "id": "fc-tkp05-3", "front": "Bagaimana menghadapi permintaan atasan yang jelas bertentangan dengan peraturan perundang-undangan?", "back": "Menyampaikan risiko hukum dan aturan yang berlaku secara santun serta menawarkan alternatif solusi yang sah." },
-      { "id": "fc-tkp05-4", "front": "Mengapa ASN wajib menjaga netralitas politik?", "back": "Agar pelayanan publik dan pengambilan keputusan birokrasi tetap objektif, adil, dan tidak memihak kepentingan golongan." }
+      {
+        "id": "fc-tkp05-1",
+        "front": "Bagaimana sikap profesional saat menyadari Anda salah input data laporan yang sudah dikirim ke atasan?",
+        "back": "Segera mengakui kekeliruan secara jujur kepada atasan, mengirimkan revisi data yang benar, dan memperketat ketelitian."
+      },
+      {
+        "id": "fc-tkp05-2",
+        "front": "Apa langkah profesional jika tugas dinas mendesak berbenturan dengan acara keluarga non-darurat?",
+        "back": "Menyelesaikan tugas dinas terlebih dahulu sesuai tanggung jawab jabatan dan memberi penjelasan baik kepada keluarga."
+      },
+      {
+        "id": "fc-tkp05-3",
+        "front": "Bagaimana menghadapi permintaan atasan yang jelas bertentangan dengan peraturan perundang-undangan?",
+        "back": "Menyampaikan risiko hukum dan aturan yang berlaku secara santun serta menawarkan alternatif solusi yang sah."
+      },
+      {
+        "id": "fc-tkp05-4",
+        "front": "Mengapa ASN wajib menjaga netralitas politik?",
+        "back": "Agar pelayanan publik dan pengambilan keputusan birokrasi tetap objektif, adil, dan tidak memihak kepentingan golongan."
+      },
+      {
+        "id": "fc-tkp05-gd1",
+        "front": "Jika solusi kerja Anda di tengah jalan kurang optimal sedikit, langkah mana yang bernilai paling tinggi?",
+        "back": "Melakukan modifikasi/perbaikan terukur pada solusi yang ada terlebih dahulu sebelum merombak total atau mengembalikan tugas ke atasan."
+      }
     ],
     "miniDrills": [
       {
@@ -398,7 +689,13 @@
           "E": "Mengajukan izin sakit agar terhindar dari tugas mendadak"
         },
         "answer": "B",
-        "scores": { "A": 2, "B": 5, "C": 3, "D": 4, "E": 1 },
+        "scores": {
+          "A": 2,
+          "B": 5,
+          "C": 3,
+          "D": 4,
+          "E": 1
+        },
         "explanation": "Mengutamakan amanah tugas negara yang mendesak dengan menjaga kualitas kerja merupakan skor 5 Profesionalisme."
       },
       {
@@ -413,7 +710,13 @@
           "E": "Menghapus bagian tabel yang salah agar tidak terlihat"
         },
         "answer": "B",
-        "scores": { "A": 2, "B": 5, "C": 1, "D": 3, "E": 4 },
+        "scores": {
+          "A": 2,
+          "B": 5,
+          "C": 1,
+          "D": 3,
+          "E": 4
+        },
         "explanation": "Kejujuran, akuntabilitas, dan tindakan korektif cepat adalah ciri profesionalisme tertinggi."
       },
       {
@@ -428,8 +731,26 @@
           "E": "Membiarkan berkas tersebut menumpuk di laci tanpa kepastian"
         },
         "answer": "B",
-        "scores": { "A": 1, "B": 5, "C": 2, "D": 3, "E": 4 },
+        "scores": {
+          "A": 1,
+          "B": 5,
+          "C": 2,
+          "D": 3,
+          "E": 4
+        },
         "explanation": "Berani menjaga kepatuhan aturan dengan komunikasi santun dan solusi prosedural meraih skor 5."
+      }
+    ],
+    "driveSources": [
+      {
+        "filename": "TKP Profesionalisme.pdf",
+        "driveUrl": "https://drive.google.com/file/d/1zVvLAN0XrDBTKtHmQqiRSsYv10eje9zi/view",
+        "folderLabel": "TKP - Materi"
+      },
+      {
+        "filename": "BONGKAR SEMUA SOAL TKP.pdf",
+        "driveUrl": "https://drive.google.com/file/d/16CnnhvuVSYocXp4J1ZBJ5zrdPQyaSV53/view",
+        "folderLabel": "TKP - Materi"
       }
     ]
   },
@@ -453,6 +774,13 @@
           "title": "Hindari Dua Ekstrem Jawaban",
           "text": "Ekstrem pertama: pasif/diam saja/keluar grup tanpa menegur atau melapor. Ekstrem kedua: langsung main hakim sendiri, memaki dengan kasar, atau menuduh tanpa tabayyun/cek fakta."
         }
+      },
+      {
+        "heading": "6 Ciri Radikalisme, SKB 11 K/L (12 Nov 2019) & Pelanggaran ASN (Materi Drive)",
+        "body": [
+          "Enam ciri radikalisme menurut modul Drive: penyampaian penolakan secara keras, menuntut perubahan drastik terus-menerus, keyakinan kaku sepihak, tidak segan menggunakan kekerasan, mengklaim pihak berbeda pandangan pasti salah (klaim kebenaran tunggal), serta bersikap intoleran/anti-Pancasila/anti-NKRI.",
+          "Pada 12 November 2019 terbit Surat Keputusan Bersama (SKB) Penanganan Radikalisme ASN oleh 11 Kementerian/Lembaga (termasuk KemenPANRB, BKN, Kemendagri, Kemenag, Kominfo, BIN, BNPT, BPIP, dan KASN) yang membentuk Satgas Lintas K/L untuk menerima laporan dan menindaklanjuti pelanggaran seperti ujaran kebencian terhadap Pancasila/UUD 1945/Bhinneka Tunggal Ika/NKRI di media sosial maupun lingkungan kerja."
+        ]
       }
     ],
     "keyTakeaways": [
@@ -464,10 +792,36 @@
       "Sekadar 'silent reader' atau keluar dari grup tanpa meluruskan pesan provokatif tidak pernah mendapat skor 5."
     ],
     "flashcards": [
-      { "id": "fc-tkp06-1", "front": "Apa 4 langkah berjenjang skor 5 Anti-Radikalisme?", "back": "Tolak dengan tegas, verifikasi/cek fakta, edukasi secara persuasif, dan laporkan ke pimpinan/berwenang jika membahayakan." },
-      { "id": "fc-tkp06-2", "front": "Mengapa sikap 'diam saja agar tidak cari masalah' saat melihat konten radikal di grup kantor bernilai rendah?", "back": "Karena pembiaran memberi ruang bagi penyebaran paham intoleran dan merusak keutuhan ASN." },
-      { "id": "fc-tkp06-3", "front": "Apa ciri utama sikap moderasi beragama bagi seorang ASN?", "back": "Komitmen kebangsaan, toleransi, anti-kekerasan, dan penerimaan terhadap tradisi lokal yang selaras hukum." },
-      { "id": "fc-tkp06-4", "front": "Bagaimana tindakan tepat jika tetangga mengajak mengikuti kajian tertutup yang mengharamkan hormat bendera dan menolak Pancasila?", "back": "Menolak dengan tegas, menjelaskan pentingnya konsensus kebangsaan secara santun, dan melaporkan indikasi penyebaran paham anti-Pancasila ke pihak berwenang jika berlanjut." }
+      {
+        "id": "fc-tkp06-1",
+        "front": "Apa 4 langkah berjenjang skor 5 Anti-Radikalisme?",
+        "back": "Tolak dengan tegas, verifikasi/cek fakta, edukasi secara persuasif, dan laporkan ke pimpinan/berwenang jika membahayakan."
+      },
+      {
+        "id": "fc-tkp06-2",
+        "front": "Mengapa sikap 'diam saja agar tidak cari masalah' saat melihat konten radikal di grup kantor bernilai rendah?",
+        "back": "Karena pembiaran memberi ruang bagi penyebaran paham intoleran dan merusak keutuhan ASN."
+      },
+      {
+        "id": "fc-tkp06-3",
+        "front": "Apa ciri utama sikap moderasi beragama bagi seorang ASN?",
+        "back": "Komitmen kebangsaan, toleransi, anti-kekerasan, dan penerimaan terhadap tradisi lokal yang selaras hukum."
+      },
+      {
+        "id": "fc-tkp06-4",
+        "front": "Bagaimana tindakan tepat jika tetangga mengajak mengikuti kajian tertutup yang mengharamkan hormat bendera dan menolak Pancasila?",
+        "back": "Menolak dengan tegas, menjelaskan pentingnya konsensus kebangsaan secara santun, dan melaporkan indikasi penyebaran paham anti-Pancasila ke pihak berwenang jika berlanjut."
+      },
+      {
+        "id": "fc-tkp06-gd1",
+        "front": "Kapan terbit SKB Penanganan Radikalisme ASN dan siapa yang menanganinya?",
+        "back": "Terbit 12 November 2019 oleh 11 Kementerian/Lembaga, membentuk Satgas Lintas K/L dengan tembusan ke KemenPANRB, Kemendagri, BKN, dan KASN."
+      },
+      {
+        "id": "fc-tkp06-gd2",
+        "front": "Sebutkan ciri utama pola pikir radikalisme dalam modul TKP!",
+        "back": "Klaim kebenaran tunggal, intoleran, menuntut perubahan drastik, membenarkan cara kekerasan, dan menolak Pancasila/UUD 1945/NKRI."
+      }
     ],
     "miniDrills": [
       {
@@ -482,7 +836,13 @@
           "E": "Ikut meneruskan artikel tersebut ke grup lain untuk menanyakan pendapat"
         },
         "answer": "C",
-        "scores": { "A": 3, "B": 2, "C": 5, "D": 4, "E": 1 },
+        "scores": {
+          "A": 3,
+          "B": 2,
+          "C": 5,
+          "D": 4,
+          "E": 1
+        },
         "explanation": "Opsi C meluruskan secara santun dan menempuh jalur pelaporan resmi apabila pelanggaran berlanjut, tanpa main hakim sendiri atau diam."
       },
       {
@@ -497,7 +857,13 @@
           "E": "Memblokir nomornya saja tanpa langkah pencegahan lain"
         },
         "answer": "B",
-        "scores": { "A": 1, "B": 5, "C": 3, "D": 2, "E": 4 },
+        "scores": {
+          "A": 1,
+          "B": 5,
+          "C": 3,
+          "D": 2,
+          "E": 4
+        },
         "explanation": "Ajakan kekerasan untuk mengganti ideologi negara merupakan ancaman serius; menolak tegas dan melapor ke aparat berwenang adalah skor 5."
       },
       {
@@ -512,8 +878,31 @@
           "E": "Mengunggah video pertengkaran warga ke media sosial agar viral"
         },
         "answer": "C",
-        "scores": { "A": 1, "B": 3, "C": 5, "D": 2, "E": 4 },
+        "scores": {
+          "A": 1,
+          "B": 3,
+          "C": 5,
+          "D": 2,
+          "E": 4
+        },
         "explanation": "Mengedepankan dialog persuasif berdasarkan aturan hukum dan konstitusi menjaga toleransi serta ketertiban masyarakat."
+      }
+    ],
+    "driveSources": [
+      {
+        "filename": "TKP Anti Radikalisme.pdf",
+        "driveUrl": "https://drive.google.com/file/d/182RBrHnYFpbPDvATYszZcetRJjgzgW11/view",
+        "folderLabel": "TKP - Materi"
+      },
+      {
+        "filename": "TWK RADIKALISME.pdf",
+        "driveUrl": "https://drive.google.com/file/d/1nBZFjct4M5FNLHSlwbcjUXllUuW4mQtB/view",
+        "folderLabel": "TWK - Materi"
+      },
+      {
+        "filename": "TWK SUB ANTI RADIKALISME.pdf",
+        "driveUrl": "https://drive.google.com/file/d/1D1sevrxyVIFZay9idaEHM0EzrWzML61V/view",
+        "folderLabel": "TWK - Materi"
       }
     ]
   }

@@ -191,33 +191,33 @@ function renderCheatSheet() {
       <h2 style="margin:0 0 12px;font-size:1.1rem;">Lembar Contekan Cepat (TWK &middot; TIU &middot; TKP)</h2>
       <div class="grid-3">
         <div class="surface-card-tight">
-          <strong>TWK: Pasal UUD 1945 Wajib</strong>
+          <strong>TWK: Pasal UUD &amp; 7 Bentuk Korupsi</strong>
           <ul style="margin:8px 0 0;padding-left:18px;font-size:0.85rem;color:var(--ink-secondary);">
             <li>Pasal 1(1-3): Kesatuan Republik, Kedaulatan Rakyat, Negara Hukum</li>
-            <li>Pasal 7: Presiden 5 tahun, maks. pilih lagi 1x</li>
-            <li>Pasal 27(3): Bela Negara; Pasal 30: Sishankamrata</li>
-            <li>Pasal 28A-J: HAM; Pasal 31(4): Pendidikan min. 20%</li>
-            <li>Pasal 35, 36, 36A, 36B: Bendera, Bahasa, Garuda, Lagu</li>
+            <li>Pasal 6A &amp; 7A-7C: Pilpres &gt;50%+20% prov; Pemakzulan MK 90h &rarr; MPR 30h</li>
+            <li>Pasal 8(3): Triumvirat Menlu-Mendagri-Menhan</li>
+            <li>Pasal 27(3): Bela Negara; Pasal 30: Sishankamrata; 31(4): Pend. 20%</li>
+            <li>7 Korupsi: Rugi Negara, Suap, Gelap, Peras, Curang, Konflik, Gratifikasi</li>
           </ul>
         </div>
         <div class="surface-card-tight">
-          <strong>TIU: Rumus Cepat Inti</strong>
+          <strong>TIU: Rumus Serba Cepat (Drive)</strong>
           <ul style="margin:8px 0 0;padding-left:18px;font-size:0.85rem;color:var(--ink-secondary);">
-            <li>Kontraposisi: P &rarr; Q &equiv; ~Q &rarr; ~P</li>
-            <li>Selisih Kuadrat: a&sup2; - b&sup2; = (a+b)(a-b)</li>
+            <li>Akar Berulang (&times;): &radic;(a&radic;(a...)) = a; (+/-): faktor selisih 1</li>
+            <li>Metode Silang Rata-Rata: nA : nB = |xB - xGab| : |xGab - xA|</li>
+            <li>Kontraposisi: P &rarr; Q &equiv; ~Q &rarr; ~P; Selisih Kuadrat: (a+b)(a-b)</li>
             <li>Proyek Terhenti: (Sisa Awal / Sisa Baru) &times; Pekerja Awal</li>
-            <li>Berpapasan: Jarak / (K1 + K2); Menyusul: Selisih Jarak / (K2 - K1)</li>
             <li>Jangkar Deret Huruf: E=5, J=10, O=15, T=20, Y=25</li>
           </ul>
         </div>
         <div class="surface-card-tight">
-          <strong>TKP: Kata Kunci Skor 5</strong>
+          <strong>TKP: UU 25/2009 &amp; SKB Anti-Radikal</strong>
           <ul style="margin:8px 0 0;padding-left:18px;font-size:0.85rem;color:var(--ink-secondary);">
-            <li>Pelayanan Publik: Ramah, solutif tuntas, prioritas rentan, taat SOP</li>
-            <li>Jejaring Kerja: Kolaborasi lintas unit, berbagi ilmu, dialog konflik</li>
-            <li>Sosial Budaya: Hormat adat lokal, tokoh adat, perekat bangsa</li>
-            <li>TIK: Cepat belajar sistem, jaga kredensial, bantu rekan</li>
-            <li>Anti-Radikalisme: Tolak &rarr; Cek Fakta &rarr; Edukasi &rarr; Lapor</li>
+            <li>Pelayanan Publik: 8 Prinsip UU 25/2009 &amp; batas wewenang jabatan</li>
+            <li>Jejaring Kerja: Visi-Misi sama, Trust, Saling Menguntungkan</li>
+            <li>Sosial Budaya: Difusi, Akulturasi (tetap khas), Asimilasi (lebur baru)</li>
+            <li>Profesionalisme: Modifikasi kecil dulu sebelum rombak total</li>
+            <li>Anti-Radikalisme: SKB 11 K/L (12 Nov 2019), Tolak &rarr; Cek &rarr; Edukasi &rarr; Lapor</li>
           </ul>
         </div>
       </div>
@@ -235,6 +235,16 @@ function renderMateriTab(mod) {
           <div class="callout-body">${escapeHtml(mod.officialScope)}</div>
         </div>
       </div>
+      ${mod.driveSources && mod.driveSources.length > 0 ? `
+        <div class="surface-card-tight" style="margin:14px 0;background:var(--bg-muted);">
+          <div style="font-size:0.84rem;font-weight:700;color:var(--ink-secondary);margin-bottom:8px;">Sumber PDF Google Drive untuk Modul Ini:</div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            ${mod.driveSources.map((src) => `
+              <a class="btn btn-sm" href="${escapeHtml(src.driveUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(src.filename)}</a>
+            `).join('')}
+          </div>
+        </div>
+      ` : ''}
       ${mod.sections.map((sec) => `
         <h2>${escapeHtml(sec.heading)}</h2>
         ${(sec.body || []).map((p) => `<p>${escapeHtml(p)}</p>`).join('')}

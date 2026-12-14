@@ -26,14 +26,49 @@
           "Pemahaman kronologi sejarah pergerakan membantu menjawab soal hubungan sebab-akibat lahirnya kesadaran berbangsa dari perjuangan bersifat kedaerahan menuju organisasi modern yang terstruktur."
         ],
         "table": {
-          "headers": ["Peristiwa / Organisasi", "Tanggal / Tahun", "Tokoh Kunci", "Makna & Peran Sejarah"],
+          "headers": [
+            "Peristiwa / Organisasi",
+            "Tanggal / Tahun",
+            "Tokoh Kunci",
+            "Makna & Peran Sejarah"
+          ],
           "rows": [
-            ["Budi Utomo", "20 Mei 1908", "Dr. Soetomo, dr. Wahidin Sudirohusodo", "Tonggak Kebangkitan Nasional; organisasi modern pertama (fokus pendidikan & budaya)."],
-            ["Sarekat Islam (SDI -> SI)", "1911 / 1912", "H. Samanhudi, H.O.S. Tjokroaminoto", "Gerakan ekonomi pedagang pribumi yang berkembang menjadi organisasi massa politik kerakyatan."],
-            ["Indische Partij", "25 Desember 1912", "Tiga Serangkai (Douwes Dekker, Tjipto Mangoenkoesoemo, Ki Hajar Dewantara)", "Partai politik pertama yang secara terbuka menuntut kemerdekaan Hindia dari Belanda."],
-            ["Sumpah Pemuda (Kongres Pemuda II)", "28 Oktober 1928", "Sugondo Djojopoespito, Moh. Yamin, W.R. Supratman", "Ikrar satu tanah air, satu bangsa, satu bahasa; lagu Indonesia Raya pertama kali diperdengarkan."],
-            ["BPUPKI (Dokuritsu Junbi Cosakai)", "29 Mei – 17 Juli 1945", "Dr. Radjiman Wedyodiningrat, Soekarno, Moh. Yamin, Soepomo", "Sidang I merumuskan dasar negara (lahir istilah Pancasila 1 Juni 1945); Sidang II merancang UUD."],
-            ["PPKI (Dokuritsu Junbi Inkai)", "7 – 22 Agustus 1945", "Ir. Soekarno, Drs. Moh. Hatta", "Mengesahkan UUD 1945 (18 Agustus 1945), memilih Presiden & Wapres, membentuk KNIP & 8 provinsi."]
+            [
+              "Budi Utomo",
+              "20 Mei 1908",
+              "Dr. Soetomo, dr. Wahidin Sudirohusodo",
+              "Tonggak Kebangkitan Nasional; organisasi modern pertama (fokus pendidikan & budaya)."
+            ],
+            [
+              "Sarekat Islam (SDI -> SI)",
+              "1911 / 1912",
+              "H. Samanhudi, H.O.S. Tjokroaminoto",
+              "Gerakan ekonomi pedagang pribumi yang berkembang menjadi organisasi massa politik kerakyatan."
+            ],
+            [
+              "Indische Partij",
+              "25 Desember 1912",
+              "Tiga Serangkai (Douwes Dekker, Tjipto Mangoenkoesoemo, Ki Hajar Dewantara)",
+              "Partai politik pertama yang secara terbuka menuntut kemerdekaan Hindia dari Belanda."
+            ],
+            [
+              "Sumpah Pemuda (Kongres Pemuda II)",
+              "28 Oktober 1928",
+              "Sugondo Djojopoespito, Moh. Yamin, W.R. Supratman",
+              "Ikrar satu tanah air, satu bangsa, satu bahasa; lagu Indonesia Raya pertama kali diperdengarkan."
+            ],
+            [
+              "BPUPKI (Dokuritsu Junbi Cosakai)",
+              "29 Mei – 17 Juli 1945",
+              "Dr. Radjiman Wedyodiningrat, Soekarno, Moh. Yamin, Soepomo",
+              "Sidang I merumuskan dasar negara (lahir istilah Pancasila 1 Juni 1945); Sidang II merancang UUD."
+            ],
+            [
+              "PPKI (Dokuritsu Junbi Inkai)",
+              "7 – 22 Agustus 1945",
+              "Ir. Soekarno, Drs. Moh. Hatta",
+              "Mengesahkan UUD 1945 (18 Agustus 1945), memilih Presiden & Wapres, membentuk KNIP & 8 provinsi."
+            ]
           ]
         }
       },
@@ -48,6 +83,46 @@
           "title": "Jebakan FR BKN",
           "text": "Hati-hati tertukar antara sikap Nasionalisme (cinta tanah air, persatuan, produk lokal) dengan Bela Negara (kesiapan menghadapi ancaman/kerelaan berkorban untuk kedaulatan) atau Chauvinisme (menganggap bangsa sendiri paling unggul dan merendahkan bangsa lain)."
         }
+      },
+      {
+        "heading": "5 Bentuk Nasionalisme Menurut Teori Politik (Materi Drive)",
+        "body": [
+          "Berdasarkan rangkuman materi TWK di Google Drive, terdapat lima bentuk utama nasionalisme yang kerap dijadikan latar konsep soal penalaran:"
+        ],
+        "table": {
+          "headers": [
+            "Bentuk Nasionalisme",
+            "Dasar Kebenaran Politik & Tokoh",
+            "Catatan Penting"
+          ],
+          "rows": [
+            [
+              "Nasionalisme Kewarganegaraan (Sipil)",
+              "Partisipasi aktif rakyat ('kehendak rakyat' / kontrak sosial); Jean-Jacques Rousseau (Du Contrat Social).",
+              "Model yang selaras dengan negara hukum demokratis seperti Indonesia."
+            ],
+            [
+              "Nasionalisme Etnis",
+              "Budaya asal atau garis keturunan etnis (konsep Volk); Johann Gottfried von Herder.",
+              "Berisiko memicu eksklusivitas apabila tidak dibingkai persatuan sipil."
+            ],
+            [
+              "Nasionalisme Romantik (Organik)",
+              "Perwujudan tradisi/kisah romantik ras atau bangsa.",
+              "Menekankan heroisme sejarah dan simbol adat kolektif."
+            ],
+            [
+              "Nasionalisme Budaya",
+              "Budaya bersama sebagai pemersatu, melampaui warna kulit atau ras.",
+              "Menekankan akulturasi nilai budaya nasional."
+            ],
+            [
+              "Nasionalisme Kenegaraan",
+              "Gabungan nasionalisme sipil dan etnis yang menempatkan kejayaan negara di atas hak universal.",
+              "Jika ekstrem dapat mengarah ke otoritarianisme/chauvinisme."
+            ]
+          ]
+        }
       }
     ],
     "keyTakeaways": [
@@ -60,10 +135,36 @@
       "BPUPKI merancang dasar negara & UUD; PPKI yang mengesahkan UUD 1945 pada 18 Agustus 1945."
     ],
     "flashcards": [
-      { "id": "fc-twk01-1", "front": "Mengapa Indische Partij (1912) dianggap istimewa dalam sejarah pergerakan nasional?", "back": "Karena merupakan partai politik pertama di Hindia Belanda yang secara terang-terangan menuntut kemerdekaan penuh, didirikan oleh Tiga Serangkai." },
-      { "id": "fc-twk01-2", "front": "Apa perbedaan utama peran BPUPKI dan PPKI?", "back": "BPUPKI merumuskan dasar negara (Sidang I) dan rancangan UUD (Sidang II). PPKI mengesahkan UUD 1945 (18 Agustus 1945), memilih Presiden & Wapres, serta membentuk kelengkapan negara." },
-      { "id": "fc-twk01-3", "front": "Apa beda Nasionalisme dengan Chauvinisme?", "back": "Nasionalisme adalah cinta tanah air yang menghormati bangsa lain secara setara. Chauvinisme adalah pengagungan bangsa sendiri secara berlebihan sambil merendahkan bangsa lain." },
-      { "id": "fc-twk01-4", "front": "Siapa ketua Kongres Pemuda II (1928) dan pencipta lagu Indonesia Raya?", "back": "Ketua Kongres Pemuda II adalah Sugondo Djojopoespito; lagu Indonesia Raya diciptakan dan diperdengarkan oleh W.R. Supratman." }
+      {
+        "id": "fc-twk01-1",
+        "front": "Mengapa Indische Partij (1912) dianggap istimewa dalam sejarah pergerakan nasional?",
+        "back": "Karena merupakan partai politik pertama di Hindia Belanda yang secara terang-terangan menuntut kemerdekaan penuh, didirikan oleh Tiga Serangkai."
+      },
+      {
+        "id": "fc-twk01-2",
+        "front": "Apa perbedaan utama peran BPUPKI dan PPKI?",
+        "back": "BPUPKI merumuskan dasar negara (Sidang I) dan rancangan UUD (Sidang II). PPKI mengesahkan UUD 1945 (18 Agustus 1945), memilih Presiden & Wapres, serta membentuk kelengkapan negara."
+      },
+      {
+        "id": "fc-twk01-3",
+        "front": "Apa beda Nasionalisme dengan Chauvinisme?",
+        "back": "Nasionalisme adalah cinta tanah air yang menghormati bangsa lain secara setara. Chauvinisme adalah pengagungan bangsa sendiri secara berlebihan sambil merendahkan bangsa lain."
+      },
+      {
+        "id": "fc-twk01-4",
+        "front": "Siapa ketua Kongres Pemuda II (1928) dan pencipta lagu Indonesia Raya?",
+        "back": "Ketua Kongres Pemuda II adalah Sugondo Djojopoespito; lagu Indonesia Raya diciptakan dan diperdengarkan oleh W.R. Supratman."
+      },
+      {
+        "id": "fc-twk01-gd1",
+        "front": "Siapa penggagas Nasionalisme Sipil dan karya terkenalnya?",
+        "back": "Jean-Jacques Rousseau melalui karya Du Contrat Social (Kontrak Sosial) yang menekankan kehendak rakyat."
+      },
+      {
+        "id": "fc-twk01-gd2",
+        "front": "Apa beda Nasionalisme Etnis (Herder) dengan Nasionalisme Sipil?",
+        "back": "Nasionalisme Etnis bertumpu pada kesamaan asal-usul/budaya (Volk), sedangkan Nasionalisme Sipil bertumpu pada partisipasi kewarganegaraan yang setara."
+      }
     ],
     "miniDrills": [
       {
@@ -111,6 +212,23 @@
         "scores": null,
         "explanation": "Pada sidang pertama tanggal 18 Agustus 1945, PPKI mengesahkan UUD 1945 dan menetapkan Soekarno-Hatta sebagai Presiden dan Wakil Presiden RI."
       }
+    ],
+    "driveSources": [
+      {
+        "filename": "TWK Nasionalisme.pdf",
+        "driveUrl": "https://drive.google.com/file/d/1gfqMl4TnE8LHftyqYyHPbybaNJaUFpuQ/view",
+        "folderLabel": "TWK - Materi"
+      },
+      {
+        "filename": "RANGKUMAN_MATERI_TES_WAWASAN_KEBANGSAAN.pdf",
+        "driveUrl": "https://drive.google.com/file/d/1Jy5HOqaPa9eZbX1xKtpp1t00urlsxdrB/view",
+        "folderLabel": "TWK - Materi"
+      },
+      {
+        "filename": "WAWASAN_KEBANGSAAN.pdf",
+        "driveUrl": "https://drive.google.com/file/d/1svbpVsq2C8oL6Wp5-RKN17pounB9uVFs/view",
+        "folderLabel": "TWK - Materi"
+      }
     ]
   },
   {
@@ -129,11 +247,27 @@
           "KPK merumuskan 9 nilai integritas yang dikelompokkan menjadi 3 dimensi: Inti (Jujur, Disiplin, Tanggung Jawab), Sikap (Adil, Berani, Peduli), dan Etos Kerja (Kerja Keras, Mandiri, Sederhana)."
         ],
         "table": {
-          "headers": ["Dimensi", "Nilai Integritas", "Contoh Implementasi ASN"],
+          "headers": [
+            "Dimensi",
+            "Nilai Integritas",
+            "Contoh Implementasi ASN"
+          ],
           "rows": [
-            ["Nilai Inti", "Jujur, Disiplin, Tanggung Jawab", "Membuat laporan perjalanan dinas sesuai bukti riil tanpa mark-up."],
-            ["Nilai Sikap", "Adil, Berani, Peduli", "Berani menolak tekanan atasan yang menyalahi prosedur pengadaan."],
-            ["Etos Kerja", "Kerja Keras, Mandiri, Sederhana", "Menyelesaikan pekerjaan tepat waktu tanpa memamerkan gaya hidup mewah."]
+            [
+              "Nilai Inti",
+              "Jujur, Disiplin, Tanggung Jawab",
+              "Membuat laporan perjalanan dinas sesuai bukti riil tanpa mark-up."
+            ],
+            [
+              "Nilai Sikap",
+              "Adil, Berani, Peduli",
+              "Berani menolak tekanan atasan yang menyalahi prosedur pengadaan."
+            ],
+            [
+              "Etos Kerja",
+              "Kerja Keras, Mandiri, Sederhana",
+              "Menyelesaikan pekerjaan tepat waktu tanpa memamerkan gaya hidup mewah."
+            ]
           ]
         }
       },
@@ -143,11 +277,31 @@
           "Soal TWK sering menyajikan kasus pemberian hadiah kepada pegawai negeri dan meminta menentukan klasifikasi hukum atau tindakan pelaporan yang tepat sesuai UU Tipikor."
         ],
         "table": {
-          "headers": ["Jenis", "Sifat Transaksi", "Inisiatif / Syarat", "Kewajiban / Status Hukum"],
+          "headers": [
+            "Jenis",
+            "Sifat Transaksi",
+            "Inisiatif / Syarat",
+            "Kewajiban / Status Hukum"
+          ],
           "rows": [
-            ["Gratifikasi", "Pemberian dalam arti luas (uang, barang, diskon, fasilitas)", "Tanpa kesepakatan langsung, berkaitan dengan jabatan", "Wajib dilaporkan ke KPK paling lambat 30 hari kerja sejak diterima agar tidak dianggap suap."],
-            ["Suap", "Pemberian dengan kesepakatan transaksional", "Ada niat memengaruhi keputusan/tindakan pejabat", "Pidana bagi pemberi dan penerima sejak terjadi kesepakatan."],
-            ["Pemerasan", "Permintaan paksa oleh pejabat kepada pihak lain", "Inisiatif datang dari pejabat dengan menyalahgunakan kekuasaan", "Pidana bagi pejabat yang memaksa."]
+            [
+              "Gratifikasi",
+              "Pemberian dalam arti luas (uang, barang, diskon, fasilitas)",
+              "Tanpa kesepakatan langsung, berkaitan dengan jabatan",
+              "Wajib dilaporkan ke KPK paling lambat 30 hari kerja sejak diterima agar tidak dianggap suap."
+            ],
+            [
+              "Suap",
+              "Pemberian dengan kesepakatan transaksional",
+              "Ada niat memengaruhi keputusan/tindakan pejabat",
+              "Pidana bagi pemberi dan penerima sejak terjadi kesepakatan."
+            ],
+            [
+              "Pemerasan",
+              "Permintaan paksa oleh pejabat kepada pihak lain",
+              "Inisiatif datang dari pejabat dengan menyalahgunakan kekuasaan",
+              "Pidana bagi pejabat yang memaksa."
+            ]
           ]
         },
         "callout": {
@@ -162,6 +316,18 @@
           "Dalam situasi HOTS, soal dapat menempatkan Anda sebagai bawahan yang diminta memanipulasi data, atau panitia seleksi yang dihubungi kerabat dekat.",
           "Prinsip utamanya: tolak dengan santun namun tegas, jaga kerahasiaan jabatan, hindari konflik kepentingan (conflict of interest) dengan mengundurkan diri dari proses penilaian jika terkait keluarga, dan gunakan mekanisme pelaporan internal (whistleblowing system) bila terjadi pelanggaran berat."
         ]
+      },
+      {
+        "heading": "Fungsi, 5 Manfaat Integritas & 7 Bentuk Korupsi (UU No. 20/2001 jo. UU 31/1999)",
+        "body": [
+          "Materi TWK Integritas membagi fungsi integritas menjadi dua: Cognitive Functions (kecerdasan moral dan self-insight/refleksi diri) dan Affective Functions (hati nurani/conscience dan self-regard). Integritas juga memberi 5 manfaat: Fisik (siap bekerja), Intelektual (optimalkan nalar), Emosional (empati & solidaritas), Spiritual (kebijaksanaan), dan Sosial (kekompakan).",
+          "UU Tipikor mengelompokkan 7 bentuk tindak pidana korupsi yang wajib dikenali ASN: (1) Kerugian keuangan negara, (2) Suap-menyuap, (3) Penggelapan dalam jabatan, (4) Pemerasan, (5) Perbuatan curang, (6) Benturan kepentingan dalam pengadaan, dan (7) Gratifikasi."
+        ],
+        "callout": {
+          "type": "law",
+          "title": "Strategi Preventif Pemberantasan Korupsi",
+          "text": "Selain penindakan represif, upaya preventif dilakukan dengan memperbaiki sistem pelayanan publik, transparansi pengadaan (e-procurement), serta pelaporan LHKPN dan gratifikasi."
+        }
       }
     ],
     "keyTakeaways": [
@@ -174,10 +340,36 @@
       "Membuka rahasia rapat kepada kerabat meski tidak menerima uang tetap merupakan pelanggaran integritas dan kode etik ASN."
     ],
     "flashcards": [
-      { "id": "fc-twk02-1", "front": "Sebutkan 9 nilai integritas versi KPK!", "back": "Jujur, Peduli, Mandiri, Disiplin, Tanggung Jawab, Kerja Keras, Sederhana, Berani, Adil (JuPeMa DiTaKe SeBeA)." },
-      { "id": "fc-twk02-2", "front": "Berapa hari kerja batas waktu pelaporan gratifikasi ke KPK?", "back": "Paling lambat 30 hari kerja sejak tanggal gratifikasi diterima (Pasal 12C UU 20/2001)." },
-      { "id": "fc-twk02-3", "front": "Apa perbedaan mendasar suap dan pemerasan?", "back": "Suap bersifat transaksional atas kesepakatan kedua pihak; pemerasan terjadi karena paksaan sepihak dari pejabat yang menyalahgunakan wewenang." },
-      { "id": "fc-twk02-4", "front": "Apa tindakan berintegritas jika adik kandung mendaftar pada seleksi yang Anda panitiai?", "back": "Melaporkan adanya konflik kepentingan kepada pimpinan dan mengundurkan diri dari tim penilai/panitia untuk menjaga objektivitas." }
+      {
+        "id": "fc-twk02-1",
+        "front": "Sebutkan 9 nilai integritas versi KPK!",
+        "back": "Jujur, Peduli, Mandiri, Disiplin, Tanggung Jawab, Kerja Keras, Sederhana, Berani, Adil (JuPeMa DiTaKe SeBeA)."
+      },
+      {
+        "id": "fc-twk02-2",
+        "front": "Berapa hari kerja batas waktu pelaporan gratifikasi ke KPK?",
+        "back": "Paling lambat 30 hari kerja sejak tanggal gratifikasi diterima (Pasal 12C UU 20/2001)."
+      },
+      {
+        "id": "fc-twk02-3",
+        "front": "Apa perbedaan mendasar suap dan pemerasan?",
+        "back": "Suap bersifat transaksional atas kesepakatan kedua pihak; pemerasan terjadi karena paksaan sepihak dari pejabat yang menyalahgunakan wewenang."
+      },
+      {
+        "id": "fc-twk02-4",
+        "front": "Apa tindakan berintegritas jika adik kandung mendaftar pada seleksi yang Anda panitiai?",
+        "back": "Melaporkan adanya konflik kepentingan kepada pimpinan dan mengundurkan diri dari tim penilai/panitia untuk menjaga objektivitas."
+      },
+      {
+        "id": "fc-twk02-gd1",
+        "front": "Sebutkan 7 bentuk korupsi menurut UU Tipikor!",
+        "back": "Kerugian keuangan negara, suap-menyuap, penggelapan dalam jabatan, pemerasan, perbuatan curang, benturan kepentingan dalam pengadaan, dan gratifikasi."
+      },
+      {
+        "id": "fc-twk02-gd2",
+        "front": "Apa beda fungsi kognitif dan afektif integritas?",
+        "back": "Fungsi kognitif menjaga kecerdasan moral & refleksi diri; fungsi afektif memelihara hati nurani (conscience) dan kehormatan diri."
+      }
     ],
     "miniDrills": [
       {
@@ -225,6 +417,18 @@
         "scores": null,
         "explanation": "Integritas menuntut kejujuran absolut atas penggunaan uang negara tanpa kompromi meskipun dilakukan secara kolektif."
       }
+    ],
+    "driveSources": [
+      {
+        "filename": "TWK Integritas.pdf",
+        "driveUrl": "https://drive.google.com/file/d/1XvJBeeoWryAXNZweJqgxx8WxmhwoE0aE/view",
+        "folderLabel": "TWK - Materi"
+      },
+      {
+        "filename": "Materi TWK Integritas.pdf",
+        "driveUrl": "https://drive.google.com/file/d/1URJA23FfdnFrPtBaIbwxR3Gs-aMrGGzj/view",
+        "folderLabel": "TWK - Materi"
+      }
     ]
   },
   {
@@ -243,11 +447,27 @@
           "Pasal 30 Ayat (1) & (2) UUD 1945 menyatakan bahwa tiap-tiap warga negara berhak dan wajib ikut serta dalam usaha pertahanan dan keamanan negara melalui Sistem Pertahanan dan Keamanan Rakyat Semesta (Sishankamrata): TNI dan Polri sebagai kekuatan utama, serta rakyat sebagai kekuatan pendukung."
         ],
         "table": {
-          "headers": ["Komponen Pertahanan", "Unsur Utama", "Peran Konstitusional"],
+          "headers": [
+            "Komponen Pertahanan",
+            "Unsur Utama",
+            "Peran Konstitusional"
+          ],
           "rows": [
-            ["Komponen Utama", "Tentara Nasional Indonesia (TNI)", "Alat negara di bidang pertahanan yang bertugas mempertahankan keutuhan wilayah NKRI."],
-            ["Keamanan & Ketertiban", "Kepolisian Negara RI (Polri)", "Menjaga keamanan dan ketertiban masyarakat, menegakkan hukum, melindungi dan melayani."],
-            ["Komponen Cadangan & Pendukung", "Warga Negara, ASN, Sumber Daya Nasional", "Disiapkan untuk dikerahkan melalui mobilisasi dan pengabdian sesuai profesi masing-masing."]
+            [
+              "Komponen Utama",
+              "Tentara Nasional Indonesia (TNI)",
+              "Alat negara di bidang pertahanan yang bertugas mempertahankan keutuhan wilayah NKRI."
+            ],
+            [
+              "Keamanan & Ketertiban",
+              "Kepolisian Negara RI (Polri)",
+              "Menjaga keamanan dan ketertiban masyarakat, menegakkan hukum, melindungi dan melayani."
+            ],
+            [
+              "Komponen Cadangan & Pendukung",
+              "Warga Negara, ASN, Sumber Daya Nasional",
+              "Disiapkan untuk dikerahkan melalui mobilisasi dan pengabdian sesuai profesi masing-masing."
+            ]
           ]
         }
       },
@@ -268,6 +488,13 @@
           "Soal SKD modern banyak mengangkat ancaman non-militer (hibrida/asimetris): serangan siber terhadap pusat data nasional, perang proksi (proxy war), penyebaran disinformasi/hoaks yang memicu disintegrasi, narkotika, serta pencurian sumber daya alam.",
           "Menghadapi ancaman non-militer membutuhkan peran aktif kementerian/lembaga sipil sebagai unsur utama sesuai bidang masing-masing (misalnya BSSN di bidang siber, Kemenkes di bidang wabah/pandemi) dengan dukungan TNI."
         ]
+      },
+      {
+        "heading": "Fungsi, 5 Tujuan & Contoh Nyata Bela Negara Sipil (Materi Drive)",
+        "body": [
+          "Materi Bela Negara menekankan 3 fungsi (mempertahankan negara dari berbagai ancaman, menjaga keutuhan wilayah, dan kewajiban tiap warga negara) serta 5 tujuan (mempertahankan kelangsungan hidup bangsa, melestarikan budaya, menjalankan nilai Pancasila & UUD 1945, berbuat terbaik bagi bangsa, dan menjaga identitas/integritas negara).",
+          "Contoh bela negara sipil non-militer: melestarikan budaya daerah agar tidak diklaim negara lain, pelajar/ASN rajin belajar untuk menyaring disinformasi asing, taat hukum untuk menciptakan ketertiban, serta meninggalkan korupsi yang merampas hak kesejahteraan warga lain."
+        ]
       }
     ],
     "keyTakeaways": [
@@ -280,10 +507,31 @@
       "Kejahatan siber dan hoaks pemecah belah termasuk ancaman non-militer/hibrida yang mengancam kedaulatan."
     ],
     "flashcards": [
-      { "id": "fc-twk03-1", "front": "Apa isi Pasal 27 Ayat (3) UUD 1945?", "back": "Setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara." },
-      { "id": "fc-twk03-2", "front": "Apa inti dari Sishankamrata pada Pasal 30 Ayat (2) UUD 1945?", "back": "Usaha pertahanan dan keamanan negara dilaksanakan melalui sistem pertahanan dan keamanan rakyat semesta oleh TNI dan Polri sebagai kekuatan utama, dan rakyat sebagai kekuatan pendukung." },
-      { "id": "fc-twk03-3", "front": "Sebutkan 5 Nilai Dasar Bela Negara!", "back": "Cinta tanah air, sadar berbangsa dan bernegara, setia pada Pancasila sebagai ideologi negara, rela berkorban untuk bangsa dan negara, dan kemampuan awal bela negara." },
-      { "id": "fc-twk03-4", "front": "Bagaimana wujud bela negara seorang ASN di bidang teknologi informasi?", "back": "Menjaga keamanan data instansi, tidak membagikan dokumen negara di jaringan publik, dan menangkal disinformasi/hoaks digital." }
+      {
+        "id": "fc-twk03-1",
+        "front": "Apa isi Pasal 27 Ayat (3) UUD 1945?",
+        "back": "Setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara."
+      },
+      {
+        "id": "fc-twk03-2",
+        "front": "Apa inti dari Sishankamrata pada Pasal 30 Ayat (2) UUD 1945?",
+        "back": "Usaha pertahanan dan keamanan negara dilaksanakan melalui sistem pertahanan dan keamanan rakyat semesta oleh TNI dan Polri sebagai kekuatan utama, dan rakyat sebagai kekuatan pendukung."
+      },
+      {
+        "id": "fc-twk03-3",
+        "front": "Sebutkan 5 Nilai Dasar Bela Negara!",
+        "back": "Cinta tanah air, sadar berbangsa dan bernegara, setia pada Pancasila sebagai ideologi negara, rela berkorban untuk bangsa dan negara, dan kemampuan awal bela negara."
+      },
+      {
+        "id": "fc-twk03-4",
+        "front": "Bagaimana wujud bela negara seorang ASN di bidang teknologi informasi?",
+        "back": "Menjaga keamanan data instansi, tidak membagikan dokumen negara di jaringan publik, dan menangkal disinformasi/hoaks digital."
+      },
+      {
+        "id": "fc-twk03-gd1",
+        "front": "Mengapa meninggalkan korupsi termasuk wujud Bela Negara?",
+        "back": "Karena korupsi merampas hak warga negara atas kesejahteraan dan melemahkan ketahanan ekonomi serta integritas bangsa."
+      }
     ],
     "miniDrills": [
       {
@@ -331,6 +579,28 @@
         "scores": null,
         "explanation": "Kesediaan mengorbankan kenyamanan pribadi demi keselamatan masyarakat luas sesuai profesi merupakan wujud nyata nilai rela berkorban dalam bela negara."
       }
+    ],
+    "driveSources": [
+      {
+        "filename": "TWK Bela Negara.pdf",
+        "driveUrl": "https://drive.google.com/file/d/1Hv6krG-zUvoR9snvoDsLRSQTgzyJt1qg/view",
+        "folderLabel": "TWK - Materi"
+      },
+      {
+        "filename": "BELA NEGARA 2.pdf",
+        "driveUrl": "https://drive.google.com/file/d/1CkgIHvoKuHkTMqxJZzqy00rq7OGCFlWc/view",
+        "folderLabel": "TWK - Materi"
+      },
+      {
+        "filename": "MODUL BELA NEGARA.pdf",
+        "driveUrl": "https://drive.google.com/file/d/10Lff92vPshrHC8HTkArbrsF0PCP5KVQt/view",
+        "folderLabel": "TWK - Materi"
+      },
+      {
+        "filename": "TWK SUB BELA NEGARA.pdf",
+        "driveUrl": "https://drive.google.com/file/d/1knlsRMbZTeFFzJRdfyvGTbAquWpxFGyz/view",
+        "folderLabel": "TWK - Materi"
+      }
     ]
   },
   {
@@ -348,13 +618,37 @@
           "Soal TWK Pancasila menuntut Anda membedakan nuansa tipis antara Sila 2 (kemanusiaan/HAM/empati sesama manusia) dan Sila 5 (keadilan sosial/keseimbangan hak-kewajiban/tidak boros/menghargai karya), serta antara Sila 3 (persatuan bangsa/cinta tanah air) dan Sila 4 (musyawarah/demokrasi/tidak memaksakan kehendak)."
         ],
         "table": {
-          "headers": ["Sila Pancasila", "Kata Kunci Inti", "Contoh Studi Kasus ASN"],
+          "headers": [
+            "Sila Pancasila",
+            "Kata Kunci Inti",
+            "Contoh Studi Kasus ASN"
+          ],
           "rows": [
-            ["Sila 1: Ketuhanan Yang Maha Esa", "Toleransi agama, kebebasan beribadah, tidak memaksakan keyakinan", "Menjamin ruang ibadah bagi seluruh pemeluk agama di kantor pelayanan publik."],
-            ["Sila 2: Kemanusiaan yang Adil dan Beradab", "Persamaan derajat, HAM, empati, membela kebenaran tanpa diskriminasi", "Melayani warga penyandang disabilitas atau kurang mampu dengan hormat dan setara."],
-            ["Sila 3: Persatuan Indonesia", "Cinta tanah air, rela berkorban, kepentingan bangsa di atas golongan", "Mengutamakan keutuhan tim nasional dan produk dalam negeri di tengah perbedaan suku."],
-            ["Sila 4: Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan...", "Musyawarah mufakat, menghargai pendapat, melaksanakan keputusan bersama", "Menerima dan menjalankan keputusan rapat tim secara ikhlas meski usulan pribadi kalah suara."],
-            ["Sila 5: Keadilan Sosial bagi Seluruh Rakyat Indonesia", "Keseimbangan hak & kewajiban, adil, bekerja keras, hemat, menghargai karya", "Tidak menggunakan fasilitas dinas untuk kepentingan pribadi dan membagi beban kerja secara proporsional."]
+            [
+              "Sila 1: Ketuhanan Yang Maha Esa",
+              "Toleransi agama, kebebasan beribadah, tidak memaksakan keyakinan",
+              "Menjamin ruang ibadah bagi seluruh pemeluk agama di kantor pelayanan publik."
+            ],
+            [
+              "Sila 2: Kemanusiaan yang Adil dan Beradab",
+              "Persamaan derajat, HAM, empati, membela kebenaran tanpa diskriminasi",
+              "Melayani warga penyandang disabilitas atau kurang mampu dengan hormat dan setara."
+            ],
+            [
+              "Sila 3: Persatuan Indonesia",
+              "Cinta tanah air, rela berkorban, kepentingan bangsa di atas golongan",
+              "Mengutamakan keutuhan tim nasional dan produk dalam negeri di tengah perbedaan suku."
+            ],
+            [
+              "Sila 4: Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan...",
+              "Musyawarah mufakat, menghargai pendapat, melaksanakan keputusan bersama",
+              "Menerima dan menjalankan keputusan rapat tim secara ikhlas meski usulan pribadi kalah suara."
+            ],
+            [
+              "Sila 5: Keadilan Sosial bagi Seluruh Rakyat Indonesia",
+              "Keseimbangan hak & kewajiban, adil, bekerja keras, hemat, menghargai karya",
+              "Tidak menggunakan fasilitas dinas untuk kepentingan pribadi dan membagi beban kerja secara proporsional."
+            ]
           ]
         }
       },
@@ -364,17 +658,47 @@
           "UUD 1945 telah diamandemen 4 kali oleh MPR pada era reformasi: Amandemen I (1999: pembatasan kekuasaan Presiden & penguatan DPR), Amandemen II (2000: otonomi daerah, DPD, HAM Pasal 28A–28J, identitas negara), Amandemen III (2001: pemilu langsung Presiden/Wapres, MK, BPK), Amandemen IV (2002: penghapusan DPA, anggaran pendidikan min. 20%, perekonomian Pasal 33–34)."
         ],
         "table": {
-          "headers": ["Pasal UUD 1945", "Pokok Pengaturan Konstitusi"],
+          "headers": [
+            "Pasal UUD 1945",
+            "Pokok Pengaturan Konstitusi"
+          ],
           "rows": [
-            ["Pasal 1 Ayat (1), (2), (3)", "Negara Kesatuan berbentuk Republik; Kedaulatan di tangan rakyat menurut UUD; Indonesia adalah negara hukum."],
-            ["Pasal 2 & Pasal 3", "Susunan MPR (anggota DPR + DPD) serta wewenang MPR mengubah/menetapkan UUD dan melantik/memberhentikan Presiden/Wapres."],
-            ["Pasal 7", "Masa jabatan Presiden dan Wakil Presiden selama 5 tahun dan sesudahnya dapat dipilih kembali dalam jabatan yang sama hanya untuk 1 kali masa jabatan."],
-            ["Pasal 27 Ayat (1)–(3)", "(1) Kedudukan sama di hukum & pemerintahan; (2) Hak pekerjaan & penghidupan layak; (3) Hak & kewajiban bela negara."],
-            ["Pasal 28A–28J", "Jaminan Hak Asasi Manusia (hak hidup, berkeluarga, berpendapat, bebas penyiksaan, serta Pasal 28J pembatasan HAM oleh UU)."],
-            ["Pasal 29 Ayat (1)–(2)", "Negara berdasar atas Ketuhanan Yang Maha Esa dan menjamin kemerdekaan tiap penduduk memeluk agamanya masing-masing."],
-            ["Pasal 31 Ayat (4)", "Negara memprioritaskan anggaran pendidikan sekurang-kurangnya 20% dari APBN dan APBD."],
-            ["Pasal 33 & Pasal 34", "Perekonomian berasas kekeluargaan, cabang produksi penting dikuasai negara; fakir miskin dan anak terlantar dipelihara oleh negara."],
-            ["Pasal 35, 36, 36A, 36B", "Bendera Merah Putih (35), Bahasa Indonesia (36), Lambang Garuda Pancasila & semboyan Bhinneka Tunggal Ika (36A), Lagu Indonesia Raya (36B)."]
+            [
+              "Pasal 1 Ayat (1), (2), (3)",
+              "Negara Kesatuan berbentuk Republik; Kedaulatan di tangan rakyat menurut UUD; Indonesia adalah negara hukum."
+            ],
+            [
+              "Pasal 2 & Pasal 3",
+              "Susunan MPR (anggota DPR + DPD) serta wewenang MPR mengubah/menetapkan UUD dan melantik/memberhentikan Presiden/Wapres."
+            ],
+            [
+              "Pasal 7",
+              "Masa jabatan Presiden dan Wakil Presiden selama 5 tahun dan sesudahnya dapat dipilih kembali dalam jabatan yang sama hanya untuk 1 kali masa jabatan."
+            ],
+            [
+              "Pasal 27 Ayat (1)–(3)",
+              "(1) Kedudukan sama di hukum & pemerintahan; (2) Hak pekerjaan & penghidupan layak; (3) Hak & kewajiban bela negara."
+            ],
+            [
+              "Pasal 28A–28J",
+              "Jaminan Hak Asasi Manusia (hak hidup, berkeluarga, berpendapat, bebas penyiksaan, serta Pasal 28J pembatasan HAM oleh UU)."
+            ],
+            [
+              "Pasal 29 Ayat (1)–(2)",
+              "Negara berdasar atas Ketuhanan Yang Maha Esa dan menjamin kemerdekaan tiap penduduk memeluk agamanya masing-masing."
+            ],
+            [
+              "Pasal 31 Ayat (4)",
+              "Negara memprioritaskan anggaran pendidikan sekurang-kurangnya 20% dari APBN dan APBD."
+            ],
+            [
+              "Pasal 33 & Pasal 34",
+              "Perekonomian berasas kekeluargaan, cabang produksi penting dikuasai negara; fakir miskin dan anak terlantar dipelihara oleh negara."
+            ],
+            [
+              "Pasal 35, 36, 36A, 36B",
+              "Bendera Merah Putih (35), Bahasa Indonesia (36), Lambang Garuda Pancasila & semboyan Bhinneka Tunggal Ika (36A), Lagu Indonesia Raya (36B)."
+            ]
           ]
         }
       },
@@ -384,6 +708,36 @@
           "NKRI menganut prinsip desentralisasi (otonomi daerah seluas-luasnya dalam kerangka negara kesatuan), kecuali 6 urusan pemerintahan absolut yang tetap dipegang Pemerintah Pusat: Politik Luar Negeri, Pertahanan, Keamanan, Yustisi, Moneter & Fiskal Nasional, serta Agama.",
           "Bhinneka Tunggal Ika (dari Kitab Sutasoma karya Mpu Tantular) mengajarkan bahwa keberagaman suku, budaya, dan agama adalah keniscayaan yang disatukan dalam cita-cita kebangsaan yang sama."
         ]
+      },
+      {
+        "heading": "Tabel Praktis UUD 1945: Pilpres, Pemakzulan & Penggantian Presiden (Pasal 6A, 7A–7C, 8)",
+        "body": [
+          "Pilar Negara juga menuntut pemahaman philosophische grondslag (Pancasila sebagai sistem keyakinan bersama) dan alasan pendiri bangsa memilih bentuk negara kesatuan NKRI untuk mematahkan strategi pecah belah (devide et impera). Berikut ringkasan pasal-pasal krusial dari Tabel Praktis UUD 1945:"
+        ],
+        "table": {
+          "headers": [
+            "Pasal UUD 1945",
+            "Aturan Konstitusi Kunci"
+          ],
+          "rows": [
+            [
+              "Pasal 6A",
+              "Presiden/Wapres dipilih langsung 1 pasangan; menang jika >50% suara nasional dan min. 20% di lebih dari 1/2 jumlah provinsi (jika tidak, putaran ke-2)."
+            ],
+            [
+              "Pasal 7A & 7B",
+              "Pemakzulan: DPR usul ke MK (didukung min. 2/3 hadir dari min. 2/3 anggota DPR) -> MK periksa maks. 90 hari -> MPR putuskan maks. 30 hari."
+            ],
+            [
+              "Pasal 7C",
+              "Presiden tidak dapat membekukan dan/atau membubarkan Dewan Perwakilan Rakyat (DPR)."
+            ],
+            [
+              "Pasal 8 Ayat (1)–(3)",
+              "Jika Presiden mangkat/berhenti diganti Wapres; jika Wapres kosong, MPR pilih dari 2 calon usul Presiden maks. 60 hari; jika keduanya mangkat/berhenti serentak, tugas kepresidenan dilaksanakan Triumvirat (Menlu, Mendagri, Menhan) dan MPR pilih maks. 30 hari."
+            ]
+          ]
+        }
       }
     ],
     "keyTakeaways": [
@@ -396,10 +750,36 @@
       "MPR saat ini tidak lagi memiliki lembaga tertinggi negara dan tidak lagi mengangkat Presiden—Presiden dipilih langsung oleh rakyat (hasil Amandemen III)."
     ],
     "flashcards": [
-      { "id": "fc-twk04-1", "front": "Apa saja 6 urusan pemerintahan absolut Pemerintah Pusat dalam NKRI?", "back": "Politik luar negeri, pertahanan, keamanan, yustisi, moneter dan fiskal nasional, serta agama." },
-      { "id": "fc-twk04-2", "front": "Pasal berapakah yang mengatur Bendera, Bahasa, Lambang Negara, dan Lagu Kebangsaan?", "back": "Pasal 35 (Bendera Merah Putih), Pasal 36 (Bahasa Indonesia), Pasal 36A (Garuda Pancasila & Bhinneka Tunggal Ika), Pasal 36B (Indonesia Raya)." },
-      { "id": "fc-twk04-3", "front": "Pada Amandemen ke berapa Dewan Pertimbangan Agung (DPA) dihapus dan anggaran pendidikan minimal 20% ditetapkan?", "back": "Amandemen Keempat tahun 2002." },
-      { "id": "fc-twk04-4", "front": "Dari kitab dan pujangga manakah semboyan Bhinneka Tunggal Ika berasal?", "back": "Kitab Sutasoma karya Mpu Tantular pada masa Kerajaan Majapahit." }
+      {
+        "id": "fc-twk04-1",
+        "front": "Apa saja 6 urusan pemerintahan absolut Pemerintah Pusat dalam NKRI?",
+        "back": "Politik luar negeri, pertahanan, keamanan, yustisi, moneter dan fiskal nasional, serta agama."
+      },
+      {
+        "id": "fc-twk04-2",
+        "front": "Pasal berapakah yang mengatur Bendera, Bahasa, Lambang Negara, dan Lagu Kebangsaan?",
+        "back": "Pasal 35 (Bendera Merah Putih), Pasal 36 (Bahasa Indonesia), Pasal 36A (Garuda Pancasila & Bhinneka Tunggal Ika), Pasal 36B (Indonesia Raya)."
+      },
+      {
+        "id": "fc-twk04-3",
+        "front": "Pada Amandemen ke berapa Dewan Pertimbangan Agung (DPA) dihapus dan anggaran pendidikan minimal 20% ditetapkan?",
+        "back": "Amandemen Keempat tahun 2002."
+      },
+      {
+        "id": "fc-twk04-4",
+        "front": "Dari kitab dan pujangga manakah semboyan Bhinneka Tunggal Ika berasal?",
+        "back": "Kitab Sutasoma karya Mpu Tantular pada masa Kerajaan Majapahit."
+      },
+      {
+        "id": "fc-twk04-gd1",
+        "front": "Berapa batas waktu MK dan MPR memproses usulan pemakzulan Presiden (Pasal 7B)?",
+        "back": "MK wajib memeriksa dan memutus paling lama 90 hari; jika terbukti, MPR wajib bersidang memutus paling lama 30 hari."
+      },
+      {
+        "id": "fc-twk04-gd2",
+        "front": "Siapa Triumvirat pelaksana tugas kepresidenan jika Presiden & Wapres mangkat bersamaan (Pasal 8 Ayat 3)?",
+        "back": "Menteri Luar Negeri, Menteri Dalam Negeri, dan Menteri Pertahanan secara bersama-sama (hingga MPR memilih paling lambat 30 hari)."
+      }
     ],
     "miniDrills": [
       {
@@ -447,6 +827,33 @@
         "scores": null,
         "explanation": "Urusan absolut Pemerintah Pusat meliputi politik luar negeri, pertahanan, keamanan, yustisi, moneter & fiskal nasional, serta agama."
       }
+    ],
+    "driveSources": [
+      {
+        "filename": "Tabel Praktis UUD 1945.pdf",
+        "driveUrl": "https://drive.google.com/file/d/18po8tLvm8HBphsVgALVR3pfEw_wUl-qn/view",
+        "folderLabel": "TWK - Materi"
+      },
+      {
+        "filename": "TWK Pilar Kebangsaan.pdf",
+        "driveUrl": "https://drive.google.com/file/d/1nAsRp4wz5qHh1AlSAvgS0B5P5OYVKLgw/view",
+        "folderLabel": "TWK - Materi"
+      },
+      {
+        "filename": "Materi - Hafalan UUD 1945 Amandemen.pdf",
+        "driveUrl": "https://drive.google.com/file/d/1zA198Akpgau2iX8I0ou5fR__FEfzPV04/view",
+        "folderLabel": "TWK - Materi"
+      },
+      {
+        "filename": "Materi - Modul Pancasila.pdf",
+        "driveUrl": "https://drive.google.com/file/d/1ZY0z4D0oaMJ1hXX4BGuMUzSPxJxOF8TJ/view",
+        "folderLabel": "TWK - Materi"
+      },
+      {
+        "filename": "EMPAT PILAR Berbangsa dan Bernegara (TWK).pdf",
+        "driveUrl": "https://drive.google.com/file/d/1ukegSKDmfz4D0m7Shm46iD8SmWq_05Kb/view",
+        "folderLabel": "TWK - Materi"
+      }
     ]
   },
   {
@@ -464,13 +871,37 @@
           "EYD V menggantikan PUEBI sebagai pedoman resmi ejaan bahasa Indonesia. Fokus soal TWK mencakup penulisan huruf kapital, huruf miring, tanda baca, serta penulisan gabungan kata dan kata serapan baku."
         ],
         "table": {
-          "headers": ["Aspek EYD V", "Aturan Benar", "Contoh Benar vs Salah"],
+          "headers": [
+            "Aspek EYD V",
+            "Aturan Benar",
+            "Contoh Benar vs Salah"
+          ],
           "rows": [
-            ["Huruf Kapital Jabatan", "Kapital jika diikuti nama orang/instansi/tempat; nonkapital jika berdiri sendiri", "Presiden Prabowo (Benar) | Seorang presiden harus adil (Benar) | Seorang Presiden harus adil (Salah)."],
-            ["Huruf Kapital Geografi", "Kapital jika diikuti nama diri; nonkapital jika bukan nama diri", "Sungai Musi, gula jawa, jeruk bali, kacang bogor (Benar)."],
-            ["Huruf Miring", "Untuk kata/ungkapan bahasa daerah atau asing yang belum diserap baku, judul buku/media", "Rapat dilakukan secara daring atau offline (offline dicetak miring)."],
-            ["Imbuhan di- vs Kata Depan di", "di- serangkai untuk kata kerja pasif; di dipisah untuk kata tempat/arah/waktu", "ditulis, dibawa (serangkai) | di kantor, di atas, di sini (dipisah)."],
-            ["Gabungan Kata", "Dipisah jika berdiri sendiri atau hanya mendapat awalan/akhiran; serangkai jika mendapat awalan DAN akhiran sekaligus", "tanggung jawab, bertanggung jawab, pertanggungjawaban (Benar)."]
+            [
+              "Huruf Kapital Jabatan",
+              "Kapital jika diikuti nama orang/instansi/tempat; nonkapital jika berdiri sendiri",
+              "Presiden Prabowo (Benar) | Seorang presiden harus adil (Benar) | Seorang Presiden harus adil (Salah)."
+            ],
+            [
+              "Huruf Kapital Geografi",
+              "Kapital jika diikuti nama diri; nonkapital jika bukan nama diri",
+              "Sungai Musi, gula jawa, jeruk bali, kacang bogor (Benar)."
+            ],
+            [
+              "Huruf Miring",
+              "Untuk kata/ungkapan bahasa daerah atau asing yang belum diserap baku, judul buku/media",
+              "Rapat dilakukan secara daring atau offline (offline dicetak miring)."
+            ],
+            [
+              "Imbuhan di- vs Kata Depan di",
+              "di- serangkai untuk kata kerja pasif; di dipisah untuk kata tempat/arah/waktu",
+              "ditulis, dibawa (serangkai) | di kantor, di atas, di sini (dipisah)."
+            ],
+            [
+              "Gabungan Kata",
+              "Dipisah jika berdiri sendiri atau hanya mendapat awalan/akhiran; serangkai jika mendapat awalan DAN akhiran sekaligus",
+              "tanggung jawab, bertanggung jawab, pertanggungjawaban (Benar)."
+            ]
           ]
         }
       },
@@ -494,6 +925,13 @@
           "Paragraf Deduktif memiliki kalimat utama di awal paragraf; Induktif di akhir paragraf (sering ditandai konjungsi penyimpul seperti 'oleh karena itu', 'dengan demikian'); Campuran di awal dan ditegaskan kembali di akhir.",
           "Cara tercepat mencari ide pokok: baca kalimat pertama dan terakhir terlebih dahulu, lalu periksa apakah kalimat-kalimat di tengah berfungsi sebagai penjelas/contoh dari kalimat pertama atau mengerucut ke simpulan di akhir."
         ]
+      },
+      {
+        "heading": "Ringkasan Tanda Baca Krusial (Titik Dua & Tanda Hubung) — Materi Drive",
+        "body": [
+          "1) Tanda Titik Dua (:) dipakai pada akhir suatu pernyataan lengkap yang diikuti pemerian atau penjelasan (contoh: 'Peserta membawa perlengkapan berikut: KTP, kartu ujian, dan pensil.'), dan tidak dipakai jika pemerian tersebut merupakan pelengkap yang mengakhiri pernyataan langsung setelah kata kerja.",
+          "2) Tanda Hubung (-) berfungsi menyambung suku kata yang terpisah pergantian baris, menyambung unsur kata ulang, serta merangkai imbuhan dengan singkatan kapital (ber-KTP) atau kata berhuruf awal kapital (se-Indonesia)."
+        ]
       }
     ],
     "keyTakeaways": [
@@ -506,10 +944,26 @@
       "Gelar dan jabatan ditulis kapital hanya jika diikuti nama orang/instansi pengganti nama."
     ],
     "flashcards": [
-      { "id": "fc-twk05-1", "front": "Mengapa kalimat 'Bagi seluruh peserta SKD harap membawa kartu ujian' tidak efektif?", "back": "Karena kata depan 'Bagi' membuat kalimat kehilangan Subjek (tidak sepadan). Perbaikan: 'Seluruh peserta SKD harap membawa kartu ujian.'" },
-      { "id": "fc-twk05-2", "front": "Kapan gabungan kata 'tanda tangan' ditulis serangkai?", "back": "Saat mendapat awalan dan akhiran sekaligus, misalnya 'menandatangani' atau 'penandatanganan'. Jika hanya awalan/akhiran tetap dipisah ('bertanda tangan')." },
-      { "id": "fc-twk05-3", "front": "Manakah yang baku: 'resiko', 'analisa', 'praktek', 'sistem'?", "back": "Hanya 'sistem' yang baku. Bentuk baku lainnya adalah 'risiko', 'analisis', dan 'praktik'." },
-      { "id": "fc-twk05-4", "front": "Bagaimana penulisan kata geografis 'gula jawa' dan 'Sungai Kapuas' menurut EYD V?", "back": "'gula jawa' ditulis nonkapital karena bukan nama diri geografis (merujuk jenis produk); 'Sungai Kapuas' ditulis kapital karena diikuti nama diri." }
+      {
+        "id": "fc-twk05-1",
+        "front": "Mengapa kalimat 'Bagi seluruh peserta SKD harap membawa kartu ujian' tidak efektif?",
+        "back": "Karena kata depan 'Bagi' membuat kalimat kehilangan Subjek (tidak sepadan). Perbaikan: 'Seluruh peserta SKD harap membawa kartu ujian.'"
+      },
+      {
+        "id": "fc-twk05-2",
+        "front": "Kapan gabungan kata 'tanda tangan' ditulis serangkai?",
+        "back": "Saat mendapat awalan dan akhiran sekaligus, misalnya 'menandatangani' atau 'penandatanganan'. Jika hanya awalan/akhiran tetap dipisah ('bertanda tangan')."
+      },
+      {
+        "id": "fc-twk05-3",
+        "front": "Manakah yang baku: 'resiko', 'analisa', 'praktek', 'sistem'?",
+        "back": "Hanya 'sistem' yang baku. Bentuk baku lainnya adalah 'risiko', 'analisis', dan 'praktik'."
+      },
+      {
+        "id": "fc-twk05-4",
+        "front": "Bagaimana penulisan kata geografis 'gula jawa' dan 'Sungai Kapuas' menurut EYD V?",
+        "back": "'gula jawa' ditulis nonkapital karena bukan nama diri geografis (merujuk jenis produk); 'Sungai Kapuas' ditulis kapital karena diikuti nama diri."
+      }
     ],
     "miniDrills": [
       {
@@ -556,6 +1010,18 @@
         "answer": "B",
         "scores": null,
         "explanation": "Secara logika, yang dapat dipersilakan adalah orangnya ('Bapak Kepala Dinas'), bukan 'waktu dan tempat'."
+      }
+    ],
+    "driveSources": [
+      {
+        "filename": "BAHASA INDONESIA.pdf",
+        "driveUrl": "https://drive.google.com/file/d/1Ii9JaRiS5OrNxtx-EvyFj0Wy9MIEknfI/view",
+        "folderLabel": "TWK - Materi"
+      },
+      {
+        "filename": "Bahasa Indonesia(1).pdf",
+        "driveUrl": "https://drive.google.com/file/d/1B8nz8UgoOSNKeZSnwXwhahrJv0w7Kz9d/view",
+        "folderLabel": "TWK - Materi"
       }
     ]
   }
